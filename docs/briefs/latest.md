@@ -21,14 +21,14 @@ substitution / input-cost); couplings are disputable seed-estimates.
 band is wide, the elasticities are doing the work, not the event.
 ```
 
-_10 corroborating headline(s):_
-- [OPEC, Allies Face Tough Choices as Surplus Builds, Hormuz Risks Persist - WSJ](https://news.google.com/rss/articles/CBMiugFBVV95cUxPZ19ETWdNTkIydlFuaDNsSGNHR3R6VmtyT0J5T3VKa0w3Mm9LLVdsd3UtM3hJT3RkWGdiTWlJS29TQzRxLWxjcDdBb2hCS1B6MG4yMU42c2hNSnprdVkxZmY1cU9VLWFCRDFtUUdRZkhqTTc3Ujd1YlpsQXlCdS04TnA2X2xtTjBYR0xhaVVqR0JIUGdWM3I3clBqcXB1OWlCZE5KcnFXWXp3MFVDZGc1OXhoOTJTdVQxZXc?oc=5)
-- [Supply fears lift global oil prices after Strait of Hormuz incidents - Baird Maritime](https://news.google.com/rss/articles/CBMitgFBVV95cUxOMF9yaHJYdHRRcWppOUxnUzQtUVZpT2dSSWF2V24wclFENEg1anBRMEc3eWRQRFZLSDR0YmdTcUMyUWRhd3JJZDBUVkdmdXBpR1RJclg1OHRUTmpjblhZMUczbENTemVLOUFpRjEtclVzZlNrQjB4VTFFdmRtY05RaTZtQmZrN3NiUkc3VEtZWV9YWkc5MUFFX09VLWF0R3pldnZ6OTF1ZHNWaEhCZlpBMnF3U1Bad9IBwwFBVV95cUxQaUwtM2RpS0FMLXBoNENDZ0gxSXcyWWY1al81Rld3c2ZkUUlxMTdkb0xKLWw4S1Q4SlpHaklWUXpyRnMtWDVsNGh6Z0J2SXdOVjFfRTFzc0VfaC1WZ0VoelZRQl9NZU9aaG1ZZFgxSTVsckdRUmhrXzFaWkNmcTdhVzh4M2tPbkRqUFJCbDZIYWhGYk9CT1hGY001a3RCNlluUFJyLU1PNjA5OU0wOE1SUnU4Skt4eTNWbUxhTXdFaHFaSGc?oc=5)
+_9 corroborating headline(s):_
+- [Can WTI oil find direction near $83.00 despite continued attacks in Hormuz? - www.tmgm.com](https://news.google.com/rss/articles/CBMi4AFBVV95cUxORXIxZkoxeEg2UEVvWFFpejBHd2hSSUs2VXo5YmNiblR3WU11UlhqNmw1T3ZZM09teUd0THZweEt2eVNtQ1pRLVFINUdId0xIZWRLNmRtcEFyNTQxaktrbkV3Y1k5OERWaVdxX3BPNl9hMFJ5MWdSTWhnakluZm5RZGdNSVJwY1BJVVZCVC0wX3VPSHFrOFBYNmtjcHJrRTVZX0YxcGpOWjJ1bTlmbklWOGhBSTg1aURkWnloNjVHR01oTmdJYk1lcEVwYUdoU21ERzY0RUI2dkE2al8zZnVQMw?oc=5)
 - [IEA Says Hormuz Shock Could Reshape Oil Trade for Years - The Astana Times](https://news.google.com/rss/articles/CBMikgFBVV95cUxPUVUwX1dheDZ2dWgyZThUSmdreTZOQUdpLUp0Qm5VRDZwRXVFTngtT2JQMS1aelRHME5iY2lvcjhTallYYXNnWm1SNkpXQWdzRlRFbU5VNG5ZMWMzRzJ0WDBLTFVFVWo4Xzd0OWhKX1Ria3I3RDRSbmRzWTFxQnBjcEFMTEo3YWk0UzZxcTVWLTd6UQ?oc=5)
-- …and 7 more
+- [Global Energy Security at Risk if Strait of Hormuz Does Not Open in Weeks, IEA Chief Says - EnergyNow.com](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQVDBFZVBWX0NZcWtPdmRsdmxyT3p4ZUJ2T1RYMTl1c1VwaDVVQ2NaMFp5ZFJnQmc4U21ZUXhXNXpPQzZ0eFB4UDBYaVFCU1k0MFRwVG14U0w1TGViMGJINmpYZi12QXUweU5yZmVIaFZZcGRvVnBlWlp2cXRYNlI2dy1feWltQW1Vd1l5bE1ob3g3YkwxbnR5RUN6MF9JNXd4eFgtV2dwS3JKM0x0T0w2SkJBMXBwWC0tcjNr?oc=5)
+- …and 6 more
 
-## DRC cobalt export ban may lift prices but tests long-term market stability - S&P Global
-*Wed, 25 Nov 2026 06:16:31 GMT* — [source](https://news.google.com/rss/articles/CBMi4wFBVV95cUxQenNKUHVLS3U2UkxTcmU0MEc4SHhFamp6RHFKM09xNGVYdUN0WVJEdTdIUDZIRkdGUHNkMzkwOXpDTFdORzZ6a2tpMDBoazNRYVRRbUFkR1pqX19ZX3lhMTRJTVdxbjRfUUxkZWFFNTQ1a3l2N0hEcXc1bWVraUZ3Y3NBTjJOeEhvQ2E4X0l3U0lWUmZWQ1V1ZVAyMGV3aW1VX2czNVd6T185anNsczl1UHJhNTNRNWh5U2FWQUNYMFk2dndCMGpqUUVXclQ1SWhiX1ptY3RjT1lxdXJKSXl3N3NjYw?oc=5)
+## World’s biggest producer Congo suspends export of cobalt critical for rechargeable batteries - AP News
+*Mon, 30 Nov 2026 10:39:49 GMT* — [source](https://news.google.com/rss/articles/CBMikwFBVV95cUxPZlFvdUIyZ3lOZEVKUXotYURwUFhWanFyNnZfVk9mYkZ6ZVdYZzNIcXZwTV9SUUt1UEdubkp5Uk11ZWFKeDNHUFgtOWxWOWhBS1dFdHBuNG5MRTBzRHBRN2pKeHFwS0RFNV8yNXR5VGVjZ2lxQ2lobmNMRGo1cHdhNndFLWNaY01iQWZHdkdFaVdGWHc?oc=5)
 Rule: cobalt / Congo (Kinshasa) / severity prior +40%
 
 ```
@@ -43,11 +43,11 @@ substitution / input-cost); couplings are disputable seed-estimates.
 band is wide, the elasticities are doing the work, not the event.
 ```
 
-_15 corroborating headline(s):_
-- [Congo's Cobalt Export Ban Starts Monday: What It Means for Howmet, ATI and GM - Benzinga](https://news.google.com/rss/articles/CBMizwFBVV95cUxNRV9DVDl6TjNUR1ZsODBmdjlrc0F1dEVhaW0zdTdaZFpPVkhtV3NndnF6OXdpRHV2X2tFa1hjbV9qSVhiS1NDQlZuNjllQlJJVi1WYWZERFQ3MVFyNmpaSnFxZU9CSC1HYzd4NlRCa083NU02a19weWNQM1FwZWQ4ZGpoVjBaZnV5OC1SRVRXb1Zidk5ST0sxS3RvdndKbXVhNjRNOExjYU8wMVgxMXFyNVdLUHZUdGxHcFBNRi1waHR0MXl1SnJ1R0ZmeERKV3M?oc=5)
-- [DR Congo reimposes cobalt export ban to shore up prices - Financial Times](https://news.google.com/rss/articles/CBMihAFBVV95cUxPdDlUMkllU3dBRlJvSFNmSE1hSzZfRE9qYlM3Um0zZnE0cW4yUDlEa09MUjM4bHNhdUNWRVc4TnRvWnZSWDJkd1lTcU5KdmI1ek85MzdLcGNhampzNlhBdXFrVGJSSHpkSERiQTNPZnZLVXdFcmRic1ZIaHNLWVNfeDByNlI?oc=5)
+_19 corroborating headline(s):_
+- [DRC cobalt export ban may lift prices but tests long-term market stability - S&P Global](https://news.google.com/rss/articles/CBMi4wFBVV95cUxQenNKUHVLS3U2UkxTcmU0MEc4SHhFamp6RHFKM09xNGVYdUN0WVJEdTdIUDZIRkdGUHNkMzkwOXpDTFdORzZ6a2tpMDBoazNRYVRRbUFkR1pqX19ZX3lhMTRJTVdxbjRfUUxkZWFFNTQ1a3l2N0hEcXc1bWVraUZ3Y3NBTjJOeEhvQ2E4X0l3U0lWUmZWQ1V1ZVAyMGV3aW1VX2czNVd6T185anNsczl1UHJhNTNRNWh5U2FWQUNYMFk2dndCMGpqUUVXclQ1SWhiX1ptY3RjT1lxdXJKSXl3N3NjYw?oc=5)
+- [DR Congo cobalt export ban takes effect as Dangote refinery raises $2.05 billion - OkayAfrica](https://news.google.com/rss/articles/CBMiiwJBVV95cUxNcURGWW8wWUhPTk96dEY1eEVLV291bkZKaFJXajB1OVg2cng1X2JYTUhsazVObjVFc3AxeW45VUExQ0g2Mmpwc0ozQ3J5ZWdIcDFfVVBGTDg4dVhya1lWc2tCdWxBYTlHeTFrS2Y2M09nWjlGTGhjNDVBNjF6eHVPeE51Q291bTJ0S2tnR2RUelV0dTdmeFM0NUEtMUpHQnR5UDZ3QmtVOXMxdmdqekRKcHJvNGU1ajJvNk55ZzhXY3I5bXFQb3d1aF9zdklUZnVBbGY1bGtxaDJBLWRveXI2LTBTa2pNOUNZUXFrSmx4c3E0ZzBHU2dTRElQQWRlVlJwYjJTRFVzdHo0ZVk?oc=5)
 - [The DRC reimposes cobalt export ban as prices drop - Semafor](https://news.google.com/rss/articles/CBMioAFBVV95cUxNdm56M2g5bVpuUzJSVXNYbjVwaTFzYWJiQUxLVE9aVExfWDd2Mk5JbVNwSUpIRFZqZ1djMTZUelVHVHhjNmpzcnM5WXVGa3dyU2dYZUxaaHZlRU5FX0o1cE1kcmhKbnNhN2s0WVo3QzNYSUc4SXR6dkJpRl8wbFZyeGp2MUNpNFZURXZkdmczMU15NjJjNlBaeUZfbWxmaWgy?oc=5)
-- …and 12 more
+- …and 16 more
 
 ## Black Sea Attacks Threaten Ukraine Grain Exports and 2027 Crops - DTN Progressive Farmer
 *Tue, 24 Nov 2026 10:15:00 GMT* — [source](https://news.google.com/rss/articles/CBMitgFBVV95cUxNeTROMm0ycmxRVllqWS1vZHpwSlNLV0VFMjN6SHEyVUs3NkNJMFJ5U0s0RjlIa2U4WGhvZlBSb2o4MFBKWklSLTNvdUp6VFd6NUNxS0VoeXFMWG5OUW9SQk5BNEZpUi1NWUp4WE54SGFqWk1rYmR5MWJOZ1ZFTUFMaVoydGpfWTFreklqRWxlYzZidEc5eEUzdFVQVC1XOGkwZ2l1OVBwTExLdC1JWVdYRFN6MDlYUQ?oc=5)
@@ -65,9 +65,8 @@ substitution / input-cost); couplings are disputable seed-estimates.
 band is wide, the elasticities are doing the work, not the event.
 ```
 
-_2 corroborating headline(s):_
-- [India Offers to Help Restore Black Sea Grain Exports as Modi, Zelensky Discuss Ukraine Peace Efforts - INDIA New England News](https://news.google.com/rss/articles/CBMixwFBVV95cUxQYWZjSXRoOUhRRGhNdW85dEhDMC1hbHd4U190TnJ3NTZ0bGRlSEVEY29IZVo3cXk3NWJ6R0JJLUw1cG0yYnZHaXJLOWFDeWhucy1VdERSNGppVXBOdGxqUUdNV1ZpSnV2SGRoQ3hkOFI3T05EREs4eGtpXy1OaFQtQl9NenpOaXdidGhxZVo5Uy1BOUdQbTFCdEU5bkZCbk5KbHFlcV9yZUN5SkhkR3FNQW1MY1hkdmMtQmpPT2dDTDFNNVAxQjBF?oc=5)
-- [Russian Grain Export Capacity From Baltic Sea, Arctic Ports Quadruples - Maritime Logistics News](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQU1JDbnNEamVzWmxmd0Ntb3E1SnhuQWNyUDlXc1pfNjN3WnBFWEtUM1g1X2xaRVQzQWYwNjNGTnN6ZUpMblRrdDhZZ3Jmd09DRVdXajRlOU95dHFVUUdZYWVTZUJtVlY2QjRpWEU5ZEl5OGM3OXhnZ0hIUlkzbVNKc25lRXhfaG83WVVF0gGQAUFVX3lxTE9LWVRJMEFoNGx3dC01UGFDbHFKRFQ4WGVjd1JiNVE2T1Nobk9sdWotSWw5Mjl1M21KLXIyTWNmcTZ6MUE4YU5QSnRQVW9FVmtja2MzWEc5N0JDdWVIQW5LRHB4cEhFYnctVzB1Rl9vaFVFWnZyYmx4Q3pZZWhybWxOaVFqRXVVSldjN2lXekJQeA?oc=5)
+_1 corroborating headline(s):_
+- [Ukraine has proposals for a grain truce in the Black Sea, while Russia wants oil exports — Sybiha - Українські Національні Новини (УНН)](https://news.google.com/rss/articles/CBMisAFBVV95cUxNSUo3dU5mdklsUXlmSHNWdGJIelhzcmFVRnI3bFhweVZ4enhFUFhlSWhFOVhERlZjQVlnQk11akVpUmt0dWZmeW1NZG5XWkJpNU96N2RSQnV2SE5IVkRwTWxWZmd3RTZnU2RRbFc1b3NwWmJuUTZUbnhPckM0Q3g4dFZnMHpUM1g4aENMaVI4NWhBTlY3N0dRUXJoWk5nQkZWb1JxLUdoRnFMcWIxanJaUNIBrwFBVV95cUxNSGpkVzRLN1BWZEZDcFhYcDNPeHE3eDVSVkRnbmQ1a19NY2E1ZFBvNGM1VWljSnRCYnBNcERPYm9XVzZDVGFPZEk3MGtuU0VIS2tpM0p6aDVNandwZjZXYUlWMWxOSUk3TUQ0emg3dml1endKM1VDaTBIYzZfcXRubVZyV0NCSnNsX01kM3Vlck9PMC1UYi1kd1pja0VsYzZiRFlicUdNenY0RElfM3VR?oc=5)
 
 ---
 
