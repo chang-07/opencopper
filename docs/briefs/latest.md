@@ -21,11 +21,11 @@ substitution / input-cost); couplings are disputable seed-estimates.
 band is wide, the elasticities are doing the work, not the event.
 ```
 
-_14 corroborating headline(s):_
+_11 corroborating headline(s):_
 - [Oil prices rise amid Strait of Hormuz supply concerns - Anadolu Ajansı](https://news.google.com/rss/articles/CBMimwFBVV95cUxPUzVWTE5fb04wTW5zY09TNzhZcjlDWVhIaGRfbXJLcmc5RVJldV94SDRjOUxmYnY1SnFsdDZxazB0T1VubUUwT3NDY3QwMm5LLXJDVC0wLW02RjRjWVVlNEs1b3o5eEtVdUR1SFZuT1pkeXJUcUlBQ3RmdmtSd052WmM4dDhfV1NYeHVwdEpQVXp4QWFIUjhYNkRfUdIBowFBVV95cUxOM3h5S09ocmswR1czRU9CY2NzdTAyakF1cHJfaHZ5WVF2SGVHWkQ2ODg4LWdBVTZpSFcxUUVvME5XOXRrVTZhREpkVU13WjI0WDkwM0JsRzJYbjBiRXYtLS1QRGRrLTFZUFZ0bmtBZkdTN1Vtb0V0YzlpdlJMeWYwYUJuaENMMlA0ZTdjMlV5ODdWRHhTcGNJeG5TNWFTQTN2cmFB?oc=5)
 - [WTI Oil returns above $83.00 amid increasing attacks on the Strait of Hormuz - FXStreet](https://news.google.com/rss/articles/CBMiswFBVV95cUxOdTJFRE5Yc1QzSXNWb2oydFdhSmZXT3VfYk9mZHhZbmFfNDZmc0FjLVVObm9fcDhMZHJaX3NMZkRic0Fibldtbk9hcl8weHA0WGNEMDRwOGRRSnhYM0RFbHY1MkFXbkVNcjhsT0s3cG5yYThpUlZvVFdocmVtZTdib1RNdlJ0U1hYQllPbXhtVUN4Nmc2SExoeXZLWDBUUWtuUjZJai1mWUlmYnFyQnhLbXlqbw?oc=5)
 - [WTI Oil climbs back above $83.00 amid mounting attacks on the Strait of Hormuz - www.tmgm.com](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPd1lXWlEzcjM3V1gzYVVwU3g0bVBvRTdIdE9ZRlJwRzRXdkxiRmdqdnVxRC1hWWpQck1IUjB4MzVCSHJzemtiUUVMT1BSTVRPWVZpdGtyUUlodjlqS2RJY1dTUXcxU1hPSmM5Q2V1dkxpSUZXUDc1QXBlYUpQS19wR1lGbHhIcEdCX01QbDVDTzRrVVl2MW9GVUJETk9LRndNTHE0QlVYajN1bmtLclRiOW45OWEyc010QzlzSEdrSEpKQkdWVjVkdlhMTENoYWJFQnk5NjFR?oc=5)
-- …and 11 more
+- …and 8 more
 
 ## World’s biggest producer Congo suspends export of cobalt critical for rechargeable batteries - AP News
 *Mon, 30 Nov 2026 11:17:00 GMT* — [source](https://news.google.com/rss/articles/CBMikwFBVV95cUxPZlFvdUIyZ3lOZEVKUXotYURwUFhWanFyNnZfVk9mYkZ6ZVdYZzNIcXZwTV9SUUt1UEdubkp5Uk11ZWFKeDNHUFgtOWxWOWhBS1dFdHBuNG5MRTBzRHBRN2pKeHFwS0RFNV8yNXR5VGVjZ2lxQ2lobmNMRGo1cHdhNndFLWNaY01iQWZHdkdFaVdGWHc?oc=5)
@@ -44,9 +44,9 @@ band is wide, the elasticities are doing the work, not the event.
 ```
 
 _19 corroborating headline(s):_
+- [Congo artisanal cobalt miners fear deeper hardship after export ban takes effect - Mining.com](https://news.google.com/rss/articles/CBMirAFBVV95cUxNSEpsYk1Lc0RxbmVLUy11dDlrQllacFVVLUd6VEZZUFFhU1J3SlJmbHNGd09wcWtuUjVlYzk1SjEyR00zbVFuNnpCSTJnTUo2a05GM3hvdEF4SWdfOVBjNElZOUpYdTRrZ1lYMVpKVVk0UjViRTZ1ajhOa2pvZjlkb3hrdVVRdTVsRnZab3FXZHFXeXhzTGZmSDhnZ2dzdlFpMmF6MEdvRU9WM3l4?oc=5)
 - [DR Congo reimposes cobalt export ban to shore up prices - Financial Times](https://news.google.com/rss/articles/CBMihAFBVV95cUxPdDlUMkllU3dBRlJvSFNmSE1hSzZfRE9qYlM3Um0zZnE0cW4yUDlEa09MUjM4bHNhdUNWRVc4TnRvWnZSWDJkd1lTcU5KdmI1ek85MzdLcGNhampzNlhBdXFrVGJSSHpkSERiQTNPZnZLVXdFcmRic1ZIaHNLWVNfeDByNlI?oc=5)
-- [Congo's Cobalt Ban Lifts Prices, Favoring Metal Already Outside Congo - Crux Investor](https://news.google.com/rss/articles/CBMipAFBVV95cUxQekJIaWVZWjVqRklwZXJNNlRzS3hNaG1SX0hseVVMaVNDUTZpTkRZTmF4QlN2QkFhZmg4WGxValh2Vk5saUJnTkIxWTYxU0xFRUFuOVNhUGdWOWpwUUVXZFpjMktOMHBJUDVza1FtMHJBWlhBeDEwVzhwVDFxclFmbTM1ZnZlMUdYV3hNWTJWODFLQ0Fsc1BxbENHYTNQeDFWNWIySA?oc=5)
-- [DRC announces new four-month cobalt export ban - Benchmark Source](https://news.google.com/rss/articles/CBMilgFBVV95cUxNeEVBUlhRN0dObFlmS0djZVNiRzJzT0JabmZDcFJxY2lSMnVabkY4bmpNWFJJR0taUVBPS3ZHb2NCaG1HNHIzQlhDVndhaWt0UU1yTHBsWEJqT2l3NS1FWjlXaWh2dkRsUmJRQlUwX2xHRnBRTFlVSlVpWlpkdUxfRHB5MXRvT21tSHpIOVpvNml2b3k2MWc?oc=5)
+- [Congo Banks on Another Cobalt Ban. China May Bet Against Congo. - The China-Global South Project](https://news.google.com/rss/articles/CBMihgFBVV95cUxOcGJTN2daWlpDQXNzS1JSVzJVaUlXWlhWSlpOamVSMmtFX3otTlA0aWp6a1ZIZUNGeG1DM0hNMV9YS0ZDYnJXVk1QN1NkemM2NW5yOVhzRjRmNzMyWHJmbGtrTjQ3THdSQk9UcHVuMjZfZVBjNWQ1ZGZrbk05T1BEZTViaXBxQQ?oc=5)
 - …and 16 more
 
 ## Winter weather may cut Russian grain exports via Baltic ports by a quarter, Sovecon says - Reuters
@@ -65,9 +65,8 @@ substitution / input-cost); couplings are disputable seed-estimates.
 band is wide, the elasticities are doing the work, not the event.
 ```
 
-_3 corroborating headline(s):_
+_2 corroborating headline(s):_
 - [Russian grain export slowdown could open opportunities for U.S. wheat - AgroLatam](https://news.google.com/rss/articles/CBMipwFBVV95cUxNVS00MDRXZ2poajhnZmdZcTVqakpXV2ZUbTNjOUxHaEQ5TWN4VmhzbUFtUFRnazY0NEs4eW5Tb2x3dVlBTmV5UFZtVlZ1TWp6MVhYbHJuZkVJbFIxUlZJMVc4Q1Zhd3daUVV1OXdlN1FMSzdqUGdzVVZDSTlUZlNCWEFfcHEzN1ZqSWVQSlc0Z2pPMWkxMTM0SXdyeXg5LW5TVWhwRUZ1aw?oc=5)
-- [Black Sea Attacks Disrupt Ukraine Grain Exports and Threaten Economy - cwibc.co.id](https://news.google.com/rss/articles/CBMib0FVX3lxTE0xSVBwbEdtZ2RVamc4TUFYV0FBWl9JNHNKSWhOSTV1bi1MR1ViRnhrZDhtbHJpbnhUOWxGaDMxbVREUU55TUV3QVlwam5IbVZQaGgzLVBfMUF5OVdNRDQ0TURqSkFuWHd5alU0d3VQbw?oc=5)
 - [Black Sea Attacks Threaten Ukraine Grain Exports and 2027 Crops - DTN Progressive Farmer](https://news.google.com/rss/articles/CBMitgFBVV95cUxNeTROMm0ycmxRVllqWS1vZHpwSlNLV0VFMjN6SHEyVUs3NkNJMFJ5U0s0RjlIa2U4WGhvZlBSb2o4MFBKWklSLTNvdUp6VFd6NUNxS0VoeXFMWG5OUW9SQk5BNEZpUi1NWUp4WE54SGFqWk1rYmR5MWJOZ1ZFTUFMaVoydGpfWTFreklqRWxlYzZidEc5eEUzdFVQVC1XOGkwZ2l1OVBwTExLdC1JWVdYRFN6MDlYUQ?oc=5)
 
 ## US still needs independent graphite supply chain despite China extending pause on tighter graphite export checks - Fastmarkets
