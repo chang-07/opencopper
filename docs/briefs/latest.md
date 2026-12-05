@@ -1,11 +1,11 @@
-# News-driven model brief — 2026-12-04
+# News-driven model brief — 2026-12-05
 
 Headlines matched by transparent keyword rules; severities are PRIORS,
 impacts are first-order model mechanics (incidence + linkages). The
 human judges relevance. NOT investment advice.
 
-## Oil prices rise amid Strait of Hormuz supply concerns - Anadolu Ajansı
-*Wed, 02 Dec 2026 07:30:16 GMT* — [source](https://news.google.com/rss/articles/CBMimwFBVV95cUxPUzVWTE5fb04wTW5zY09TNzhZcjlDWVhIaGRfbXJLcmc5RVJldV94SDRjOUxmYnY1SnFsdDZxazB0T1VubUUwT3NDY3QwMm5LLXJDVC0wLW02RjRjWVVlNEs1b3o5eEtVdUR1SFZuT1pkeXJUcUlBQ3RmdmtSd052WmM4dDhfV1NYeHVwdEpQVXp4QWFIUjhYNkRfUdIBowFBVV95cUxOM3h5S09ocmswR1czRU9CY2NzdTAyakF1cHJfaHZ5WVF2SGVHWkQ2ODg4LWdBVTZpSFcxUUVvME5XOXRrVTZhREpkVU13WjI0WDkwM0JsRzJYbjBiRXYtLS1QRGRrLTFZUFZ0bmtBZkdTN1Vtb0V0YzlpdlJMeWYwYUJuaENMMlA0ZTdjMlV5ODdWRHhTcGNJeG5TNWFTQTN2cmFB?oc=5)
+## Bypass the Strait of Hormuz? Why That’s Not So Easy - EnergyNow.com
+*Tue, 01 Dec 2026 22:03:13 GMT* — [source](https://news.google.com/rss/articles/CBMihwFBVV95cUxPSHhsUHMtRFR6c2FKbExXT2dhTTdxbzlyeTF1dUVucjdtemlRdnk2V1JIbHpuallkdS1fa3pJUWxmWm95YVZ0ZGZaQmlvdndJMmJuWENOYTJPU3hmaTZpUHZON3FZNG80RlFwb1EzNVVXQzZZTWNKQzEyTHhZYTR1Sk13NGFUTFE?oc=5)
 Rule: crude-oil / Saudi Arabia / severity prior +20% — transit proxy on Gulf supply
 
 ```
@@ -21,11 +21,11 @@ substitution / input-cost); couplings are disputable seed-estimates.
 band is wide, the elasticities are doing the work, not the event.
 ```
 
-_6 corroborating headline(s):_
+_14 corroborating headline(s):_
+- [Oil prices rise amid Strait of Hormuz supply concerns - Anadolu Ajansı](https://news.google.com/rss/articles/CBMimwFBVV95cUxPUzVWTE5fb04wTW5zY09TNzhZcjlDWVhIaGRfbXJLcmc5RVJldV94SDRjOUxmYnY1SnFsdDZxazB0T1VubUUwT3NDY3QwMm5LLXJDVC0wLW02RjRjWVVlNEs1b3o5eEtVdUR1SFZuT1pkeXJUcUlBQ3RmdmtSd052WmM4dDhfV1NYeHVwdEpQVXp4QWFIUjhYNkRfUdIBowFBVV95cUxOM3h5S09ocmswR1czRU9CY2NzdTAyakF1cHJfaHZ5WVF2SGVHWkQ2ODg4LWdBVTZpSFcxUUVvME5XOXRrVTZhREpkVU13WjI0WDkwM0JsRzJYbjBiRXYtLS1QRGRrLTFZUFZ0bmtBZkdTN1Vtb0V0YzlpdlJMeWYwYUJuaENMMlA0ZTdjMlV5ODdWRHhTcGNJeG5TNWFTQTN2cmFB?oc=5)
 - [WTI Oil returns above $83.00 amid increasing attacks on the Strait of Hormuz - FXStreet](https://news.google.com/rss/articles/CBMiswFBVV95cUxOdTJFRE5Yc1QzSXNWb2oydFdhSmZXT3VfYk9mZHhZbmFfNDZmc0FjLVVObm9fcDhMZHJaX3NMZkRic0Fibldtbk9hcl8weHA0WGNEMDRwOGRRSnhYM0RFbHY1MkFXbkVNcjhsT0s3cG5yYThpUlZvVFdocmVtZTdib1RNdlJ0U1hYQllPbXhtVUN4Nmc2SExoeXZLWDBUUWtuUjZJai1mWUlmYnFyQnhLbXlqbw?oc=5)
 - [WTI Oil climbs back above $83.00 amid mounting attacks on the Strait of Hormuz - www.tmgm.com](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPd1lXWlEzcjM3V1gzYVVwU3g0bVBvRTdIdE9ZRlJwRzRXdkxiRmdqdnVxRC1hWWpQck1IUjB4MzVCSHJzemtiUUVMT1BSTVRPWVZpdGtyUUlodjlqS2RJY1dTUXcxU1hPSmM5Q2V1dkxpSUZXUDc1QXBlYUpQS19wR1lGbHhIcEdCX01QbDVDTzRrVVl2MW9GVUJETk9LRndNTHE0QlVYajN1bmtLclRiOW45OWEyc010QzlzSEdrSEpKQkdWVjVkdlhMTENoYWJFQnk5NjFR?oc=5)
-- [Iran Threatens Gulf Oil Terminals So Strait Of Hormuz Won’t Matter - https://houseofsaud.com/](https://news.google.com/rss/articles/CBMifkFVX3lxTE9DaExna1Q0QU1jNkhpanpqSHF0ZVVUTEVuSWRLaHptZjVCQk1HcmhYM2FXZm5FNXJLVU4yQk1iWjNmQzc1M05adGVtRE8zaVpLYkhLeGpPZFBnV3UzelRUMlNQd3RlYWRyYTJzczAzT2E1aFkzWjZuNzJmYWJtZw?oc=5)
-- …and 3 more
+- …and 11 more
 
 ## World’s biggest producer Congo suspends export of cobalt critical for rechargeable batteries - AP News
 *Mon, 30 Nov 2026 11:17:00 GMT* — [source](https://news.google.com/rss/articles/CBMikwFBVV95cUxPZlFvdUIyZ3lOZEVKUXotYURwUFhWanFyNnZfVk9mYkZ6ZVdYZzNIcXZwTV9SUUt1UEdubkp5Uk11ZWFKeDNHUFgtOWxWOWhBS1dFdHBuNG5MRTBzRHBRN2pKeHFwS0RFNV8yNXR5VGVjZ2lxQ2lobmNMRGo1cHdhNndFLWNaY01iQWZHdkdFaVdGWHc?oc=5)
@@ -44,9 +44,9 @@ band is wide, the elasticities are doing the work, not the event.
 ```
 
 _19 corroborating headline(s):_
-- [DRC cobalt export ban may lift prices but tests long-term market stability - S&P Global](https://news.google.com/rss/articles/CBMi4wFBVV95cUxQenNKUHVLS3U2UkxTcmU0MEc4SHhFamp6RHFKM09xNGVYdUN0WVJEdTdIUDZIRkdGUHNkMzkwOXpDTFdORzZ6a2tpMDBoazNRYVRRbUFkR1pqX19ZX3lhMTRJTVdxbjRfUUxkZWFFNTQ1a3l2N0hEcXc1bWVraUZ3Y3NBTjJOeEhvQ2E4X0l3U0lWUmZWQ1V1ZVAyMGV3aW1VX2czNVd6T185anNsczl1UHJhNTNRNWh5U2FWQUNYMFk2dndCMGpqUUVXclQ1SWhiX1ptY3RjT1lxdXJKSXl3N3NjYw?oc=5)
 - [DR Congo reimposes cobalt export ban to shore up prices - Financial Times](https://news.google.com/rss/articles/CBMihAFBVV95cUxPdDlUMkllU3dBRlJvSFNmSE1hSzZfRE9qYlM3Um0zZnE0cW4yUDlEa09MUjM4bHNhdUNWRVc4TnRvWnZSWDJkd1lTcU5KdmI1ek85MzdLcGNhampzNlhBdXFrVGJSSHpkSERiQTNPZnZLVXdFcmRic1ZIaHNLWVNfeDByNlI?oc=5)
 - [Congo's Cobalt Ban Lifts Prices, Favoring Metal Already Outside Congo - Crux Investor](https://news.google.com/rss/articles/CBMipAFBVV95cUxQekJIaWVZWjVqRklwZXJNNlRzS3hNaG1SX0hseVVMaVNDUTZpTkRZTmF4QlN2QkFhZmg4WGxValh2Vk5saUJnTkIxWTYxU0xFRUFuOVNhUGdWOWpwUUVXZFpjMktOMHBJUDVza1FtMHJBWlhBeDEwVzhwVDFxclFmbTM1ZnZlMUdYV3hNWTJWODFLQ0Fsc1BxbENHYTNQeDFWNWIySA?oc=5)
+- [DRC announces new four-month cobalt export ban - Benchmark Source](https://news.google.com/rss/articles/CBMilgFBVV95cUxNeEVBUlhRN0dObFlmS0djZVNiRzJzT0JabmZDcFJxY2lSMnVabkY4bmpNWFJJR0taUVBPS3ZHb2NCaG1HNHIzQlhDVndhaWt0UU1yTHBsWEJqT2l3NS1FWjlXaWh2dkRsUmJRQlUwX2xHRnBRTFlVSlVpWlpkdUxfRHB5MXRvT21tSHpIOVpvNml2b3k2MWc?oc=5)
 - …and 16 more
 
 ## Winter weather may cut Russian grain exports via Baltic ports by a quarter, Sovecon says - Reuters
@@ -65,11 +65,13 @@ substitution / input-cost); couplings are disputable seed-estimates.
 band is wide, the elasticities are doing the work, not the event.
 ```
 
-_1 corroborating headline(s):_
+_3 corroborating headline(s):_
 - [Russian grain export slowdown could open opportunities for U.S. wheat - AgroLatam](https://news.google.com/rss/articles/CBMipwFBVV95cUxNVS00MDRXZ2poajhnZmdZcTVqakpXV2ZUbTNjOUxHaEQ5TWN4VmhzbUFtUFRnazY0NEs4eW5Tb2x3dVlBTmV5UFZtVlZ1TWp6MVhYbHJuZkVJbFIxUlZJMVc4Q1Zhd3daUVV1OXdlN1FMSzdqUGdzVVZDSTlUZlNCWEFfcHEzN1ZqSWVQSlc0Z2pPMWkxMTM0SXdyeXg5LW5TVWhwRUZ1aw?oc=5)
+- [Black Sea Attacks Disrupt Ukraine Grain Exports and Threaten Economy - cwibc.co.id](https://news.google.com/rss/articles/CBMib0FVX3lxTE0xSVBwbEdtZ2RVamc4TUFYV0FBWl9JNHNKSWhOSTV1bi1MR1ViRnhrZDhtbHJpbnhUOWxGaDMxbVREUU55TUV3QVlwam5IbVZQaGgzLVBfMUF5OVdNRDQ0TURqSkFuWHd5alU0d3VQbw?oc=5)
+- [Black Sea Attacks Threaten Ukraine Grain Exports and 2027 Crops - DTN Progressive Farmer](https://news.google.com/rss/articles/CBMitgFBVV95cUxNeTROMm0ycmxRVllqWS1vZHpwSlNLV0VFMjN6SHEyVUs3NkNJMFJ5U0s0RjlIa2U4WGhvZlBSb2o4MFBKWklSLTNvdUp6VFd6NUNxS0VoeXFMWG5OUW9SQk5BNEZpUi1NWUp4WE54SGFqWk1rYmR5MWJOZ1ZFTUFMaVoydGpfWTFreklqRWxlYzZidEc5eEUzdFVQVC1XOGkwZ2l1OVBwTExLdC1JWVdYRFN6MDlYUQ?oc=5)
 
 ## US still needs independent graphite supply chain despite China extending pause on tighter graphite export checks - Fastmarkets
-*Fri, 04 Dec 2026 18:11:15 GMT* — [source](https://news.google.com/rss/articles/CBMi5AFBVV95cUxQS3V1MXlEVmY2UTQxS2dZdzhzWl95ellSTDBOZl9ZN09HekdXUEwxQ0pIenBxdjFkLXU4bEhZSlFhSmJFNDBqX1k4dkpFbHRpODZFY2RlNHJKbUxEbllzTGZrU2VRdzNlcVM4dlpjOElEZ3BhUjdDSlhlaEFFVTNEemxuWkdZTzV5Uk5XdmNNZlNqV25tczZLV3UtTmk2Q3QwTnRhbG9mR2V3RGtRMXpTV3dEdEl4MkRiMGtwdmxVekZ2amk4SzZyaWwyVkV6UUhMd2k1bjl0NGhXX2pnaFVPdG9yT3k?oc=5)
+*Fri, 04 Dec 2026 18:20:52 GMT* — [source](https://news.google.com/rss/articles/CBMi5AFBVV95cUxQS3V1MXlEVmY2UTQxS2dZdzhzWl95ellSTDBOZl9ZN09HekdXUEwxQ0pIenBxdjFkLXU4bEhZSlFhSmJFNDBqX1k4dkpFbHRpODZFY2RlNHJKbUxEbllzTGZrU2VRdzNlcVM4dlpjOElEZ3BhUjdDSlhlaEFFVTNEemxuWkdZTzV5Uk5XdmNNZlNqV25tczZLV3UtTmk2Q3QwTnRhbG9mR2V3RGtRMXpTV3dEdEl4MkRiMGtwdmxVekZ2amk4SzZyaWwyVkV6UUhMd2k1bjl0NGhXX2pnaFVPdG9yT3k?oc=5)
 Rule: graphite / China / severity prior +30% — Dec-2023 licensing regime precedent
 
 ```
