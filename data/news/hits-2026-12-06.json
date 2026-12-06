@@ -1,5 +1,16 @@
 [
  {
+  "headline": "Iranian Oil Is Trickling Through the U.S. Blockade of Hormuz - WSJ",
+  "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQM3BEcjZlVDExaGJxWUdzWDRmdDZiN21iTXdVZXQxcjNVZUlrWXBTR2RpVHB3UW5wZFhDNC1ZTjdEQld6b094MkJ2aGFDbUZEZnd3VTBKNWt0cTFBbVlyWWU0emxZVUpFVTctXzZuQ0RhekdDZzYtRkw5NThvcC1ROHIxajdySDdXYkQzUkRFYlB3MEdJbG53ZjBNYXA3NFI5UV9yNXJOaVctUQ?oc=5",
+  "published": "Wed, 02 Dec 2026 02:00:00 GMT",
+  "rule_note": "transit proxy on Gulf supply",
+  "commodity": "crude-oil",
+  "country": "Saudi Arabia",
+  "severity": 0.2,
+  "rule_id": "hormuz",
+  "source": "keyword-rule"
+ },
+ {
   "headline": "Oil prices rise amid Strait of Hormuz supply concerns - Anadolu Ajans\u0131",
   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPUzVWTE5fb04wTW5zY09TNzhZcjlDWVhIaGRfbXJLcmc5RVJldV94SDRjOUxmYnY1SnFsdDZxazB0T1VubUUwT3NDY3QwMm5LLXJDVC0wLW02RjRjWVVlNEs1b3o5eEtVdUR1SFZuT1pkeXJUcUlBQ3RmdmtSd052WmM4dDhfV1NYeHVwdEpQVXp4QWFIUjhYNkRfUQ?oc=5",
   "published": "Wed, 02 Dec 2026 07:30:16 GMT",
@@ -55,6 +66,17 @@
   "source": "keyword-rule"
  },
  {
+  "headline": "Oil Prices Jump: Brent Crude Holds Near $95 As Tanker Attacks Ramp Up In Strait Of Hormuz - NDTV Profit",
+  "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOam1WOUpmOWdQTE91UjNRX3NuNm1TTVByNWlSMC1RUkFjOVFibVlRb04yM0MtREUtOFAxNElQM2dLekl3enNvQjdyOWVlejNidGIxSW9FbjhkNmhMVnduYW1hQUxORUN5R2xOdUUtTVFvNndfMVpYal9ONFBLdllKelJSbHdQcUJMR0NVMGQ3dnhKRzJTN3oxVDVHVkxabnZhZW1BRU9oRVVSUF9QdWVFOWtlajItMDRrU3ZtbFluQ1RJajZValh3TkU4WUPSAdQBQVVfeXFMT05Nc1Q1enFBX0FadjJvWWpiUXMxcXB3eWpjQV9wVlBkbTVvTlk2ZUpCWklwUUVQal9DN1FYc3lITF9FcXdjTTlXT1JWa3hTYkVHSmpRXzQyaFJfdUJJTjR1am0xc2FxUVlXLVBUc3VTbXdxRURVWllTMUVTYzlVMmIwVzJRRUtiMDFiR3dyVWRlX0tJOXkwNzVKdXBwV1MwNk1nQUMzTUlRdXdyZVdoUUNlMHJmUEw4LURqc3VaR2ViZTFtQklQRFRObVJQeXRxOFBEZm4?oc=5",
+  "published": "Wed, 02 Dec 2026 01:24:56 GMT",
+  "rule_note": "transit proxy on Gulf supply",
+  "commodity": "crude-oil",
+  "country": "Saudi Arabia",
+  "severity": 0.2,
+  "rule_id": "hormuz",
+  "source": "keyword-rule"
+ },
+ {
   "headline": "Venezuela oil deal makes Strait of Hormuz \u2018non-factor\u2019 for Western Hemisphere - Ocean Energy Resources",
   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQb0g5Uk5DRmhTbVZFWVpGd1RWZV9wT01xc1ppOEpkOUMxVFJDOC00N3VmZjdTblJDZG1WTUZTUFdQNDRDTWtwV01mQ21OMEtBSmhMekN5QmVPekxPWVZuOGxOS1drZlRJSF92UGRxZUZXc2ZNeUU3TlZpTG9wM1c2cmZJQmpVU0F6OHJBQVFWdGl5a3VNRUhCRl8xWmw5NmFqa0tfcThCQllTdGppV3QzY3VxZmZaMVFDUnZYMUp3?oc=5",
   "published": "Tue, 24 Nov 2026 08:00:00 GMT",
@@ -91,6 +113,17 @@
   "headline": "Oil Markets Shrug Off Renewed Military Escalation in the Strait of Hormuz - Crude Oil Prices Today | OilPrice.com",
   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNUFcyNkM2X0phbHJNX0lpczZVQ09xNUJtSzV2dGhCbW5LdEpDakxfN3VRa2thMkhnSEt1MU02dEtFMUhjWmgzX1Q5Z1M2VUNENGVQclAyMWw3RzRPVjNyMTVRVDVlM1hfRm9UTWtLVk5fM25mWGR0R1BRYWIySkV0MFZzZlYxVk1oeWpNZW1rSFFMUV9BdlJXOGNMR0t0ak9yVmlmVjRuYV9BVzhTZGJuQUlOOUhvMFlBbFpNLWxn0gHDAUFVX3lxTE05ek14Y0p0UGdlUF9IOEhJMzdVUVZOdTBQNGZ0NTlyTEZHZ2JORHl3Z3hRS0k3T0tvOUFSRVhxMVhLbHIxQU5kXzNYTkdRN1hxaUYzWVg3WnNfWGNXbDUzLVRqVTVCWXlTbmJYMlZ6dlpuMTFTbFU3cG9VbFFBZWs0X2YyZjA0Z1RvMWRrMTBZOTljSzZ3WXk0ZnI5cjRvS1RSOVlvYU1DNlVNbkFRSllMdl9BRWdhVVNaM2xTY01DVGV5SQ?oc=5",
   "published": "Tue, 01 Dec 2026 15:00:00 GMT",
+  "rule_note": "transit proxy on Gulf supply",
+  "commodity": "crude-oil",
+  "country": "Saudi Arabia",
+  "severity": 0.2,
+  "rule_id": "hormuz",
+  "source": "keyword-rule"
+ },
+ {
+  "headline": "Oil gains over $1 as Strait of Hormuz, Saudi disruptions counter hopes of improved supply | Business News - Hindustan Times",
+  "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNNHdLV29HTE5UTVV3ZU1vZzBWbHNwM0NBUXNESXk2SEwweGVNRlJwc003OW1IQWRleTlsQmpmRlQteTZWTmxmWElLR3N2QzNlLURnWS1SdnhvbWJHNXZzWjdkU2tKclVIRmNVdFppQWtKZGVINERfSGpMSDE2d213MllWeW04LXMzalVhTmRaMzlYZ2k4ZFhUUm5wYU43Q2lzbXBMWGhKVjNjb0F5U1VNTGYtNWNEWmpJVzloaDJCY1NNT3kxX0E4LXBzTjh2bFhnclVKVHhWbXp0eVBOeEFhT29pdTk3RHhrcEZxQWh2dTBqNzFaaGN0Tjg1Y9IBgAJBVV95cUxNM2oxRUZRblIteG9qdlB2UDJUellzQmVJVkFCbzZuWmtMR2xXM3NxMFpOdW9YYjM1c1pQOEpFRW54M1JIN2IxMWtpM0FseEJOZE04WS1UOUt0N25mZTZGVG05blFjMW1CeFJkQ1J4RDZQbGs1SjA2RmRjOVhBTTM4dFdVeWRWTkpiMlk2N1NMbnlST1hDNzBjUlF3Rk14R1dGYnNFZ25lZVB6S1J6cmtjUE5ldTlvUEsyXzdwLTZMTm5Ha2dNRFdoQzRfQXhCdUMxMjhoZlpCRW93UmdSRFNhNE00M283TXl6aDduNjZpZUNmRHI3ZFZ4QklWUk9fd1Vn?oc=5",
+  "published": "Tue, 01 Dec 2026 07:08:08 GMT",
   "rule_note": "transit proxy on Gulf supply",
   "commodity": "crude-oil",
   "country": "Saudi Arabia",
@@ -145,7 +178,7 @@
  {
   "headline": "Congo artisanal cobalt miners fear deeper hardship after export ban takes effect - Mining.com",
   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNSEpsYk1Lc0RxbmVLUy11dDlrQllacFVVLUd6VEZZUFFhU1J3SlJmbHNGd09wcWtuUjVlYzk1SjEyR00zbVFuNnpCSTJnTUo2a05GM3hvdEF4SWdfOVBjNElZOUpYdTRrZ1lYMVpKVVk0UjViRTZ1ajhOa2pvZjlkb3hrdVVRdTVsRnZab3FXZHFXeXhzTGZmSDhnZ2dzdlFpMmF6MEdvRU9WM3l4?oc=5",
-  "published": "Wed, 02 Dec 2026 16:13:20 GMT",
+  "published": "Wed, 02 Dec 2026 16:12:24 GMT",
   "rule_note": "",
   "commodity": "cobalt",
   "country": "Congo (Kinshasa)",
@@ -198,31 +231,9 @@
   "source": "keyword-rule"
  },
  {
-  "headline": "Watch DRC Reinstates Cobalt Export Ban - Bloomberg.com",
-  "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNOGUwZDZudmZ4MTB6elVnb01MUG8yVUxzVFpxY1JZY1RMYmNNUUEzZ05jNmUzZ0RIcjNOdnEtQzUxVlJqbG1sQThFa21iRUFiRW05X3FlMkpSM3RvR1liZmtkRkljVVVzNTU4alVidzNoN0xZRDYzQnJqTnlMaXQ2X1BKWUFaV1I0akkxSi10d1o?oc=5",
-  "published": "Tue, 24 Nov 2026 08:00:00 GMT",
-  "rule_note": "",
-  "commodity": "cobalt",
-  "country": "Congo (Kinshasa)",
-  "severity": 0.4,
-  "rule_id": "drc-cobalt-ban",
-  "source": "keyword-rule"
- },
- {
   "headline": "China\u2019s cobalt firms race to beat DR Congo\u2019s export ban on battery material - South China Morning Post",
   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQWlFqZTE1NzRhbW1kejFKakZuUlRSaGtVU3d5aVhaLWlpcGV3LXptZjROUkpmREVwTDFzeXItZ1B6SUVOSjVENWdZN3RzOUw3TE92VHhHUElmLUJMR1FIeDVHSno1NVE1bVU5WGdJR29Ncm1iTmE2U1pjSXJEcDZubkJpdEc2R1pUT1pUb2ZFLVlVcjBtZUxRQzRoOE1La2poVzRVWW5fZFVNeS1DbmhHRGpoV1plbEtRNFAxS0EzTjRDMy1JWUFjVjgxaVTSAcwBQVVfeXFMUDBSRkJJZzZpeV80MFhPSUdlMmc5MW11a1FqeFFySk9MTF9kcFBCa2s5ZTJSVno2ODFuejZDRTRPX0ZKTDRLa1VRTUNNZDdOZE0zbU1mZU0wblk2eXYwczVYZVlQZUFvZE9NN2g2aDk2c3FJMHFBTXZicjdUOVNGWDZIdTRva0RsREtUUjZUUjhUMG5fczk2eWRjYUo2NUZ0dGx2Vzc3TFN3elYwdlI0MEdxanFBX2IzbzZDM1Etd0p3WFhxcGJOYWJNbXMt?oc=5",
   "published": "Tue, 24 Nov 2026 08:00:00 GMT",
-  "rule_note": "",
-  "commodity": "cobalt",
-  "country": "Congo (Kinshasa)",
-  "severity": 0.4,
-  "rule_id": "drc-cobalt-ban",
-  "source": "keyword-rule"
- },
- {
-  "headline": "Congo's Cobalt Export Ban Starts Monday: What It Means for Howmet, ATI and GM - Benzinga",
-  "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNRV9DVDl6TjNUR1ZsODBmdjlrc0F1dEVhaW0zdTdaZFpPVkhtV3NndnF6OXdpRHV2X2tFa1hjbV9qSVhiS1NDQlZuNjllQlJJVi1WYWZERFQ3MVFyNmpaSnFxZU9CSC1HYzd4NlRCa083NU02a19weWNQM1FwZWQ4ZGpoVjBaZnV5OC1SRVRXb1Zidk5ST0sxS3RvdndKbXVhNjRNOExjYU8wMVgxMXFyNVdLUHZUdGxHcFBNRi1waHR0MXl1SnJ1R0ZmeERKV3M?oc=5",
-  "published": "Sun, 29 Nov 2026 21:45:06 GMT",
   "rule_note": "",
   "commodity": "cobalt",
   "country": "Congo (Kinshasa)",
@@ -242,31 +253,20 @@
   "source": "keyword-rule"
  },
  {
-  "headline": "Congo's cobalt ban leads Africa's turn to China-style export controls on minerals - Yahoo Finance",
-  "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVENJWkdMVnlXSG0tS3RfMmpURGkydWVvU1luamI0eVk3bTllcEFzUUlpTUl0NG1ESS04OGFZS3NjSmxKY3pOTmpuMkJmLUJHUGZkLUk5S2FVNEtXUk8tVFdRTzA4Q0Y2SlpCM0dEMUszQm1tSFNKYmozNlE3UFQ2dTN2UE5nQTJiUTdyQnhPZ0JjUQ?oc=5",
-  "published": "Thu, 26 Nov 2026 08:00:00 GMT",
-  "rule_note": "",
-  "commodity": "cobalt",
-  "country": "Congo (Kinshasa)",
-  "severity": 0.4,
-  "rule_id": "drc-cobalt-ban",
-  "source": "keyword-rule"
- },
- {
-  "headline": "Congo artisanal cobalt miners fear deeper hardship after export ban takes effect - Devdiscourse",
-  "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQckpTRmpNS25XWlctbjlETXFuc3hWNm5GXzlrcDhpd3J2YjVReVJSWEFBUUJIaDNmaThud2NaUEJNc2FjdDAwMlE0SzdlZHIxTV9BXzF5emRLeFdLT1l1TlBmMXp6VXhNZnh5UGdJY1ZhNVVpN0sxVGlkVnJQRHJvTEM1Zlg1UmVtSmJpbHkxeGZrXzR0ZWl6NmdqNGFpY0lyYi14VzNndllYXzRSYk9lcWdDcU9jUndjTkhLM0ttUm50djJqS2FQTFpQSjRCdlo3dmhRa0R30gHbAUFVX3lxTFBrd2hwbkJkSUNIWkdXYjd6S2dGM2t4LUhkaHgyU0RfdHBNSVY3Wkk0ZUNJdTJ6d3M3dFVTdW96clA0YklWRGd5dDJNYjFwTi1xTGhUeWpodUdraHBhekljUzBPYzFObzV5TElTbmhlYXozNzZ1b1RMSWFrR2pHbHJJM3h6TlphQ1oxSU9TNUtXV2wxT19zTE95LVZCb21yMnlmd1JCakRuNnVGcE56QmpyNWFWbnd2X3dCSl9Ca3RQbUV6dTZHbGw4UWxaNXQwdlF1d2pSM2EwNVVzMA?oc=5",
-  "published": "Wed, 02 Dec 2026 14:40:30 GMT",
-  "rule_note": "",
-  "commodity": "cobalt",
-  "country": "Congo (Kinshasa)",
-  "severity": 0.4,
-  "rule_id": "drc-cobalt-ban",
-  "source": "keyword-rule"
- },
- {
   "headline": "Shares in Chinese Cobalt Producers Jump After Congo Bans Exports - Bloomberg.com",
   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQVmdoOTViOUg5Tnl1Zk4zSmY0S3poT3JobHA4UmNEZmotbEhZb2E0Vjh4c1d5NW5NTEJyMjRLNHNLYkR6SGJuTjI5TWJEVklPeUhtMDNJMjlxeExmSjBrMnRxdWRrWndJWFVvdmY5YnVaMDkxWFpEQ3dVQm9CQUZuSXNieTNDV0hHUW1McUdvcGltcDZTaDhyZHV1VVJjQzV0YnJzOUFJazdDTU1FYjdHWldzZVlWQQ?oc=5",
   "published": "Mon, 23 Nov 2026 08:00:00 GMT",
+  "rule_note": "",
+  "commodity": "cobalt",
+  "country": "Congo (Kinshasa)",
+  "severity": 0.4,
+  "rule_id": "drc-cobalt-ban",
+  "source": "keyword-rule"
+ },
+ {
+  "headline": "Congo's Cobalt Export Ban Starts Monday: What It Means for Howmet, ATI and GM - Benzinga",
+  "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNRV9DVDl6TjNUR1ZsODBmdjlrc0F1dEVhaW0zdTdaZFpPVkhtV3NndnF6OXdpRHV2X2tFa1hjbV9qSVhiS1NDQlZuNjllQlJJVi1WYWZERFQ3MVFyNmpaSnFxZU9CSC1HYzd4NlRCa083NU02a19weWNQM1FwZWQ4ZGpoVjBaZnV5OC1SRVRXb1Zidk5ST0sxS3RvdndKbXVhNjRNOExjYU8wMVgxMXFyNVdLUHZUdGxHcFBNRi1waHR0MXl1SnJ1R0ZmeERKV3M?oc=5",
+  "published": "Sun, 29 Nov 2026 21:45:06 GMT",
   "rule_note": "",
   "commodity": "cobalt",
   "country": "Congo (Kinshasa)",
@@ -286,9 +286,20 @@
   "source": "keyword-rule"
  },
  {
-  "headline": "DR Congo cobalt export ban takes effect as Dangote refinery raises $2.05 billion - OkayAfrica",
-  "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNcURGWW8wWUhPTk96dEY1eEVLV291bkZKaFJXajB1OVg2cng1X2JYTUhsazVObjVFc3AxeW45VUExQ0g2Mmpwc0ozQ3J5ZWdIcDFfVVBGTDg4dVhya1lWc2tCdWxBYTlHeTFrS2Y2M09nWjlGTGhjNDVBNjF6eHVPeE51Q291bTJ0S2tnR2RUelV0dTdmeFM0NUEtMUpHQnR5UDZ3QmtVOXMxdmdqekRKcHJvNGU1ajJvNk55ZzhXY3I5bXFQb3d1aF9zdklUZnVBbGY1bGtxaDJBLWRveXI2LTBTa2pNOUNZUXFrSmx4c3E0ZzBHU2dTRElQQWRlVlJwYjJTRFVzdHo0ZVk?oc=5",
-  "published": "Mon, 30 Nov 2026 17:55:40 GMT",
+  "headline": "Congo artisanal cobalt miners fear deeper hardship after export ban takes effect - Devdiscourse",
+  "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQckpTRmpNS25XWlctbjlETXFuc3hWNm5GXzlrcDhpd3J2YjVReVJSWEFBUUJIaDNmaThud2NaUEJNc2FjdDAwMlE0SzdlZHIxTV9BXzF5emRLeFdLT1l1TlBmMXp6VXhNZnh5UGdJY1ZhNVVpN0sxVGlkVnJQRHJvTEM1Zlg1UmVtSmJpbHkxeGZrXzR0ZWl6NmdqNGFpY0lyYi14VzNndllYXzRSYk9lcWdDcU9jUndjTkhLM0ttUm50djJqS2FQTFpQSjRCdlo3dmhRa0R30gHbAUFVX3lxTFBrd2hwbkJkSUNIWkdXYjd6S2dGM2t4LUhkaHgyU0RfdHBNSVY3Wkk0ZUNJdTJ6d3M3dFVTdW96clA0YklWRGd5dDJNYjFwTi1xTGhUeWpodUdraHBhekljUzBPYzFObzV5TElTbmhlYXozNzZ1b1RMSWFrR2pHbHJJM3h6TlphQ1oxSU9TNUtXV2wxT19zTE95LVZCb21yMnlmd1JCakRuNnVGcE56QmpyNWFWbnd2X3dCSl9Ca3RQbUV6dTZHbGw4UWxaNXQwdlF1d2pSM2EwNVVzMA?oc=5",
+  "published": "Wed, 02 Dec 2026 14:40:30 GMT",
+  "rule_note": "",
+  "commodity": "cobalt",
+  "country": "Congo (Kinshasa)",
+  "severity": 0.4,
+  "rule_id": "drc-cobalt-ban",
+  "source": "keyword-rule"
+ },
+ {
+  "headline": "Congo's cobalt ban leads Africa's turn to China-style export controls on minerals - Yahoo Finance",
+  "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVENJWkdMVnlXSG0tS3RfMmpURGkydWVvU1luamI0eVk3bTllcEFzUUlpTUl0NG1ESS04OGFZS3NjSmxKY3pOTmpuMkJmLUJHUGZkLUk5S2FVNEtXUk8tVFdRTzA4Q0Y2SlpCM0dEMUszQm1tSFNKYmozNlE3UFQ2dTN2UE5nQTJiUTdyQnhPZ0JjUQ?oc=5",
+  "published": "Thu, 26 Nov 2026 08:00:00 GMT",
   "rule_note": "",
   "commodity": "cobalt",
   "country": "Congo (Kinshasa)",
@@ -308,6 +319,17 @@
   "source": "keyword-rule"
  },
  {
+  "headline": "DR Congo cobalt export ban takes effect as Dangote refinery raises $2.05 billion - OkayAfrica",
+  "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNcURGWW8wWUhPTk96dEY1eEVLV291bkZKaFJXajB1OVg2cng1X2JYTUhsazVObjVFc3AxeW45VUExQ0g2Mmpwc0ozQ3J5ZWdIcDFfVVBGTDg4dVhya1lWc2tCdWxBYTlHeTFrS2Y2M09nWjlGTGhjNDVBNjF6eHVPeE51Q291bTJ0S2tnR2RUelV0dTdmeFM0NUEtMUpHQnR5UDZ3QmtVOXMxdmdqekRKcHJvNGU1ajJvNk55ZzhXY3I5bXFQb3d1aF9zdklUZnVBbGY1bGtxaDJBLWRveXI2LTBTa2pNOUNZUXFrSmx4c3E0ZzBHU2dTRElQQWRlVlJwYjJTRFVzdHo0ZVk?oc=5",
+  "published": "Mon, 30 Nov 2026 17:55:40 GMT",
+  "rule_note": "",
+  "commodity": "cobalt",
+  "country": "Congo (Kinshasa)",
+  "severity": 0.4,
+  "rule_id": "drc-cobalt-ban",
+  "source": "keyword-rule"
+ },
+ {
   "headline": "Cobalt export ban returns in DR Congo as prices nearly halve - DNE Africa",
   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE05RmRGRTQ0dEU5MTNFcHRybF9hVzdBelZVamtRZ3dtTldpN0c2S3dLdnJtLWZUaUJNZzFzZWY4QXpqNkZ1RlMwNTNYV0dwOEZmU3RyLUx6ZWoyc05FeGMzNl9SLXBjdU0?oc=5",
   "published": "Thu, 26 Nov 2026 01:26:37 GMT",
@@ -319,9 +341,9 @@
   "source": "keyword-rule"
  },
  {
-  "headline": "Congo export ban fires ASX cobalt hopefuls onto the radar - Stockhead",
-  "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPaXFuMi1JQWtXX1pxZ09SSGZhUmp4anVRa1d4MDlKNllackFzdnFJNmdHSFdUR21SWlJYSVgxSHJBTzE4dWkyZnNXN2RIaWlIU2llbFRVSC1Ea2VxdllTd1FYWVBTY0JGV0NwSWQ4cWUzWEduMGw5ejB6TUJEZS1JMmNTTUNKNEwtbU96amVyeEdFWmpSVHlyNw?oc=5",
-  "published": "Tue, 01 Dec 2026 19:30:55 GMT",
+  "headline": "Congo cobalt ban lifts prices, Chinese miners jump - Briefs Finance",
+  "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNQkxzdVdzd08tRGh5bTZfeVZOU1h5MkUxOU8ya3IteUNaVUZ4VmtwS1BidEpjYVluTnhYWGotbjUzNi0wYjBCTlVaSFJPZnIwbEswWHMyWjdSVHFJa0w3M0VEMFo5QXo5VS1xWDVvSWI2UVNyeHAteDA3OTd0MlBiaEVZWi12clZLZktjOFpKSU8?oc=5",
+  "published": "Tue, 24 Nov 2026 08:00:00 GMT",
   "rule_note": "",
   "commodity": "cobalt",
   "country": "Congo (Kinshasa)",
@@ -330,9 +352,9 @@
   "source": "keyword-rule"
  },
  {
-  "headline": "Congo cobalt ban lifts prices, Chinese miners jump - Briefs Finance",
-  "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNQkxzdVdzd08tRGh5bTZfeVZOU1h5MkUxOU8ya3IteUNaVUZ4VmtwS1BidEpjYVluTnhYWGotbjUzNi0wYjBCTlVaSFJPZnIwbEswWHMyWjdSVHFJa0w3M0VEMFo5QXo5VS1xWDVvSWI2UVNyeHAteDA3OTd0MlBiaEVZWi12clZLZktjOFpKSU8?oc=5",
-  "published": "Tue, 24 Nov 2026 08:00:00 GMT",
+  "headline": "Congo export ban fires ASX cobalt hopefuls onto the radar - Stockhead",
+  "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPaXFuMi1JQWtXX1pxZ09SSGZhUmp4anVRa1d4MDlKNllackFzdnFJNmdHSFdUR21SWlJYSVgxSHJBTzE4dWkyZnNXN2RIaWlIU2llbFRVSC1Ea2VxdllTd1FYWVBTY0JGV0NwSWQ4cWUzWEduMGw5ejB6TUJEZS1JMmNTTUNKNEwtbU96amVyeEdFWmpSVHlyNw?oc=5",
+  "published": "Tue, 01 Dec 2026 19:30:55 GMT",
   "rule_note": "",
   "commodity": "cobalt",
   "country": "Congo (Kinshasa)",
