@@ -1,4 +1,4 @@
-# News-driven model brief — 2026-12-05
+# News-driven model brief — 2026-12-06
 
 Headlines matched by transparent keyword rules; severities are PRIORS,
 impacts are first-order model mechanics (incidence + linkages). The
@@ -43,11 +43,11 @@ substitution / input-cost); couplings are disputable seed-estimates.
 band is wide, the elasticities are doing the work, not the event.
 ```
 
-_20 corroborating headline(s):_
-- [Congo artisanal cobalt miners fear deeper hardship after export ban takes effect - Mining.com](https://news.google.com/rss/articles/CBMirAFBVV95cUxNSEpsYk1Lc0RxbmVLUy11dDlrQllacFVVLUd6VEZZUFFhU1J3SlJmbHNGd09wcWtuUjVlYzk1SjEyR00zbVFuNnpCSTJnTUo2a05GM3hvdEF4SWdfOVBjNElZOUpYdTRrZ1lYMVpKVVk0UjViRTZ1ajhOa2pvZjlkb3hrdVVRdTVsRnZab3FXZHFXeXhzTGZmSDhnZ2dzdlFpMmF6MEdvRU9WM3l4?oc=5)
+_19 corroborating headline(s):_
 - [DR Congo reimposes cobalt export ban to shore up prices - Financial Times](https://news.google.com/rss/articles/CBMihAFBVV95cUxPdDlUMkllU3dBRlJvSFNmSE1hSzZfRE9qYlM3Um0zZnE0cW4yUDlEa09MUjM4bHNhdUNWRVc4TnRvWnZSWDJkd1lTcU5KdmI1ek85MzdLcGNhampzNlhBdXFrVGJSSHpkSERiQTNPZnZLVXdFcmRic1ZIaHNLWVNfeDByNlI?oc=5)
+- [Congo artisanal cobalt miners fear deeper hardship after export ban takes effect - Mining.com](https://news.google.com/rss/articles/CBMirAFBVV95cUxNSEpsYk1Lc0RxbmVLUy11dDlrQllacFVVLUd6VEZZUFFhU1J3SlJmbHNGd09wcWtuUjVlYzk1SjEyR00zbVFuNnpCSTJnTUo2a05GM3hvdEF4SWdfOVBjNElZOUpYdTRrZ1lYMVpKVVk0UjViRTZ1ajhOa2pvZjlkb3hrdVVRdTVsRnZab3FXZHFXeXhzTGZmSDhnZ2dzdlFpMmF6MEdvRU9WM3l4?oc=5)
 - [Congo Banks on Another Cobalt Ban. China May Bet Against Congo. - The China-Global South Project](https://news.google.com/rss/articles/CBMihgFBVV95cUxOcGJTN2daWlpDQXNzS1JSVzJVaUlXWlhWSlpOamVSMmtFX3otTlA0aWp6a1ZIZUNGeG1DM0hNMV9YS0ZDYnJXVk1QN1NkemM2NW5yOVhzRjRmNzMyWHJmbGtrTjQ3THdSQk9UcHVuMjZfZVBjNWQ1ZGZrbk05T1BEZTViaXBxQQ?oc=5)
-- …and 17 more
+- …and 16 more
 
 ## Winter weather may cut Russian grain exports via Baltic ports by a quarter, Sovecon says - Reuters
 *Thu, 03 Dec 2026 07:30:00 GMT* — [source](https://news.google.com/rss/articles/CBMizAFBVV95cUxPRlZmS1BXV3hHcVc2YjFKSVMzb3Z5ZE0xTGtDS2dJMVUtUVBEZ2FXNUFoRDhGTDZGMm13aGdUR3hHZWNNMm4zR3YyOGVsSTA5TTFlZHhuTVBJLU5ScjNOLTM4MU03dUNoajFEa0pmcmJyVTBiSlBfbUhhMW51SXpsUXg0MnRuT1ZCV19TcTB6dU5Dd0l4ekMtbVVsUW4za2RONEtia1V0dHBVZkE4R3k4WGxCd3ZVc2ZYdlpaZ25VeFdkQjlvY0ZFRlYwSks?oc=5)
