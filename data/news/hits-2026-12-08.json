@@ -1,8 +1,41 @@
 [
  {
+  "headline": "Qatari LNG Tanker Ablaze After Strike in Strait of Hormuz - Crude Oil Prices Today | OilPrice.com",
+  "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQbTVkS0RPSHd3RE81OHJXX1MzTVp5ZTZhZWVoZUQtU2xZR1ZwV3c1Z1lIS0pEZXpTeTJZc2ZzMjFoWWV6Yy03NnZsTk5DMnFRTXJIRUJST1d4T0Q0bEdZS2VfTldlaHEyUVhHOGxiMFlUYWQtWjFGTUpRUVVGV3lxZVJJeTBJVzY1TGtoVjZXVzdPdFlDT0p4aWhRRUpobHIwME5XRmx5OWx6Y0N0TXpZT0V4SdIBuAFBVV95cUxNT0hlOVZTZDV2NkZSTnZIOWJtTjhiOVE0M29rUEx3YUFyOGIzWkxPcHgzc2dlVDB0VWFUSFFiSHlyekdwNC02TkUyeGVobGtLZndMVGlNSXRtYU9ub2pwVGc2YTlWSG9QNmtoendQNmNvNnlnZWJUNm1ZZGxndGU5MlJLcWdIdkRUeG1RM2xoMW9SazBJb2U4Mk5lbWJvbjNtZXdmaEhSRUNzSTZjcVNXbXpsQTZvLUNF?oc=5",
+  "published": "Tue, 08 Dec 2026 09:15:00 GMT",
+  "rule_note": "transit proxy on Gulf supply",
+  "commodity": "crude-oil",
+  "country": "Saudi Arabia",
+  "severity": 0.2,
+  "rule_id": "hormuz",
+  "source": "keyword-rule"
+ },
+ {
+  "headline": "Oil prices slip as supply outlook offsets Hormuz risks - Anadolu Ajans\u0131",
+  "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPS0hqcWctZmF3Q1E4VjlaYnNuNzJSNnFGc1lLRjF5UUpuRG9RVkpjYW9UTFE5cld5QU1UWmVNQ3pZcTNfem1nYVlST3dsUERuTldZcVFlZzJaWUVmSmQzaVBBMDhKXzFFWGdDRFR0TFFpY3lacG01UUVFQnFkMzNWNXVWY2JIdXR1NFV5RXZYZG03ekZDbzFYMUF1VFHSAaQBQVVfeXFMTVlTSF8xYTJEX3gxaHB3OXllWmQ4LTllOFZMWDBKQ3VuRTV2SVFLRkRNNE5zN1ZIazFneUYxWlhmZzZsNUN0cG9NQS1rZ1o5YnliR19KS24wc3YxVlh6dkxPdXdxeE1JUjZkZW11bUlXVy1fdEhKVy1xR0IwT0xmSUhLOVRlc0tXSDEwTzk5djQyamZPakVvTmVXeGxleElOelRQZUk?oc=5",
+  "published": "Tue, 08 Dec 2026 08:00:27 GMT",
+  "rule_note": "transit proxy on Gulf supply",
+  "commodity": "crude-oil",
+  "country": "Saudi Arabia",
+  "severity": 0.2,
+  "rule_id": "hormuz",
+  "source": "keyword-rule"
+ },
+ {
   "headline": "Why oil prices have plunged 20% while the Strait of Hormuz is still blocked - Business Insider",
   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOX3JmTHM2TFlmS0sybGY1aXZhNGpnR0dNXzFmUl9XX3VDZVNFVnRRUmdwZ3lSU0haV1QtTE5qUlZrSjcwcFV2SDczaktuTnBfRHQ5ZTVMTl9PWGxMejEyTFgyYi1WaEZaTDFlaC1TZGU1djNJanJWSVlzLUdabmc1Qzc5MWVzQTVVMHI1NmUtUUdPQ2R5SGc?oc=5",
   "published": "Mon, 07 Dec 2026 18:04:00 GMT",
+  "rule_note": "transit proxy on Gulf supply",
+  "commodity": "crude-oil",
+  "country": "Saudi Arabia",
+  "severity": 0.2,
+  "rule_id": "hormuz",
+  "source": "keyword-rule"
+ },
+ {
+  "headline": "Fitch: Navigation in the Strait of Hormuz and Increased Oil Production resumed to Drive Sharp Acceleration in Gulf Economic Growth by 2027 - \u0635\u062d\u064a\u0641\u0629 \u0645\u0627\u0644",
+  "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPUFB0SFVNal9NcTFXOUhmQWVNRmZDeXRtQklZbnViM3d1WGxtTmlhOFJJSnpEQTJUUVpYRVlLWHBham43NllQUi1tWFY3Uzdma3Vtd3ZqUmVSSzlvVE53NkRxclplR3kyaFliWWJQRTJvRWUyTVdMZzhuSmNKOE1YQTVTUzByLVdNeE41TzBiT05mOFQtdWtOaw?oc=5",
+  "published": "Tue, 08 Dec 2026 14:19:40 GMT",
   "rule_note": "transit proxy on Gulf supply",
   "commodity": "crude-oil",
   "country": "Saudi Arabia",
@@ -22,64 +55,9 @@
   "source": "keyword-rule"
  },
  {
-  "headline": "Oil prices rise amid Strait of Hormuz supply concerns - Anadolu Ajans\u0131",
-  "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPUzVWTE5fb04wTW5zY09TNzhZcjlDWVhIaGRfbXJLcmc5RVJldV94SDRjOUxmYnY1SnFsdDZxazB0T1VubUUwT3NDY3QwMm5LLXJDVC0wLW02RjRjWVVlNEs1b3o5eEtVdUR1SFZuT1pkeXJUcUlBQ3RmdmtSd052WmM4dDhfV1NYeHVwdEpQVXp4QWFIUjhYNkRfUQ?oc=5",
-  "published": "Wed, 02 Dec 2026 07:30:16 GMT",
-  "rule_note": "transit proxy on Gulf supply",
-  "commodity": "crude-oil",
-  "country": "Saudi Arabia",
-  "severity": 0.2,
-  "rule_id": "hormuz",
-  "source": "keyword-rule"
- },
- {
-  "headline": "Inventory build overshadows Strait of Hormuz risks as WTI Oil slumps - www.tmgm.com",
-  "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOSFdzdy0wRkNaNzYxWTdsY0hOc05zVkNjQkxDZU5yN3cxa0pBaHJjcWN0YWlTVW5UYWZYc3F6VThUZFpKQ3AzMGw2aVhONXVZbUd2a3ROQ1Z1LWtTZHFyQjJVVk13MjhiM1RFMlVINWdOZmdJOTNqVjRxdEEweXpBY0tEdGJXMmNTMmxyUDBpQVA1UWpTd2VFVVYtQW54bUhlTTRWWXBIa2t1TkNpdFRjOFpvNUtURWt0SXdnV1lCRkRYZnJLT0xmdFNHVUhxMXNl?oc=5",
-  "published": "Fri, 04 Dec 2026 19:31:53 GMT",
-  "rule_note": "transit proxy on Gulf supply",
-  "commodity": "crude-oil",
-  "country": "Saudi Arabia",
-  "severity": 0.2,
-  "rule_id": "hormuz",
-  "source": "keyword-rule"
- },
- {
-  "headline": "WTI Oil returns above $83.00 amid increasing attacks on the Strait of Hormuz - FXStreet",
-  "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOdTJFRE5Yc1QzSXNWb2oydFdhSmZXT3VfYk9mZHhZbmFfNDZmc0FjLVVObm9fcDhMZHJaX3NMZkRic0Fibldtbk9hcl8weHA0WGNEMDRwOGRRSnhYM0RFbHY1MkFXbkVNcjhsT0s3cG5yYThpUlZvVFdocmVtZTdib1RNdlJ0U1hYQllPbXhtVUN4Nmc2SExoeXZLWDBUUWtuUjZJai1mWUlmYnFyQnhLbXlqbw?oc=5",
-  "published": "Tue, 01 Dec 2026 13:03:32 GMT",
-  "rule_note": "transit proxy on Gulf supply",
-  "commodity": "crude-oil",
-  "country": "Saudi Arabia",
-  "severity": 0.2,
-  "rule_id": "hormuz",
-  "source": "keyword-rule"
- },
- {
-  "headline": "Iranian Oil Is Trickling Through the U.S. Blockade of Hormuz - WSJ",
-  "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQM3BEcjZlVDExaGJxWUdzWDRmdDZiN21iTXdVZXQxcjNVZUlrWXBTR2RpVHB3UW5wZFhDNC1ZTjdEQld6b094MkJ2aGFDbUZEZnd3VTBKNWt0cTFBbVlyWWU0emxZVUpFVTctXzZuQ0RhekdDZzYtRkw5NThvcC1ROHIxajdySDdXYkQzUkRFYlB3MEdJbG53ZjBNYXA3NFI5UV9yNXJOaVctUQ?oc=5",
-  "published": "Wed, 02 Dec 2026 02:00:00 GMT",
-  "rule_note": "transit proxy on Gulf supply",
-  "commodity": "crude-oil",
-  "country": "Saudi Arabia",
-  "severity": 0.2,
-  "rule_id": "hormuz",
-  "source": "keyword-rule"
- },
- {
-  "headline": "Brace for a Flood of Oil as Soon as Hormuz Reopens - Energy News, Top Headlines, Commentaries, Features & Events - EnergyNow.com",
-  "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNOTFYWVNsLXNBcUlydnp5UUdZdmpTczd3dlpPazc4NjhiUmxwX2d4RUZtSjBOY0E1cUdyVEdwNDktdm9OcXExSXY1YlRhbGdVMGV5NHZTQzZ5MVdsTnRST3dpOUQxQzl6OUJKa19xam5ZLWpLTzZLNHNWU2hOU0hOV3puT002NUZy?oc=5",
-  "published": "Sat, 28 Nov 2026 01:32:54 GMT",
-  "rule_note": "transit proxy on Gulf supply",
-  "commodity": "crude-oil",
-  "country": "Saudi Arabia",
-  "severity": 0.2,
-  "rule_id": "hormuz",
-  "source": "keyword-rule"
- },
- {
-  "headline": "WTI Oil climbs back above $83.00 amid mounting attacks on the Strait of Hormuz - www.tmgm.com",
-  "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPd1lXWlEzcjM3V1gzYVVwU3g0bVBvRTdIdE9ZRlJwRzRXdkxiRmdqdnVxRC1hWWpQck1IUjB4MzVCSHJzemtiUUVMT1BSTVRPWVZpdGtyUUlodjlqS2RJY1dTUXcxU1hPSmM5Q2V1dkxpSUZXUDc1QXBlYUpQS19wR1lGbHhIcEdCX01QbDVDTzRrVVl2MW9GVUJETk9LRndNTHE0QlVYajN1bmtLclRiOW45OWEyc010QzlzSEdrSEpKQkdWVjVkdlhMTENoYWJFQnk5NjFR?oc=5",
-  "published": "Tue, 01 Dec 2026 13:20:11 GMT",
+  "headline": "Tankers burn while oil gets cheaper: Why threats in the Strait of Hormuz are not supporting global prices - The New Voice of Ukraine",
+  "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOS0J6Rk44V2ZGTWtoM0wtVktvMDFtMUh1MVM3NnM5eTQ3X2tJRy1wSE14NVBSdHFITGNoNUk3eWlKVURfeWpBMkg0LVhEeTF3VV8ybE53b2R6ZHVpYk1TU1N2OGZKYVF0TDFVN0FPZ3lHd2pOMUtzMlNtSTlhMGhQakxEa0FSZkRYZzg5YlNPZVJmQW5BSkgzWE9rZC1feUhQbmJtcU5teUNPVVJBMWZrZ2dYQlozaE1ZbnF2emZiUdIBuAFBVV95cUxPQ2NIenRmMVBGMlJUT2k4Ul9RakZHYUwyYjg3UzZBN1VJZHgzdmpPWGh5UWV4OWVYanZRMFNNc0lhRVdLWGg0dWltdFJyMWZjeWQ3SElGVHZCNzZqdzlPYjFNaDRlaVNYdFZqN0JxUDNOTlI4Vm92NXZmWVRQVThMRWRKMjlFNURNeXV0eG1COEpzc2ltY2RFbld2eFhYY08zVktZanQwUjBPb3E5Z3lKdno3dDNpS3hY?oc=5",
+  "published": "Tue, 08 Dec 2026 10:49:00 GMT",
   "rule_note": "transit proxy on Gulf supply",
   "commodity": "crude-oil",
   "country": "Saudi Arabia",
@@ -99,31 +77,31 @@
   "source": "keyword-rule"
  },
  {
+  "headline": "Brace for a Flood of Oil as Soon as Hormuz Reopens - Energy News, Top Headlines, Commentaries, Features & Events - EnergyNow.com",
+  "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNOTFYWVNsLXNBcUlydnp5UUdZdmpTczd3dlpPazc4NjhiUmxwX2d4RUZtSjBOY0E1cUdyVEdwNDktdm9OcXExSXY1YlRhbGdVMGV5NHZTQzZ5MVdsTnRST3dpOUQxQzl6OUJKa19xam5ZLWpLTzZLNHNWU2hOU0hOV3puT002NUZy?oc=5",
+  "published": "Sat, 28 Nov 2026 01:32:54 GMT",
+  "rule_note": "transit proxy on Gulf supply",
+  "commodity": "crude-oil",
+  "country": "Saudi Arabia",
+  "severity": 0.2,
+  "rule_id": "hormuz",
+  "source": "keyword-rule"
+ },
+ {
+  "headline": "Inventory build overshadows Strait of Hormuz risks as WTI Oil slumps - www.tmgm.com",
+  "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOSFdzdy0wRkNaNzYxWTdsY0hOc05zVkNjQkxDZU5yN3cxa0pBaHJjcWN0YWlTVW5UYWZYc3F6VThUZFpKQ3AzMGw2aVhONXVZbUd2a3ROQ1Z1LWtTZHFyQjJVVk13MjhiM1RFMlVINWdOZmdJOTNqVjRxdEEweXpBY0tEdGJXMmNTMmxyUDBpQVA1UWpTd2VFVVYtQW54bUhlTTRWWXBIa2t1TkNpdFRjOFpvNUtURWt0SXdnV1lCRkRYZnJLT0xmdFNHVUhxMXNl?oc=5",
+  "published": "Fri, 04 Dec 2026 19:31:53 GMT",
+  "rule_note": "transit proxy on Gulf supply",
+  "commodity": "crude-oil",
+  "country": "Saudi Arabia",
+  "severity": 0.2,
+  "rule_id": "hormuz",
+  "source": "keyword-rule"
+ },
+ {
   "headline": "Stranded Oil Is Streaming Out of Hormuz as Deal Takes Effect - EnergyNow.com",
   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPTXpUQjhXaVdNSFRSRTZ2RTdkcGZVSENTeEhFOHN6aGlELWV5ZVlERTV1QWt0eE1paTE1OFpCXzEtTGo4YXBUejRCMjNmcGktMUFSZmw3Rm9DNkRldmQxXzZKUW83dWE3dVVaOUIxMDIyRTg1ZGhuOWRKbHZHbV8wREc2M0V3SnVqb095Q0pvRzN0TjdwQWc?oc=5",
   "published": "Wed, 25 Nov 2026 22:25:36 GMT",
-  "rule_note": "transit proxy on Gulf supply",
-  "commodity": "crude-oil",
-  "country": "Saudi Arabia",
-  "severity": 0.2,
-  "rule_id": "hormuz",
-  "source": "keyword-rule"
- },
- {
-  "headline": "Venezuela oil deal makes Strait of Hormuz \u2018non-factor\u2019 for Western Hemisphere - Ocean Energy Resources",
-  "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQb0g5Uk5DRmhTbVZFWVpGd1RWZV9wT01xc1ppOEpkOUMxVFJDOC00N3VmZjdTblJDZG1WTUZTUFdQNDRDTWtwV01mQ21OMEtBSmhMekN5QmVPekxPWVZuOGxOS1drZlRJSF92UGRxZUZXc2ZNeUU3TlZpTG9wM1c2cmZJQmpVU0F6OHJBQVFWdGl5a3VNRUhCRl8xWmw5NmFqa0tfcThCQllTdGppV3QzY3VxZmZaMVFDUnZYMUp3?oc=5",
-  "published": "Tue, 24 Nov 2026 08:00:00 GMT",
-  "rule_note": "transit proxy on Gulf supply",
-  "commodity": "crude-oil",
-  "country": "Saudi Arabia",
-  "severity": 0.2,
-  "rule_id": "hormuz",
-  "source": "keyword-rule"
- },
- {
-  "headline": "Iran Threatens Gulf Oil Terminals So Strait Of Hormuz Won\u2019t Matter - https://houseofsaud.com/",
-  "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9DaExna1Q0QU1jNkhpanpqSHF0ZVVUTEVuSWRLaHptZjVCQk1HcmhYM2FXZm5FNXJLVU4yQk1iWjNmQzc1M05adGVtRE8zaVpLYkhLeGpPZFBnV3UzelRUMlNQd3RlYWRyYTJzczAzT2E1aFkzWjZuNzJmYWJtZw?oc=5",
-  "published": "Wed, 02 Dec 2026 22:03:38 GMT",
   "rule_note": "transit proxy on Gulf supply",
   "commodity": "crude-oil",
   "country": "Saudi Arabia",
@@ -198,42 +176,9 @@
   "source": "keyword-rule"
  },
  {
-  "headline": "China\u2019s cobalt firms race to beat DR Congo\u2019s export ban on battery material - South China Morning Post",
-  "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQWlFqZTE1NzRhbW1kejFKakZuUlRSaGtVU3d5aVhaLWlpcGV3LXptZjROUkpmREVwTDFzeXItZ1B6SUVOSjVENWdZN3RzOUw3TE92VHhHUElmLUJMR1FIeDVHSno1NVE1bVU5WGdJR29Ncm1iTmE2U1pjSXJEcDZubkJpdEc2R1pUT1pUb2ZFLVlVcjBtZUxRQzRoOE1La2poVzRVWW5fZFVNeS1DbmhHRGpoV1plbEtRNFAxS0EzTjRDMy1JWUFjVjgxaVTSAcwBQVVfeXFMUDBSRkJJZzZpeV80MFhPSUdlMmc5MW11a1FqeFFySk9MTF9kcFBCa2s5ZTJSVno2ODFuejZDRTRPX0ZKTDRLa1VRTUNNZDdOZE0zbU1mZU0wblk2eXYwczVYZVlQZUFvZE9NN2g2aDk2c3FJMHFBTXZicjdUOVNGWDZIdTRva0RsREtUUjZUUjhUMG5fczk2eWRjYUo2NUZ0dGx2Vzc3TFN3elYwdlI0MEdxanFBX2IzbzZDM1Etd0p3WFhxcGJOYWJNbXMt?oc=5",
-  "published": "Tue, 24 Nov 2026 08:00:00 GMT",
-  "rule_note": "",
-  "commodity": "cobalt",
-  "country": "Congo (Kinshasa)",
-  "severity": 0.4,
-  "rule_id": "drc-cobalt-ban",
-  "source": "keyword-rule"
- },
- {
   "headline": "Cobalt price jumps 33% ahead of Congo export ban - northernminer.com",
   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPbDZoSUoyYmR6UVFhNjFqb2hFZkxXNUppWHU0MDhyRW5rVjNCdllXel9hUkNHekpSVXoxMVpoblB2bGZ6dENoYVlDTGtlNXo4TnFUN216OGc1WHlPcHFNb2VuYktuWnFJbGdNZHJPR2Z1RzJfWGIxalNXcjdUSlNMUWFCbHh6WHh5RlFja09qYkJ4Zw?oc=5",
   "published": "Thu, 26 Nov 2026 08:00:00 GMT",
-  "rule_note": "",
-  "commodity": "cobalt",
-  "country": "Congo (Kinshasa)",
-  "severity": 0.4,
-  "rule_id": "drc-cobalt-ban",
-  "source": "keyword-rule"
- },
- {
-  "headline": "DRC temporarily suspends cobalt exports - S&P Global",
-  "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNQnpHSV9ueXQtdVJnRkd3Qkt1ZzVEM0VnZ2dEMk1JNUxQTWVfZExZSUZEX09nSDVSMlNzVVhOV3JGZzJsX3pMZ1hWWnhHeFVSUzdfWU1KcjJDTlBmd3pPelB3dDdUNzNRLVZBbjl0OUo3RDlQV2RHaHFsU1VSdll5ZnlNeTN5NW1TWXotMFoteUMydWlyMWp2dFpEWVdTYTltOUdQQkNfdE9zNEVQcENJNGlhazg?oc=5",
-  "published": "Tue, 24 Nov 2026 06:11:24 GMT",
-  "rule_note": "",
-  "commodity": "cobalt",
-  "country": "Congo (Kinshasa)",
-  "severity": 0.4,
-  "rule_id": "drc-cobalt-ban",
-  "source": "keyword-rule"
- },
- {
-  "headline": "Congo's Cobalt Ban Lifts Prices, Favoring Metal Already Outside Congo - Crux Investor",
-  "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQekJIaWVZWjVqRklwZXJNNlRzS3hNaG1SX0hseVVMaVNDUTZpTkRZTmF4QlN2QkFhZmg4WGxValh2Vk5saUJnTkIxWTYxU0xFRUFuOVNhUGdWOWpwUUVXZFpjMktOMHBJUDVza1FtMHJBWlhBeDEwVzhwVDFxclFmbTM1ZnZlMUdYV3hNWTJWODFLQ0Fsc1BxbENHYTNQeDFWNWIySA?oc=5",
-  "published": "Tue, 01 Dec 2026 08:00:00 GMT",
   "rule_note": "",
   "commodity": "cobalt",
   "country": "Congo (Kinshasa)",
@@ -275,31 +220,20 @@
   "source": "keyword-rule"
  },
  {
+  "headline": "Congo's Cobalt Ban Lifts Prices, Favoring Metal Already Outside Congo - Crux Investor",
+  "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQekJIaWVZWjVqRklwZXJNNlRzS3hNaG1SX0hseVVMaVNDUTZpTkRZTmF4QlN2QkFhZmg4WGxValh2Vk5saUJnTkIxWTYxU0xFRUFuOVNhUGdWOWpwUUVXZFpjMktOMHBJUDVza1FtMHJBWlhBeDEwVzhwVDFxclFmbTM1ZnZlMUdYV3hNWTJWODFLQ0Fsc1BxbENHYTNQeDFWNWIySA?oc=5",
+  "published": "Tue, 01 Dec 2026 08:00:00 GMT",
+  "rule_note": "",
+  "commodity": "cobalt",
+  "country": "Congo (Kinshasa)",
+  "severity": 0.4,
+  "rule_id": "drc-cobalt-ban",
+  "source": "keyword-rule"
+ },
+ {
   "headline": "Congo artisanal cobalt miners fear deeper hardship after export ban takes effect - Devdiscourse",
   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQckpTRmpNS25XWlctbjlETXFuc3hWNm5GXzlrcDhpd3J2YjVReVJSWEFBUUJIaDNmaThud2NaUEJNc2FjdDAwMlE0SzdlZHIxTV9BXzF5emRLeFdLT1l1TlBmMXp6VXhNZnh5UGdJY1ZhNVVpN0sxVGlkVnJQRHJvTEM1Zlg1UmVtSmJpbHkxeGZrXzR0ZWl6NmdqNGFpY0lyYi14VzNndllYXzRSYk9lcWdDcU9jUndjTkhLM0ttUm50djJqS2FQTFpQSjRCdlo3dmhRa0R30gHbAUFVX3lxTFBrd2hwbkJkSUNIWkdXYjd6S2dGM2t4LUhkaHgyU0RfdHBNSVY3Wkk0ZUNJdTJ6d3M3dFVTdW96clA0YklWRGd5dDJNYjFwTi1xTGhUeWpodUdraHBhekljUzBPYzFObzV5TElTbmhlYXozNzZ1b1RMSWFrR2pHbHJJM3h6TlphQ1oxSU9TNUtXV2wxT19zTE95LVZCb21yMnlmd1JCakRuNnVGcE56QmpyNWFWbnd2X3dCSl9Ca3RQbUV6dTZHbGw4UWxaNXQwdlF1d2pSM2EwNVVzMA?oc=5",
   "published": "Wed, 02 Dec 2026 14:40:30 GMT",
-  "rule_note": "",
-  "commodity": "cobalt",
-  "country": "Congo (Kinshasa)",
-  "severity": 0.4,
-  "rule_id": "drc-cobalt-ban",
-  "source": "keyword-rule"
- },
- {
-  "headline": "Congo cobalt ban lifts prices, Chinese miners jump - Briefs Finance",
-  "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNQkxzdVdzd08tRGh5bTZfeVZOU1h5MkUxOU8ya3IteUNaVUZ4VmtwS1BidEpjYVluTnhYWGotbjUzNi0wYjBCTlVaSFJPZnIwbEswWHMyWjdSVHFJa0w3M0VEMFo5QXo5VS1xWDVvSWI2UVNyeHAteDA3OTd0MlBiaEVZWi12clZLZktjOFpKSU8?oc=5",
-  "published": "Tue, 24 Nov 2026 08:00:00 GMT",
-  "rule_note": "",
-  "commodity": "cobalt",
-  "country": "Congo (Kinshasa)",
-  "severity": 0.4,
-  "rule_id": "drc-cobalt-ban",
-  "source": "keyword-rule"
- },
- {
-  "headline": "China cobalt prices surge to three-month high as Congo bans exports - Kitco",
-  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQaUxVTm92Q1VVbXhlSFJWWDZhczcyUV9oNzNUVXp4SnhyYTdpUFRGV1Z0bzhGM3Y4WTdOLXEzRURScEdxUDJIdTZtNURfX1M3d1VmNk84UW5YUGhVSEZQWkV4dmI5S1N0dmtPMENrZ1pNNmg2UnloLTFndDFFUDh1S3FnaDFKYUROeUEySlY1enlZN2VsaTJXclpKNk8yUE1pQ3c4aTB3Q2IwdUpLeUhsWmNR?oc=5",
-  "published": "Tue, 24 Nov 2026 08:00:00 GMT",
   "rule_note": "",
   "commodity": "cobalt",
   "country": "Congo (Kinshasa)",
@@ -319,9 +253,9 @@
   "source": "keyword-rule"
  },
  {
-  "headline": "Russian grain export slowdown could open opportunities for U.S. wheat - AgroLatam",
-  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNVS00MDRXZ2poajhnZmdZcTVqakpXV2ZUbTNjOUxHaEQ5TWN4VmhzbUFtUFRnazY0NEs4eW5Tb2x3dVlBTmV5UFZtVlZ1TWp6MVhYbHJuZkVJbFIxUlZJMVc4Q1Zhd3daUVV1OXdlN1FMSzdqUGdzVVZDSTlUZlNCWEFfcHEzN1ZqSWVQSlc0Z2pPMWkxMTM0SXdyeXg5LW5TVWhwRUZ1aw?oc=5",
-  "published": "Thu, 03 Dec 2026 09:53:14 GMT",
+  "headline": "Wheat Price Russia, 8 Dec 2026: Export Market Firms on Risk - CMB News",
+  "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNWmQzWUQ3cVdTdWg3NUQxVW5kYUtXNlNHcHFJR2w3YWRLWkdVck9RMGE1UnJpQ2RqSHFsX3pOTEtwdDUyM25JZzEzdVZkWTNWVDZUd3BOOWhEeXVXV1NwbHpoVVpTeDFrLXByWlhnX3d0NDVCSWpFRTJIMmpjeDBCLWtnUThyR2VFMHhZWDg4Z05JVlZa?oc=5",
+  "published": "Tue, 08 Dec 2026 07:12:14 GMT",
   "rule_note": "",
   "commodity": "wheat",
   "country": "Russia",
@@ -330,9 +264,9 @@
   "source": "keyword-rule"
  },
  {
-  "headline": "Black Sea Attacks Threaten Ukraine Grain Exports and 2027 Crops - DTN Progressive Farmer",
-  "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNeTROMm0ycmxRVllqWS1vZHpwSlNLV0VFMjN6SHEyVUs3NkNJMFJ5U0s0RjlIa2U4WGhvZlBSb2o4MFBKWklSLTNvdUp6VFd6NUNxS0VoeXFMWG5OUW9SQk5BNEZpUi1NWUp4WE54SGFqWk1rYmR5MWJOZ1ZFTUFMaVoydGpfWTFreklqRWxlYzZidEc5eEUzdFVQVC1XOGkwZ2l1OVBwTExLdC1JWVdYRFN6MDlYUQ?oc=5",
-  "published": "Tue, 24 Nov 2026 08:00:00 GMT",
+  "headline": "Russian grain export slowdown could open opportunities for U.S. wheat - AgroLatam",
+  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNVS00MDRXZ2poajhnZmdZcTVqakpXV2ZUbTNjOUxHaEQ5TWN4VmhzbUFtUFRnazY0NEs4eW5Tb2x3dVlBTmV5UFZtVlZ1TWp6MVhYbHJuZkVJbFIxUlZJMVc4Q1Zhd3daUVV1OXdlN1FMSzdqUGdzVVZDSTlUZlNCWEFfcHEzN1ZqSWVQSlc0Z2pPMWkxMTM0SXdyeXg5LW5TVWhwRUZ1aw?oc=5",
+  "published": "Thu, 03 Dec 2026 09:53:14 GMT",
   "rule_note": "",
   "commodity": "wheat",
   "country": "Russia",
