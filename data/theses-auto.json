@@ -286,5 +286,21 @@
   "basis": "Ukraine eyes Belarus rail route to dodge Russian attacks on grain exports - TVP World",
   "rule_id": "blacksea-wheat",
   "source": "keyword-rule"
+ },
+ {
+  "id": "auto-2026-12-copper-indonesia",
+  "created": "2026-12-10",
+  "commodity": "copper",
+  "country": "Indonesia",
+  "severity": 0.3,
+  "claim": "news-implied supply event (Indonesia copper -30% prior): price prints \u2265+5% vs entry within 6m",
+  "metric": "price_change",
+  "min_move_pct": 5.0,
+  "horizon_months": 6,
+  "entry_date": "2026-10-01",
+  "entry_price": 14507.9736363636,
+  "basis": "Copper price jumps on Grasberg grind, Escondida escalation - Mining.com",
+  "rule_id": "grasberg",
+  "source": "keyword-rule"
  }
 ]
