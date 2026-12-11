@@ -1,4 +1,4 @@
-# News-driven model brief — 2026-12-10
+# News-driven model brief — 2026-12-11
 
 Headlines matched by transparent keyword rules; severities are PRIORS,
 impacts are first-order model mechanics (incidence + linkages). The
@@ -38,14 +38,14 @@ substitution / input-cost); couplings are disputable seed-estimates.
 band is wide, the elasticities are doing the work, not the event.
 ```
 
-_6 corroborating headline(s):_
+_7 corroborating headline(s):_
 - [Stranded Oil Is Streaming Out of Hormuz as Deal Takes Effect - EnergyNow.com](https://news.google.com/rss/articles/CBMilgFBVV95cUxPTXpUQjhXaVdNSFRSRTZ2RTdkcGZVSENTeEhFOHN6aGlELWV5ZVlERTV1QWt0eE1paTE1OFpCXzEtTGo4YXBUejRCMjNmcGktMUFSZmw3Rm9DNkRldmQxXzZKUW83dWE3dVVaOUIxMDIyRTg1ZGhuOWRKbHZHbV8wREc2M0V3SnVqb095Q0pvRzN0TjdwQWc?oc=5)
 - [Qatari LNG Tanker Ablaze After Strike in Strait of Hormuz - Crude Oil Prices Today | OilPrice.com](https://news.google.com/rss/articles/CBMiswFBVV95cUxQbTVkS0RPSHd3RE81OHJXX1MzTVp5ZTZhZWVoZUQtU2xZR1ZwV3c1Z1lIS0pEZXpTeTJZc2ZzMjFoWWV6Yy03NnZsTk5DMnFRTXJIRUJST1d4T0Q0bEdZS2VfTldlaHEyUVhHOGxiMFlUYWQtWjFGTUpRUVVGV3lxZVJJeTBJVzY1TGtoVjZXVzdPdFlDT0p4aWhRRUpobHIwME5XRmx5OWx6Y0N0TXpZT0V4SdIBuAFBVV95cUxNT0hlOVZTZDV2NkZSTnZIOWJtTjhiOVE0M29rUEx3YUFyOGIzWkxPcHgzc2dlVDB0VWFUSFFiSHlyekdwNC02TkUyeGVobGtLZndMVGlNSXRtYU9ub2pwVGc2YTlWSG9QNmtoendQNmNvNnlnZWJUNm1ZZGxndGU5MlJLcWdIdkRUeG1RM2xoMW9SazBJb2U4Mk5lbWJvbjNtZXdmaEhSRUNzSTZjcVNXbXpsQTZvLUNF?oc=5)
 - [Oil prices rise due to tensions in Hormuz - Inspenet](https://news.google.com/rss/articles/CBMie0FVX3lxTE03MHZidjNhdkd1UGVsVF80VzRicUV0UzA3QmJ2bURNNlhzbERrMXVmQ2U3T096SVlYWnN0RVJJajlpRkFpYWJPdUo0ZjA1R1dRaUl5SXRVbndBZmFLbU9jc0ZnTDlVRlBYSFpwNXV4YVl2VU1sRTZqN3ZEWQ?oc=5)
-- …and 3 more
+- …and 4 more
 
 ## COMMENTARY: Congo juggles cobalt prices and politics with renewed export ban - Reuters
-*Tue, 08 Dec 2026 01:00:28 GMT* — [source](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPRWdXM1BvSVg4eVFHY1pWSDJpRFZ0VEJzMnZuUWJqcXJJR1VnYkJjMG1qcnJMRGFrRFNGQWxPOW5LYmNIc18wSXNzN0U2VUlwdGFlcUJCMkFmMFNOMXdqWGVQZ1dQNVpaNVVPMnhKUG1OQ1hrWnVnUEZwR2R5a2dQWWlVTmYzOGxuQUVONk5zWDhoWUpQLVl4eEllOFFpQTRYc3psMTdyTFU0aUNyWm5FLWtuXzZOd1NuUXYxa01ZZ2JGYm52ZWNtZQ?oc=5)
+*Mon, 07 Dec 2026 14:20:00 GMT* — [source](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPRWdXM1BvSVg4eVFHY1pWSDJpRFZ0VEJzMnZuUWJqcXJJR1VnYkJjMG1qcnJMRGFrRFNGQWxPOW5LYmNIc18wSXNzN0U2VUlwdGFlcUJCMkFmMFNOMXdqWGVQZ1dQNVpaNVVPMnhKUG1OQ1hrWnVnUEZwR2R5a2dQWWlVTmYzOGxuQUVONk5zWDhoWUpQLVl4eEllOFFpQTRYc3psMTdyTFU0aUNyWm5FLWtuXzZOd1NuUXYxa01ZZ2JGYm52ZWNtZQ?oc=5)
 Rule: cobalt / Congo (Kinshasa) / severity prior +40%
 
 ```
@@ -60,11 +60,30 @@ substitution / input-cost); couplings are disputable seed-estimates.
 band is wide, the elasticities are doing the work, not the event.
 ```
 
-_8 corroborating headline(s):_
+_9 corroborating headline(s):_
 - [Tax, don’t ban: how the DRC can turn cobalt leverage into local factories - ODI: Think change](https://news.google.com/rss/articles/CBMioAFBVV95cUxPMmtabC12cFpLVXh6QjcyLVp1dkhNTnZDa1Y1aEE4N2M4bTViXzNCS2dqb3pmZ3R5amd3WkZWblRvTl9nNFJ6TTYxLXgzcC1hSUNhN2o1bHg3eXViZ0lPMWwxTWNzcnJfYV8ybTBkUkt5REtYR1lpYzhJZG9UcVlDd0NvZm1hb09lMnZJN2ZXb0lXQUlBY2ZRbDdHSFdmVmp0?oc=5)
-- [Op-Ed: Congo juggles cobalt prices and politics with renewed export ban - Mining.com](https://news.google.com/rss/articles/CBMinwFBVV95cUxNWlFTSndRcC1HQnFIcXFFUWRNaUZHZ0d3cmFMaVpRNFdfU18wNWlHT25JREVuRGk3d284YS1rVGFHemZsM1BFWmVRT2JUcTA2aGRqYm5VTW9WX282eWJhb21vR3ZYVC0zTXRHS1Npb19rRTAxMndpM01JMWduRE1rXzYzWktzSDEtWlZFaEJpOThncE9BRl9DbVdrMERrOHc?oc=5)
 - [World’s biggest producer Congo suspends export of cobalt critical for rechargeable batteries - AP News](https://news.google.com/rss/articles/CBMikwFBVV95cUxPZlFvdUIyZ3lOZEVKUXotYURwUFhWanFyNnZfVk9mYkZ6ZVdYZzNIcXZwTV9SUUt1UEdubkp5Uk11ZWFKeDNHUFgtOWxWOWhBS1dFdHBuNG5MRTBzRHBRN2pKeHFwS0RFNV8yNXR5VGVjZ2lxQ2lobmNMRGo1cHdhNndFLWNaY01iQWZHdkdFaVdGWHc?oc=5)
-- …and 5 more
+- [Op-Ed: Congo juggles cobalt prices and politics with renewed export ban - Mining.com](https://news.google.com/rss/articles/CBMinwFBVV95cUxNWlFTSndRcC1HQnFIcXFFUWRNaUZHZ0d3cmFMaVpRNFdfU18wNWlHT25JREVuRGk3d284YS1rVGFHemZsM1BFWmVRT2JUcTA2aGRqYm5VTW9WX282eWJhb21vR3ZYVC0zTXRHS1Npb19rRTAxMndpM01JMWduRE1rXzYzWktzSDEtWlZFaEJpOThncE9BRl9DbVdrMERrOHc?oc=5)
+- …and 6 more
+
+## Wheat Prices Steady in Ukraine, 10 Dec 2026: Lower Exports - CMB News
+*Thu, 10 Dec 2026 22:12:01 GMT* — [source](https://news.google.com/rss/articles/CBMikwFBVV95cUxOWE9rcllzdnA5ZWtGcE81VnpuNUQ5ZVZ6UTNzTzZJLVg5VEdKQlhia0V5WW00RkxaRDh2MGZVd3lTRW81Q0JSWWJUOEVKckRWLVJuWUxIRHRKejMtdF9kNU83Qnh3X1cxS2NPNGd6WE1XN1loZ0hGRHBEMk5odTZVOFQ0NG9UNFUtODJUSGVtWndNYkU?oc=5)
+Rule: wheat / Russia / severity prior +15%
+
+```
+CROSS-COMMODITY RIPPLE — Russia wheat -15% (prior)
+commodity    channel       via                          price Δ
+----------------------------------------------------------------
+wheat        direct        Russia                           +6%  [+3..+13%]
+
+One first-order round through data/seed/linkages.yaml (byproduct /
+substitution / input-cost); couplings are disputable seed-estimates.
+[..] = the same shock across the seeded elasticity RANGES — when the
+band is wide, the elasticities are doing the work, not the event.
+```
+
+_1 corroborating headline(s):_
+- [Wheat Price Russia, 8 Dec 2026: Export Market Firms on Risk - CMB News](https://news.google.com/rss/articles/CBMilAFBVV95cUxNWmQzWUQ3cVdTdWg3NUQxVW5kYUtXNlNHcHFJR2w3YWRLWkdVck9RMGE1UnJpQ2RqSHFsX3pOTEtwdDUyM25JZzEzdVZkWTNWVDZUd3BOOWhEeXVXV1NwbHpoVVpTeDFrLXByWlhnX3d0NDVCSWpFRTJIMmpjeDBCLWtnUThyR2VFMHhZWDg4Z05JVlZa?oc=5)
 
 ## US still needs independent graphite supply chain despite China extending pause on tighter graphite export checks - Fastmarkets
 *Fri, 04 Dec 2026 18:20:52 GMT* — [source](https://news.google.com/rss/articles/CBMi5AFBVV95cUxQS3V1MXlEVmY2UTQxS2dZdzhzWl95ellSTDBOZl9ZN09HekdXUEwxQ0pIenBxdjFkLXU4bEhZSlFhSmJFNDBqX1k4dkpFbHRpODZFY2RlNHJKbUxEbllzTGZrU2VRdzNlcVM4dlpjOElEZ3BhUjdDSlhlaEFFVTNEemxuWkdZTzV5Uk5XdmNNZlNqV25tczZLV3UtTmk2Q3QwTnRhbG9mR2V3RGtRMXpTV3dEdEl4MkRiMGtwdmxVekZ2amk4SzZyaWwyVkV6UUhMd2k1bjl0NGhXX2pnaFVPdG9yT3k?oc=5)
@@ -87,6 +106,5 @@ band is wide, the elasticities are doing the work, not the event.
 ## Scorecard
 24 theses: 12 hit / 0 miss / 11 open / 1 need resolution · hit rate 100% · open auto avg move -6.9%
 
-- new thesis: **auto-2026-12-copper-indonesia** — news-implied supply event (Indonesia copper -30% prior): price prints ≥+5% vs entry within 6m
 
 Full ledger: `opencopper theses` / the demo's Scorecard tab.
