@@ -1,28 +1,11 @@
-# News-driven model brief — 2026-12-13
+# News-driven model brief — 2026-12-14
 
 Headlines matched by transparent keyword rules; severities are PRIORS,
 impacts are first-order model mechanics (incidence + linkages). The
 human judges relevance. NOT investment advice.
 
-## Copper price jumps on Grasberg grind, Escondida escalation - Mining.com
-*Tue, 01 Dec 2026 08:00:00 GMT* — [source](https://news.google.com/rss/articles/CBMihAFBVV95cUxQSW44R1R6R043WjQ2SFd1eGxwYlc2MGtQaEFkOWYwNWxreVVnQlpXbDVJVXlvMlJwLWFoQzJhc0tFcUtEdG9XUV9jRlY1NnFaa2FQOC03VE1mNFZSRXFCcmVBbWtuOFBDQ0xCUmRvT25wZ0NHQWdNRmxqS3lzcUFwRS1UZmc?oc=5)
-Rule: copper / Indonesia / severity prior +30% — Grasberg incident
-
-```
-CROSS-COMMODITY RIPPLE — Indonesia copper -30% (prior)
-commodity    channel       via                          price Δ
-----------------------------------------------------------------
-copper       direct        Indonesia                        +3%  [+2..+8%]
-aluminum     substitution  copper price +3%                 +1%
-
-One first-order round through data/seed/linkages.yaml (byproduct /
-substitution / input-cost); couplings are disputable seed-estimates.
-[..] = the same shock across the seeded elasticity RANGES — when the
-band is wide, the elasticities are doing the work, not the event.
-```
-
-## The Oil Glut After the Strait of Hormuz Crisis - Vocal
-*Sun, 13 Dec 2026 07:22:31 GMT* — [source](https://news.google.com/rss/articles/CBMifkFVX3lxTFBDcnFaaFFjT0tRem5DVnVGN2I4YnJlWFk3OTdHSnNpVVBKT2tRY0RBZ0ZWM0FaRi1IZ0Z5ZzI1U2NYVEloaDBoZWhJcU0xX09TZVNpZ0tRWFpDSVcwQUxqMllvSk9VZGJ0WnpEVXZpX1RfbEdMSloxdV9LNkZKQQ?oc=5)
+## Bypass the Strait of Hormuz? Why That’s Not So Easy - EnergyNow.com
+*Fri, 11 Dec 2026 15:24:19 GMT* — [source](https://news.google.com/rss/articles/CBMihwFBVV95cUxPSHhsUHMtRFR6c2FKbExXT2dhTTdxbzlyeTF1dUVucjdtemlRdnk2V1JIbHpuallkdS1fa3pJUWxmWm95YVZ0ZGZaQmlvdndJMmJuWENOYTJPU3hmaTZpUHZON3FZNG80RlFwb1EzNVVXQzZZTWNKQzEyTHhZYTR1Sk13NGFUTFE?oc=5)
 Rule: crude-oil / Saudi Arabia / severity prior +20% — transit proxy on Gulf supply
 
 ```
@@ -38,11 +21,11 @@ substitution / input-cost); couplings are disputable seed-estimates.
 band is wide, the elasticities are doing the work, not the event.
 ```
 
-_10 corroborating headline(s):_
-- [Bypass the Strait of Hormuz? Why That’s Not So Easy - EnergyNow.com](https://news.google.com/rss/articles/CBMihwFBVV95cUxPSHhsUHMtRFR6c2FKbExXT2dhTTdxbzlyeTF1dUVucjdtemlRdnk2V1JIbHpuallkdS1fa3pJUWxmWm95YVZ0ZGZaQmlvdndJMmJuWENOYTJPU3hmaTZpUHZON3FZNG80RlFwb1EzNVVXQzZZTWNKQzEyTHhZYTR1Sk13NGFUTFE?oc=5)
-- [Tanker Owners Grow Increasingly Wary of Transfers Outside Hormuz - Crude Oil Prices Today | OilPrice.com](https://news.google.com/rss/articles/CBMivAFBVV95cUxOaDFrWURNSzc5cUd6c05oXzJ3NERKYktiV3V4MHljWWVOTWtST1RZMEhpYUY2YUhjeHNjUUZTVXZPclpxSEQ2ZGJDeW5ZNlJDcmpsNVJST0l4ZTVaU2xObDBlUjZiRWF3bEtoQ050MGhTX09ZYUV3ZjJtZmxvenlPdU8wWmRNbW9aY00zbVEyalpXRmZoTktpTTQ2UVV5UTZvM2RnWlltQ1VFZVVEc0xQQTJRZmEzQjhWeVdLY9IBwgFBVV95cUxOYnMtZnVwbFB3OXRJVHdYNXNFTTcwMzYyMndvQTBQZTluUnFvVlp3TzhKbHRXbFI1bjdYRVhrb1pzemRCSHliRVVDSl9xZHBBZGlhOUtpc2dSSWpEVWdhWGVEeVJxYWZEV3ZGLWppdFN0WF83b3FJendZd00tTjA0bGlIaElfRXAxd2duYmNxQ2hjQnFhS2RYU0kzaVo2T0tYdVdjM0FHSmY4dUFFUVVweno4TEYyZUx5NmdCV1Blamc4QQ?oc=5)
+_8 corroborating headline(s):_
+- [The Oil Glut After the Strait of Hormuz Crisis - Vocal](https://news.google.com/rss/articles/CBMifkFVX3lxTFBDcnFaaFFjT0tRem5DVnVGN2I4YnJlWFk3OTdHSnNpVVBKT2tRY0RBZ0ZWM0FaRi1IZ0Z5ZzI1U2NYVEloaDBoZWhJcU0xX09TZVNpZ0tRWFpDSVcwQUxqMllvSk9VZGJ0WnpEVXZpX1RfbEdMSloxdV9LNkZKQQ?oc=5)
 - [Why oil prices have plunged 20% while the Strait of Hormuz is still blocked - Business Insider](https://news.google.com/rss/articles/CBMilgFBVV95cUxOX3JmTHM2TFlmS0sybGY1aXZhNGpnR0dNXzFmUl9XX3VDZVNFVnRRUmdwZ3lSU0haV1QtTE5qUlZrSjcwcFV2SDczaktuTnBfRHQ5ZTVMTl9PWGxMejEyTFgyYi1WaEZaTDFlaC1TZGU1djNJanJWSVlzLUdabmc1Qzc5MWVzQTVVMHI1NmUtUUdPQ2R5SGc?oc=5)
-- …and 7 more
+- [Oil prices rise due to tensions in Hormuz - Inspenet](https://news.google.com/rss/articles/CBMie0FVX3lxTE03MHZidjNhdkd1UGVsVF80VzRicUV0UzA3QmJ2bURNNlhzbERrMXVmQ2U3T096SVlYWnN0RVJJajlpRkFpYWJPdUo0ZjA1R1dRaUl5SXRVbndBZmFLbU9jc0ZnTDlVRlBYSFpwNXV4YVl2VU1sRTZqN3ZEWQ?oc=5)
+- …and 5 more
 
 ## COMMENTARY: Congo juggles cobalt prices and politics with renewed export ban - Reuters
 *Mon, 07 Dec 2026 14:20:00 GMT* — [source](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPRWdXM1BvSVg4eVFHY1pWSDJpRFZ0VEJzMnZuUWJqcXJJR1VnYkJjMG1qcnJMRGFrRFNGQWxPOW5LYmNIc18wSXNzN0U2VUlwdGFlcUJCMkFmMFNOMXdqWGVQZ1dQNVpaNVVPMnhKUG1OQ1hrWnVnUEZwR2R5a2dQWWlVTmYzOGxuQUVONk5zWDhoWUpQLVl4eEllOFFpQTRYc3psMTdyTFU0aUNyWm5FLWtuXzZOd1NuUXYxa01ZZ2JGYm52ZWNtZQ?oc=5)
@@ -60,11 +43,11 @@ substitution / input-cost); couplings are disputable seed-estimates.
 band is wide, the elasticities are doing the work, not the event.
 ```
 
-_8 corroborating headline(s):_
-- [World’s biggest producer Congo suspends export of cobalt critical for rechargeable batteries - AP News](https://news.google.com/rss/articles/CBMikwFBVV95cUxPZlFvdUIyZ3lOZEVKUXotYURwUFhWanFyNnZfVk9mYkZ6ZVdYZzNIcXZwTV9SUUt1UEdubkp5Uk11ZWFKeDNHUFgtOWxWOWhBS1dFdHBuNG5MRTBzRHBRN2pKeHFwS0RFNV8yNXR5VGVjZ2lxQ2lobmNMRGo1cHdhNndFLWNaY01iQWZHdkdFaVdGWHc?oc=5)
+_7 corroborating headline(s):_
 - [Tax, don’t ban: how the DRC can turn cobalt leverage into local factories - ODI: Think change](https://news.google.com/rss/articles/CBMioAFBVV95cUxPMmtabC12cFpLVXh6QjcyLVp1dkhNTnZDa1Y1aEE4N2M4bTViXzNCS2dqb3pmZ3R5amd3WkZWblRvTl9nNFJ6TTYxLXgzcC1hSUNhN2o1bHg3eXViZ0lPMWwxTWNzcnJfYV8ybTBkUkt5REtYR1lpYzhJZG9UcVlDd0NvZm1hb09lMnZJN2ZXb0lXQUlBY2ZRbDdHSFdmVmp0?oc=5)
 - [DRC cobalt exports: why has the quota system given way to another halt? - Energy News Network](https://news.google.com/rss/articles/CBMihAFBVV95cUxOdnZUU0N0VzNYV0JLemdhTjVZQnR3NGxnQUhqNkduaUU2QS04R0p4RWNTSlRTbWZjZXdoWnEzbzNxMFdUWDFsZXhxSHBZV3VYTnRnQkxpSWZqeWNCNUM2SHBFdkhIeDJTbjN0V19mNU5lcFMwcnJ5OG0wRTd2dHlVdE04RWE?oc=5)
-- …and 5 more
+- [Op-Ed: Congo juggles cobalt prices and politics with renewed export ban - Mining.com](https://news.google.com/rss/articles/CBMinwFBVV95cUxNWlFTSndRcC1HQnFIcXFFUWRNaUZHZ0d3cmFMaVpRNFdfU18wNWlHT25JREVuRGk3d284YS1rVGFHemZsM1BFWmVRT2JUcTA2aGRqYm5VTW9WX282eWJhb21vR3ZYVC0zTXRHS1Npb19rRTAxMndpM01JMWduRE1rXzYzWktzSDEtWlZFaEJpOThncE9BRl9DbVdrMERrOHc?oc=5)
+- …and 4 more
 
 ## Winter weather may cut Russian grain exports via Baltic ports by a quarter, Sovecon says - Reuters
 *Wed, 02 Dec 2026 08:00:00 GMT* — [source](https://news.google.com/rss/articles/CBMizAFBVV95cUxPRlZmS1BXV3hHcVc2YjFKSVMzb3Z5ZE0xTGtDS2dJMVUtUVBEZ2FXNUFoRDhGTDZGMm13aGdUR3hHZWNNMm4zR3YyOGVsSTA5TTFlZHhuTVBJLU5ScjNOLTM4MU03dUNoajFEa0pmcmJyVTBiSlBfbUhhMW51SXpsUXg0MnRuT1ZCV19TcTB6dU5Dd0l4ekMtbVVsUW4za2RONEtia1V0dHBVZkE4R3k4WGxCd3ZVc2ZYdlpaZ25VeFdkQjlvY0ZFRlYwSks?oc=5)
