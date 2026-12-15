@@ -1,11 +1,11 @@
-# News-driven model brief — 2026-12-14
+# News-driven model brief — 2026-12-15
 
 Headlines matched by transparent keyword rules; severities are PRIORS,
 impacts are first-order model mechanics (incidence + linkages). The
 human judges relevance. NOT investment advice.
 
-## Bypass the Strait of Hormuz? Why That’s Not So Easy - EnergyNow.com
-*Fri, 11 Dec 2026 15:24:19 GMT* — [source](https://news.google.com/rss/articles/CBMihwFBVV95cUxPSHhsUHMtRFR6c2FKbExXT2dhTTdxbzlyeTF1dUVucjdtemlRdnk2V1JIbHpuallkdS1fa3pJUWxmWm95YVZ0ZGZaQmlvdndJMmJuWENOYTJPU3hmaTZpUHZON3FZNG80RlFwb1EzNVVXQzZZTWNKQzEyTHhZYTR1Sk13NGFUTFE?oc=5)
+## ‘Iran Depends on Access to Global Markets Far More’: Bessent Mocks Tehran as Strait of Hormuz Tensions Fl - Benzinga
+*Tue, 15 Dec 2026 09:21:12 GMT* — [source](https://news.google.com/rss/articles/CBMirAJBVV95cUxPRkdXQ0hPNWl4SlJrTUtsYU5rNHcza1ZZdHJIenpCOWMzbjNsbkJ3WW9DZmE4LVJkRVVzcjBDRkdaRkw4d0szYlBwY1F1MlZsTEx1YmZGeEg1TVhmTmxOYmhNSmc3OVVjTnpXZFhxYWxfU2FFRmJyLVNoc05ZQnBUNEs1N3JnOURRXzNyYUtQMkZZczVMQ2F2M2MxVFJCQnlzUFFMTHh2WUN5V3A1dWtWU2lpY0IyUlJFRzN3bmZueUxXNkQ3c0UtUjVaNm1kQVczUVluRXZVTnQ1TW5XeDl0T0xFXzc0X2JRWTlvQm9SUnhaS1dZbEJvdUpWdmtpQUdvS0VUZWlkQ0k2WEhPblBUYjQzWmxBOThBTjQ3T2I2bndIb3JQR1J1UTdVVTU?oc=5)
 Rule: crude-oil / Saudi Arabia / severity prior +20% — transit proxy on Gulf supply
 
 ```
@@ -22,9 +22,9 @@ band is wide, the elasticities are doing the work, not the event.
 ```
 
 _8 corroborating headline(s):_
-- [The Oil Glut After the Strait of Hormuz Crisis - Vocal](https://news.google.com/rss/articles/CBMifkFVX3lxTFBDcnFaaFFjT0tRem5DVnVGN2I4YnJlWFk3OTdHSnNpVVBKT2tRY0RBZ0ZWM0FaRi1IZ0Z5ZzI1U2NYVEloaDBoZWhJcU0xX09TZVNpZ0tRWFpDSVcwQUxqMllvSk9VZGJ0WnpEVXZpX1RfbEdMSloxdV9LNkZKQQ?oc=5)
-- [Why oil prices have plunged 20% while the Strait of Hormuz is still blocked - Business Insider](https://news.google.com/rss/articles/CBMilgFBVV95cUxOX3JmTHM2TFlmS0sybGY1aXZhNGpnR0dNXzFmUl9XX3VDZVNFVnRRUmdwZ3lSU0haV1QtTE5qUlZrSjcwcFV2SDczaktuTnBfRHQ5ZTVMTl9PWGxMejEyTFgyYi1WaEZaTDFlaC1TZGU1djNJanJWSVlzLUdabmc1Qzc5MWVzQTVVMHI1NmUtUUdPQ2R5SGc?oc=5)
-- [Oil prices rise due to tensions in Hormuz - Inspenet](https://news.google.com/rss/articles/CBMie0FVX3lxTE03MHZidjNhdkd1UGVsVF80VzRicUV0UzA3QmJ2bURNNlhzbERrMXVmQ2U3T096SVlYWnN0RVJJajlpRkFpYWJPdUo0ZjA1R1dRaUl5SXRVbndBZmFLbU9jc0ZnTDlVRlBYSFpwNXV4YVl2VU1sRTZqN3ZEWQ?oc=5)
+- [Oil nears a 4-month low despite new attacks on tankers in the Strait of Hormuz - Українські Національні Новини (УНН)](https://news.google.com/rss/articles/CBMiowFBVV95cUxPV0ZLc1NqTTNRRUdCdEpuX2l6S2hpS1I3TlN0TUlLaXpsMzFYR3o4dU9qTjVKa1JmNFNiaHhEU08tekdOTVE4NERCbE43RkRWbWdzQkZwOFRuVzJCbDY2azg0aUF4aExCV3RGQmhQazNkR1RvaXBQcEVQOVBvYXh3dU5tMWd6WnJSc1M0Y3NNandfM2lReXJ5aFhoc295NUFQMEpB0gGiAUFVX3lxTE5BN3E0ZFBRTEFiYjdmQmZ1YnVFOE5uRXd5ci1CcC1lcGlYMWFKNFBZbmE0cTYtNk1KSmdJbUlOX2YyN2oySk85cHdWY2ZXa180RmZUeWFxeE82X0FKbmNWXzlUQ0NkaXN1UlN0ZmVfUTUwTDRUenRkYkZZSF94ZG15ZlRva1dITTQwRS0tWnlQZzRvYTJIZks3RzBhN09uZ1F4QQ?oc=5)
+- [Oil slips as 2027 surplus outlook overshadows Saudi output cuts and Hormuz tanker attacks - BigGo Finance](https://news.google.com/rss/articles/CBMidkFVX3lxTFBnRXBYZU1nMG01S3lGVWlTUmlnZjJ1Q0tEQzcwQUc2M3VicGJFSnJFWjVsXy1LLTRiQzExd296UkVkUWEtUHVYdGNfcUp5ZDJqZ0doRXdaQUZRVmt6MkFSTjdxT3dZdHVFbmd4S0hkNkZhajhEcWc?oc=5)
+- [PERSPECTIVE: The Strait of Hormuz Constriction Impacts More Than Crude Oil - Yogi Schulz - EnergyNow](https://news.google.com/rss/articles/CBMitgFBVV95cUxNWkFrSUVrdC1kaWpSMEtES0s4YWoxNnlwbVVVQU5OblRVVWlUWUl5T2dELTRjeThTV2cwTFNmeDkyTllJNnU0WHBsSjJDRWtCQVE4aEozdy10a3Rac1lvcThrWkFfX3daZUdpSVNNVHJWWGhYcGZqVWdCSm80Nmx3cnVZel9sUWVrWDVPZ1FTaGZmeEx5WlhlUGsySHBEYl9OUFJIXzJhU2RWNEExcnFyT2lQTXJ6Zw?oc=5)
 - …and 5 more
 
 ## COMMENTARY: Congo juggles cobalt prices and politics with renewed export ban - Reuters
@@ -43,11 +43,11 @@ substitution / input-cost); couplings are disputable seed-estimates.
 band is wide, the elasticities are doing the work, not the event.
 ```
 
-_7 corroborating headline(s):_
+_4 corroborating headline(s):_
 - [Tax, don’t ban: how the DRC can turn cobalt leverage into local factories - ODI: Think change](https://news.google.com/rss/articles/CBMioAFBVV95cUxPMmtabC12cFpLVXh6QjcyLVp1dkhNTnZDa1Y1aEE4N2M4bTViXzNCS2dqb3pmZ3R5amd3WkZWblRvTl9nNFJ6TTYxLXgzcC1hSUNhN2o1bHg3eXViZ0lPMWwxTWNzcnJfYV8ybTBkUkt5REtYR1lpYzhJZG9UcVlDd0NvZm1hb09lMnZJN2ZXb0lXQUlBY2ZRbDdHSFdmVmp0?oc=5)
 - [DRC cobalt exports: why has the quota system given way to another halt? - Energy News Network](https://news.google.com/rss/articles/CBMihAFBVV95cUxOdnZUU0N0VzNYV0JLemdhTjVZQnR3NGxnQUhqNkduaUU2QS04R0p4RWNTSlRTbWZjZXdoWnEzbzNxMFdUWDFsZXhxSHBZV3VYTnRnQkxpSWZqeWNCNUM2SHBFdkhIeDJTbjN0V19mNU5lcFMwcnJ5OG0wRTd2dHlVdE04RWE?oc=5)
-- [Op-Ed: Congo juggles cobalt prices and politics with renewed export ban - Mining.com](https://news.google.com/rss/articles/CBMinwFBVV95cUxNWlFTSndRcC1HQnFIcXFFUWRNaUZHZ0d3cmFMaVpRNFdfU18wNWlHT25JREVuRGk3d284YS1rVGFHemZsM1BFWmVRT2JUcTA2aGRqYm5VTW9WX282eWJhb21vR3ZYVC0zTXRHS1Npb19rRTAxMndpM01JMWduRE1rXzYzWktzSDEtWlZFaEJpOThncE9BRl9DbVdrMERrOHc?oc=5)
-- …and 4 more
+- [Congo artisanal cobalt miners fear deeper hardship after export ban takes effect - Reuters](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOMk5Genlub040bnp1RUY4R2FPTkhpX1BqSTYyc2Zqd1pkMzc1Xy1MeFc4X3BuV1REMTJSeS1vU3oyNkJmSkV5SWpONmN1Z0w2QWxXTWxJdi1QU1hKdzQ5ZG5ZRDNWbjdkUXFOQzhHZ0RReExMNXBPVURlNXpTWEFabVFNTzJ0SDhONTJuLTVaZDdOUFJGbmdkUTMxVEJsTHZwbDFZUlhvSVRFZVFqTDM5V3k0cUNzdnVVVmlGUmt5OTBlRHdqUTJKWQ?oc=5)
+- …and 1 more
 
 ## Winter weather may cut Russian grain exports via Baltic ports by a quarter, Sovecon says - Reuters
 *Wed, 02 Dec 2026 08:00:00 GMT* — [source](https://news.google.com/rss/articles/CBMizAFBVV95cUxPRlZmS1BXV3hHcVc2YjFKSVMzb3Z5ZE0xTGtDS2dJMVUtUVBEZ2FXNUFoRDhGTDZGMm13aGdUR3hHZWNNMm4zR3YyOGVsSTA5TTFlZHhuTVBJLU5ScjNOLTM4MU03dUNoajFEa0pmcmJyVTBiSlBfbUhhMW51SXpsUXg0MnRuT1ZCV19TcTB6dU5Dd0l4ekMtbVVsUW4za2RONEtia1V0dHBVZkE4R3k4WGxCd3ZVc2ZYdlpaZ25VeFdkQjlvY0ZFRlYwSks?oc=5)
