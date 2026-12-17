@@ -4,8 +4,8 @@ Headlines matched by transparent keyword rules; severities are PRIORS,
 impacts are first-order model mechanics (incidence + linkages). The
 human judges relevance. NOT investment advice.
 
-## Brace for a Flood of Oil as Soon as Hormuz Reopens - Energy News, Top Headlines, Commentaries, Features & Events - EnergyNow.com
-*Wed, 16 Dec 2026 14:07:37 GMT* — [source](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNOTFYWVNsLXNBcUlydnp5UUdZdmpTczd3dlpPazc4NjhiUmxwX2d4RUZtSjBOY0E1cUdyVEdwNDktdm9OcXExSXY1YlRhbGdVMGV5NHZTQzZ5MVdsTnRST3dpOUQxQzl6OUJKa19xam5ZLWpLTzZLNHNWU2hOU0hOV3puT002NUZy?oc=5)
+## Oil prices extend gains on closure of Strait of Hormuz - Mehr News Agency
+*Thu, 17 Dec 2026 06:48:00 GMT* — [source](https://news.google.com/rss/articles/CBMilAFBVV95cUxOSXpoYXZiZVJxbld6dmJEVGg1TVViSmRJRm9wUnc2X1FkWE10dGFlQk5vbldmdEt4UllfYWNLMnFCX3ZrQUhVZWo3OEFQVVdnLXRYWGd5SjdBSWhqWjF1aDlwM3BwczVFVnFoVF9PVW5BNlJYMnRqcnUxaHRmVlNkRmJTcjhPMWprSUs5LTEyYUlvUEh1?oc=5)
 Rule: crude-oil / Saudi Arabia / severity prior +20% — transit proxy on Gulf supply
 
 ```
@@ -21,14 +21,14 @@ substitution / input-cost); couplings are disputable seed-estimates.
 band is wide, the elasticities are doing the work, not the event.
 ```
 
-_8 corroborating headline(s):_
+_7 corroborating headline(s):_
 - [Inside Saudi Arabia's Plan to Make the Strait of Hormuz Obsolete - Crude Oil Prices Today | OilPrice.com](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNTjBDb3NqQTZlaThCWHdVd0lrSld6N080aU5TaU5ad3I1NUFyUFplN1QwZjdOYUE0SDBobXpOcU5uLTljTXpEa3h5QlpudmtXUzFZcGhaVWJ5dHhsT3R5X1poRDlYNE9aaC1qdFdQNTBTT1lMTjR0d3RJcmx2RGFOTVNWVk5iOGZ5bG5JcGtmZ3d6amp4eUNtVVdmY0h4WF9rbUROOFdlMFdRUdIBrwFBVV95cUxQQlVCd3hFZUEyMWhwWGdsc1k5N0NGM3RoSk8zS0pPckFWczhkc1VKZmtjczIybUt5aGxDRHBfY1J0S05zdTc3VjJfanViQzU0NGdyLUlTZllRNXJtSm9xSHVJTzRUemphOEN6V1dDejA0anZKZHFoWWFvczhvSFFUU2pCY013Nkx3S25ldEg4cUppZHBMSXpsdC1EOFpfZEJaT2FvN3VYTFJFVE5QSFAw?oc=5)
 - [Top oil exporter Saudi Arabia cut output by more than 10% in November, an OPEC report on Monday showed, as intense attacks on tankers around the Strait of Hormuz continued for a second month.
 
 Read more:
 https://www.gmanetwork.com/news/money/economy/1012631/saudi-arabia-cuts-oil-production-sharply-in-november/story/ - Facebook](https://news.google.com/rss/articles/CBMi0wFBVV95cUxQb1l3R3VjRmFKQVNtVFFtVC1MS1RuYjJ6VGpzS3lFRWdZbDdneXFLNmlhR3JESGNuRjdpN1hfSW9OSHNBYmM5czFmak5XcElLclZRb3dodmxnLXZqZzVvWm5kencwazJxNXVqanBHWVRJQlU5UVhGLU94VWkycXJ3UWNKWU1oRHloRFpaWmtDMmozVjNNTEFzTDNzVHg2WEg3VVZTOHBGdkhMbmRyRExtUDBLTEFTNmJ4R1lqODVyb0gtYU4yWExXQ1RFZjBIVUd5RHlJ?oc=5)
-- [Oil nears a 4-month low despite new attacks on tankers in the Strait of Hormuz - Українські Національні Новини (УНН)](https://news.google.com/rss/articles/CBMiowFBVV95cUxPV0ZLc1NqTTNRRUdCdEpuX2l6S2hpS1I3TlN0TUlLaXpsMzFYR3o4dU9qTjVKa1JmNFNiaHhEU08tekdOTVE4NERCbE43RkRWbWdzQkZwOFRuVzJCbDY2azg0aUF4aExCV3RGQmhQazNkR1RvaXBQcEVQOVBvYXh3dU5tMWd6WnJSc1M0Y3NNandfM2lReXJ5aFhoc295NUFQMEpB0gGiAUFVX3lxTE5BN3E0ZFBRTEFiYjdmQmZ1YnVFOE5uRXd5ci1CcC1lcGlYMWFKNFBZbmE0cTYtNk1KSmdJbUlOX2YyN2oySk85cHdWY2ZXa180RmZUeWFxeE82X0FKbmNWXzlUQ0NkaXN1UlN0ZmVfUTUwTDRUenRkYkZZSF94ZG15ZlRva1dITTQwRS0tWnlQZzRvYTJIZks3RzBhN09uZ1F4QQ?oc=5)
-- …and 5 more
+- [Bypass the Strait of Hormuz? Why That’s Not So Easy - EnergyNow.com](https://news.google.com/rss/articles/CBMihwFBVV95cUxPSHhsUHMtRFR6c2FKbExXT2dhTTdxbzlyeTF1dUVucjdtemlRdnk2V1JIbHpuallkdS1fa3pJUWxmWm95YVZ0ZGZaQmlvdndJMmJuWENOYTJPU3hmaTZpUHZON3FZNG80RlFwb1EzNVVXQzZZTWNKQzEyTHhZYTR1Sk13NGFUTFE?oc=5)
+- …and 4 more
 
 ## COMMENTARY: Congo juggles cobalt prices and politics with renewed export ban - Reuters
 *Mon, 07 Dec 2026 08:00:00 GMT* — [source](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPRWdXM1BvSVg4eVFHY1pWSDJpRFZ0VEJzMnZuUWJqcXJJR1VnYkJjMG1qcnJMRGFrRFNGQWxPOW5LYmNIc18wSXNzN0U2VUlwdGFlcUJCMkFmMFNOMXdqWGVQZ1dQNVpaNVVPMnhKUG1OQ1hrWnVnUEZwR2R5a2dQWWlVTmYzOGxuQUVONk5zWDhoWUpQLVl4eEllOFFpQTRYc3psMTdyTFU0aUNyWm5FLWtuXzZOd1NuUXYxa01ZZ2JGYm52ZWNtZQ?oc=5)
