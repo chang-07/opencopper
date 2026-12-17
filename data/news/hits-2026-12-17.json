@@ -33,17 +33,6 @@
   "source": "keyword-rule"
  },
  {
-  "headline": "Bypass the Strait of Hormuz? Why That\u2019s Not So Easy - EnergyNow.com",
-  "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPSHhsUHMtRFR6c2FKbExXT2dhTTdxbzlyeTF1dUVucjdtemlRdnk2V1JIbHpuallkdS1fa3pJUWxmWm95YVZ0ZGZaQmlvdndJMmJuWENOYTJPU3hmaTZpUHZON3FZNG80RlFwb1EzNVVXQzZZTWNKQzEyTHhZYTR1Sk13NGFUTFE?oc=5",
-  "published": "Fri, 11 Dec 2026 15:24:19 GMT",
-  "rule_note": "transit proxy on Gulf supply",
-  "commodity": "crude-oil",
-  "country": "Saudi Arabia",
-  "severity": 0.2,
-  "rule_id": "hormuz",
-  "source": "keyword-rule"
- },
- {
   "headline": "Oil nears a 4-month low despite new attacks on tankers in the Strait of Hormuz - \u0423\u043a\u0440\u0430\u0457\u043d\u0441\u044c\u043a\u0456 \u041d\u0430\u0446\u0456\u043e\u043d\u0430\u043b\u044c\u043d\u0456 \u041d\u043e\u0432\u0438\u043d\u0438 (\u0423\u041d\u041d)",
   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPV0ZLc1NqTTNRRUdCdEpuX2l6S2hpS1I3TlN0TUlLaXpsMzFYR3o4dU9qTjVKa1JmNFNiaHhEU08tekdOTVE4NERCbE43RkRWbWdzQkZwOFRuVzJCbDY2azg0aUF4aExCV3RGQmhQazNkR1RvaXBQcEVQOVBvYXh3dU5tMWd6WnJSc1M0Y3NNandfM2lReXJ5aFhoc295NUFQMEpB0gGiAUFVX3lxTE5BN3E0ZFBRTEFiYjdmQmZ1YnVFOE5uRXd5ci1CcC1lcGlYMWFKNFBZbmE0cTYtNk1KSmdJbUlOX2YyN2oySk85cHdWY2ZXa180RmZUeWFxeE82X0FKbmNWXzlUQ0NkaXN1UlN0ZmVfUTUwTDRUenRkYkZZSF94ZG15ZlRva1dITTQwRS0tWnlQZzRvYTJIZks3RzBhN09uZ1F4QQ?oc=5",
   "published": "Tue, 15 Dec 2026 02:55:15 GMT",
@@ -77,9 +66,9 @@
   "source": "keyword-rule"
  },
  {
-  "headline": "PERSPECTIVE: The Strait of Hormuz Constriction Impacts More Than Crude Oil - Yogi Schulz - EnergyNow",
-  "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNWkFrSUVrdC1kaWpSMEtES0s4YWoxNnlwbVVVQU5OblRVVWlUWUl5T2dELTRjeThTV2cwTFNmeDkyTllJNnU0WHBsSjJDRWtCQVE4aEozdy10a3Rac1lvcThrWkFfX3daZUdpSVNNVHJWWGhYcGZqVWdCSm80Nmx3cnVZel9sUWVrWDVPZ1FTaGZmeEx5WlhlUGsySHBEYl9OUFJIXzJhU2RWNEExcnFyT2lQTXJ6Zw?oc=5",
-  "published": "Mon, 14 Dec 2026 19:54:15 GMT",
+  "headline": "Oil slips as 2027 surplus outlook overshadows Saudi output cuts and Hormuz tanker attacks - BigGo Finance",
+  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBnRXBYZU1nMG01S3lGVWlTUmlnZjJ1Q0tEQzcwQUc2M3VicGJFSnJFWjVsXy1LLTRiQzExd296UkVkUWEtUHVYdGNfcUp5ZDJqZ0doRXdaQUZRVmt6MkFSTjdxT3dZdHVFbmd4S0hkNkZhajhEcWc?oc=5",
+  "published": "Tue, 15 Dec 2026 02:56:00 GMT",
   "rule_note": "transit proxy on Gulf supply",
   "commodity": "crude-oil",
   "country": "Saudi Arabia",
@@ -113,6 +102,17 @@
   "headline": "Congo juggles cobalt prices and politics with renewed export ban: Andy Home - TradingView",
   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOU0w5VEtKcG83YW4ybThqNVFhOEtYS2hma2xYNXd4QkQ4OEtIbHhMQno4TFRUMTd1MWVSR0RoN1RsZndJbm01M0dGOXVqaFN5ZHI1R3BjTnMyYk5xWVhvdmhkeHZCTW1JS2o1Y1RNcmRhbl9DTlNKVjQtTWJoNUFaSGlKY045ZXg1ckpWTlNPTlRjcFhSQ1djcm1valNMN0Y2OGJ1YzBlckpOa1JZQXdTXzRLM0xFb2dybDBnV3dPMFZSRkYzaHRrZGViYlNJUWZ6VXNnMVZNR0RjbHNP?oc=5",
   "published": "Mon, 07 Dec 2026 08:00:00 GMT",
+  "rule_note": "",
+  "commodity": "cobalt",
+  "country": "Congo (Kinshasa)",
+  "severity": 0.4,
+  "rule_id": "drc-cobalt-ban",
+  "source": "keyword-rule"
+ },
+ {
+  "headline": "Congo Reimposes Full Cobalt Export Ban as Prices Slide Below $20 a Pound - finance.biggo.com",
+  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5KNVFNRTA0dWdvMEFMMDR6azR4YzhkZktDaXZySEFoM0dxbGZ2b2Z3UjE1ZnM0TFVlcHI1ZFg1cmdKSldnTmlRVmFQNjllcEV2TTdwemFnbENPUlBFaWlCUGVlbjVsNU1KSVNDd3J4ajNMaFlOMFE?oc=5",
+  "published": "Tue, 08 Dec 2026 08:00:00 GMT",
   "rule_note": "",
   "commodity": "cobalt",
   "country": "Congo (Kinshasa)",
