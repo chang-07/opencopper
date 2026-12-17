@@ -1,4 +1,4 @@
-# News-driven model brief — 2026-12-16
+# News-driven model brief — 2026-12-17
 
 Headlines matched by transparent keyword rules; severities are PRIORS,
 impacts are first-order model mechanics (incidence + linkages). The
@@ -21,11 +21,11 @@ substitution / input-cost); couplings are disputable seed-estimates.
 band is wide, the elasticities are doing the work, not the event.
 ```
 
-_7 corroborating headline(s):_
+_8 corroborating headline(s):_
+- [Crisis at Strait of Hormuz exposes vulnerabilities of Iraq’s oil exports: Minister - Rudaw](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPVmItMGVwcy1kcVV6NTZibGNrdUFadVpHNXRCRU91dHp0Zld3cmx3bkxvak5NTURWdTVwS1RMRmZPNVBUb2kyc2JrdTBNX3pQSTRYM1ZuZmsyTk14RkJsZUtnSTNtbmZJT1NFOUpIbEt3Um9yelFJc1ZvVXNOenRuSkt6VmVPOUhiX2VDeUZnRVZlei1YVmFvdnFESkNaSXczcDNqamxIZlBXSjAyY2Z5eXdqdDVMT0FJV3dJcnFQczVJLUdaNF9tTHl0ZTgzeW5k?oc=5)
 - [Bypass the Strait of Hormuz? Why That’s Not So Easy - EnergyNow.com](https://news.google.com/rss/articles/CBMihwFBVV95cUxPSHhsUHMtRFR6c2FKbExXT2dhTTdxbzlyeTF1dUVucjdtemlRdnk2V1JIbHpuallkdS1fa3pJUWxmWm95YVZ0ZGZaQmlvdndJMmJuWENOYTJPU3hmaTZpUHZON3FZNG80RlFwb1EzNVVXQzZZTWNKQzEyTHhZYTR1Sk13NGFUTFE?oc=5)
 - [Oil nears a 4-month low despite new attacks on tankers in the Strait of Hormuz - Українські Національні Новини (УНН)](https://news.google.com/rss/articles/CBMiowFBVV95cUxPV0ZLc1NqTTNRRUdCdEpuX2l6S2hpS1I3TlN0TUlLaXpsMzFYR3o4dU9qTjVKa1JmNFNiaHhEU08tekdOTVE4NERCbE43RkRWbWdzQkZwOFRuVzJCbDY2azg0aUF4aExCV3RGQmhQazNkR1RvaXBQcEVQOVBvYXh3dU5tMWd6WnJSc1M0Y3NNandfM2lReXJ5aFhoc295NUFQMEpB0gGiAUFVX3lxTE5BN3E0ZFBRTEFiYjdmQmZ1YnVFOE5uRXd5ci1CcC1lcGlYMWFKNFBZbmE0cTYtNk1KSmdJbUlOX2YyN2oySk85cHdWY2ZXa180RmZUeWFxeE82X0FKbmNWXzlUQ0NkaXN1UlN0ZmVfUTUwTDRUenRkYkZZSF94ZG15ZlRva1dITTQwRS0tWnlQZzRvYTJIZks3RzBhN09uZ1F4QQ?oc=5)
-- [The Oil Glut After the Strait of Hormuz Crisis - Vocal](https://news.google.com/rss/articles/CBMifkFVX3lxTFBDcnFaaFFjT0tRem5DVnVGN2I4YnJlWFk3OTdHSnNpVVBKT2tRY0RBZ0ZWM0FaRi1IZ0Z5ZzI1U2NYVEloaDBoZWhJcU0xX09TZVNpZ0tRWFpDSVcwQUxqMllvSk9VZGJ0WnpEVXZpX1RfbEdMSloxdV9LNkZKQQ?oc=5)
-- …and 4 more
+- …and 5 more
 
 ## Tax, don’t ban: how the DRC can turn cobalt leverage into local factories - ODI: Think change
 *Tue, 08 Dec 2026 16:24:56 GMT* — [source](https://news.google.com/rss/articles/CBMioAFBVV95cUxPMmtabC12cFpLVXh6QjcyLVp1dkhNTnZDa1Y1aEE4N2M4bTViXzNCS2dqb3pmZ3R5amd3WkZWblRvTl9nNFJ6TTYxLXgzcC1hSUNhN2o1bHg3eXViZ0lPMWwxTWNzcnJfYV8ybTBkUkt5REtYR1lpYzhJZG9UcVlDd0NvZm1hb09lMnZJN2ZXb0lXQUlBY2ZRbDdHSFdmVmp0?oc=5)
@@ -43,11 +43,9 @@ substitution / input-cost); couplings are disputable seed-estimates.
 band is wide, the elasticities are doing the work, not the event.
 ```
 
-_4 corroborating headline(s):_
+_2 corroborating headline(s):_
+- [DRC cobalt exports: why has the quota system given way to another halt? - Energy News Network](https://news.google.com/rss/articles/CBMihAFBVV95cUxOdnZUU0N0VzNYV0JLemdhTjVZQnR3NGxnQUhqNkduaUU2QS04R0p4RWNTSlRTbWZjZXdoWnEzbzNxMFdUWDFsZXhxSHBZV3VYTnRnQkxpSWZqeWNCNUM2SHBFdkhIeDJTbjN0V19mNU5lcFMwcnJ5OG0wRTd2dHlVdE04RWE?oc=5)
 - [COMMENTARY: Congo juggles cobalt prices and politics with renewed export ban - Reuters](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPRWdXM1BvSVg4eVFHY1pWSDJpRFZ0VEJzMnZuUWJqcXJJR1VnYkJjMG1qcnJMRGFrRFNGQWxPOW5LYmNIc18wSXNzN0U2VUlwdGFlcUJCMkFmMFNOMXdqWGVQZ1dQNVpaNVVPMnhKUG1OQ1hrWnVnUEZwR2R5a2dQWWlVTmYzOGxuQUVONk5zWDhoWUpQLVl4eEllOFFpQTRYc3psMTdyTFU0aUNyWm5FLWtuXzZOd1NuUXYxa01ZZ2JGYm52ZWNtZQ?oc=5)
-- [Congo Reinstates Cobalt Export Ban to Support Prices, Facing Inventory and Geopolitical Challenges - NAI500](https://news.google.com/rss/articles/CBMiygFBVV95cUxPUWRUUEhXZUxrVEllbUVJdFJTNGZKTUhVeHBBSVEzUEhzaUtqUUxMQWx2YS1uVGUxbEVfcmg0MC1hQlNRX1RJX2hJazJiQjdLc3E0N3NsOVROaEt3QzNiYTlZNkVCWG54dTVoYTkxLUhnNzhmNVZUbWNzVmx6UDdqMDFTV2ZYVXBoQ0psMkEtT0NQSEdyT2NPRlB5TC10QWFiVG00Tmc0R0Rsamp2YU1lWWF3bW81eU5Id0FRQWM0dVZBVC01RzEyT3J3?oc=5)
-- [Congo juggles cobalt prices and politics with renewed export ban: Andy Home - TradingView](https://news.google.com/rss/articles/CBMi3AFBVV95cUxOU0w5VEtKcG83YW4ybThqNVFhOEtYS2hma2xYNXd4QkQ4OEtIbHhMQno4TFRUMTd1MWVSR0RoN1RsZndJbm01M0dGOXVqaFN5ZHI1R3BjTnMyYk5xWVhvdmhkeHZCTW1JS2o1Y1RNcmRhbl9DTlNKVjQtTWJoNUFaSGlKY045ZXg1ckpWTlNPTlRjcFhSQ1djcm1valNMN0Y2OGJ1YzBlckpOa1JZQXdTXzRLM0xFb2dybDBnV3dPMFZSRkYzaHRrZGViYlNJUWZ6VXNnMVZNR0RjbHNP?oc=5)
-- …and 1 more
 
 ## Wheat Prices Steady in Ukraine, 10 Dec 2026: Lower Exports - CMB News
 *Thu, 10 Dec 2026 22:12:01 GMT* — [source](https://news.google.com/rss/articles/CBMikwFBVV95cUxOWE9rcllzdnA5ZWtGcE81VnpuNUQ5ZVZ6UTNzTzZJLVg5VEdKQlhia0V5WW00RkxaRDh2MGZVd3lTRW81Q0JSWWJUOEVKckRWLVJuWUxIRHRKejMtdF9kNU83Qnh3X1cxS2NPNGd6WE1XN1loZ0hGRHBEMk5odTZVOFQ0NG9UNFUtODJUSGVtWndNYkU?oc=5)
