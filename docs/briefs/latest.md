@@ -1,4 +1,4 @@
-# News-driven model brief — 2026-12-21
+# News-driven model brief — 2026-12-22
 
 Headlines matched by transparent keyword rules; severities are PRIORS,
 impacts are first-order model mechanics (incidence + linkages). The
