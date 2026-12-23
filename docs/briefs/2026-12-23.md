@@ -24,10 +24,7 @@ band is wide, the elasticities are doing the work, not the event.
 _5 corroborating headline(s):_
 - [Saudi oil production sharply drops in November as Hormuz attacks continue - The Arab Weekly](https://news.google.com/rss/articles/CBMimAFBVV95cUxQWGhCQmhWWDBBdXktTVQxSzZ2Vm0zOWZReUk2ZFVZMmZzRXBiMXpEcE9ZcjdFNGF1VmRScUNwTS14Rk9qdmdQOTRJdndtSldFcTJOQ1ZaRzRwVlNhLVNTUjhtY0tFLVRqN0VDbi1RZmxjeWsxNXJmRHZQdjcxcDRTU1R5enZxUEVmelJTZWNfdm9rTnhPSjFzUA?oc=5)
 - [IRAN’S SEVEN DAY PLAN: Iran’s Araqchi Says Now Up to U.S. to Accept 7-Day Plan to Open Strait of Hormuz - With Implications for Canadian Oil - EnergyNow](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPalhibGU5Tk51dDJFZUQ1YVJRVjhmWkNxSEhhVGpxa1R6VTYydzRQTmhBemZndWhBa2xGTEJVSXFodk1NYm9ZODhnRVhSR1YyS1d1OF9ZLVhMMnhjZ0Yxako4YWwyX0FzMGRSOGRqd3hYWVBuTEx4TW4wU2czWmJTdzBlTE1xc1h0MU0xekZGbjBEaGcydkVqUXhjTzFUbnUtZWZEUWhVQXRtM0JRZGZQNUFuYUVJTHVGdTJ4ajFsSHJ5aXdKYkFBZWtZN2VPblU3OThvRjF2eHJUOUU?oc=5)
-- [Top oil exporter Saudi Arabia cut output by more than 10% in November, an OPEC report on Monday showed, as intense attacks on tankers around the Strait of Hormuz continued for a second month.
-
-Read more:
-https://www.gmanetwork.com/news/money/economy/1012631/saudi-arabia-cuts-oil-production-sharply-in-november/story/ - Facebook](https://news.google.com/rss/articles/CBMi0wFBVV95cUxQb1l3R3VjRmFKQVNtVFFtVC1MS1RuYjJ6VGpzS3lFRWdZbDdneXFLNmlhR3JESGNuRjdpN1hfSW9OSHNBYmM5czFmak5XcElLclZRb3dodmxnLXZqZzVvWm5kencwazJxNXVqanBHWVRJQlU5UVhGLU94VWkycXJ3UWNKWU1oRHloRFpaWmtDMmozVjNNTEFzTDNzVHg2WEg3VVZTOHBGdkhMbmRyRExtUDBLTEFTNmJ4R1lqODVyb0gtYU4yWExXQ1RFZjBIVUd5RHlJ?oc=5)
+- [Bypass the Strait of Hormuz? Why That’s Not So Easy - EnergyNow.com](https://news.google.com/rss/articles/CBMihwFBVV95cUxPSHhsUHMtRFR6c2FKbExXT2dhTTdxbzlyeTF1dUVucjdtemlRdnk2V1JIbHpuallkdS1fa3pJUWxmWm95YVZ0ZGZaQmlvdndJMmJuWENOYTJPU3hmaTZpUHZON3FZNG80RlFwb1EzNVVXQzZZTWNKQzEyTHhZYTR1Sk13NGFUTFE?oc=5)
 - …and 2 more
 
 ## OPINION | A bruising war has cut OPEC down to size, yet the global economy still needs it - Baird Maritime
@@ -56,6 +53,22 @@ CROSS-COMMODITY RIPPLE — Congo (Kinshasa) cobalt -40% (prior)
 commodity    channel       via                          price Δ
 ----------------------------------------------------------------
 cobalt       direct        Congo (Kinshasa)          ≥     +300%  [+90..+300%]
+
+One first-order round through data/seed/linkages.yaml (byproduct /
+substitution / input-cost); couplings are disputable seed-estimates.
+[..] = the same shock across the seeded elasticity RANGES — when the
+band is wide, the elasticities are doing the work, not the event.
+```
+
+## SovEcon slashes Ukraine’s grain export forecast by 8.2 million tonnes - Miller Magazine
+*Tue, 22 Dec 2026 07:02:18 GMT* — [source](https://news.google.com/rss/articles/CBMipwFBVV95cUxQcmdBN0dKWEItXzA1S2VtRy10NHlNdHpSa1lzZjJhN3NuQmtudDdPVkQyUHVwTHZWMG80ZG5fUmh1TmZVVDNXU0ZRUFowQlJGSzhXRFlQaXVwdG1BaktINUVycjBfR3NqYnhKajAzQWctNGwycGdTLW16SDE4bEprdDdKVVI0d3Y2OF9HMHNjaDczUUEtQ1N4dThWVU5zbS1KX3ZYUi1Cbw?oc=5)
+Rule: wheat / Russia / severity prior +15%
+
+```
+CROSS-COMMODITY RIPPLE — Russia wheat -15% (prior)
+commodity    channel       via                          price Δ
+----------------------------------------------------------------
+wheat        direct        Russia                           +6%  [+3..+13%]
 
 One first-order round through data/seed/linkages.yaml (byproduct /
 substitution / input-cost); couplings are disputable seed-estimates.
