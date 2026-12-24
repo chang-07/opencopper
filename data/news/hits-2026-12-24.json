@@ -1,0 +1,24 @@
+[
+ {
+  "headline": "DRC cobalt exports: why has the quota system given way to another halt? - Energy News Network",
+  "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOdnZUU0N0VzNYV0JLemdhTjVZQnR3NGxnQUhqNkduaUU2QS04R0p4RWNTSlRTbWZjZXdoWnEzbzNxMFdUWDFsZXhxSHBZV3VYTnRnQkxpSWZqeWNCNUM2SHBFdkhIeDJTbjN0V19mNU5lcFMwcnJ5OG0wRTd2dHlVdE04RWE?oc=5",
+  "published": "Fri, 11 Dec 2026 08:00:00 GMT",
+  "rule_note": "",
+  "commodity": "cobalt",
+  "country": "Congo (Kinshasa)",
+  "severity": 0.4,
+  "rule_id": "drc-cobalt-ban",
+  "source": "keyword-rule"
+ },
+ {
+  "headline": "SovEcon slashes Ukraine\u2019s grain export forecast by 8.2 million tonnes - Miller Magazine",
+  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQcmdBN0dKWEItXzA1S2VtRy10NHlNdHpSa1lzZjJhN3NuQmtudDdPVkQyUHVwTHZWMG80ZG5fUmh1TmZVVDNXU0ZRUFowQlJGSzhXRFlQaXVwdG1BaktINUVycjBfR3NqYnhKajAzQWctNGwycGdTLW16SDE4bEprdDdKVVI0d3Y2OF9HMHNjaDczUUEtQ1N4dThWVU5zbS1KX3ZYUi1Cbw?oc=5",
+  "published": "Tue, 22 Dec 2026 07:02:18 GMT",
+  "rule_note": "",
+  "commodity": "wheat",
+  "country": "Russia",
+  "severity": 0.15,
+  "rule_id": "blacksea-wheat",
+  "source": "keyword-rule"
+ }
+]
