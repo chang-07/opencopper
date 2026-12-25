@@ -22,6 +22,17 @@
   "source": "keyword-rule"
  },
  {
+  "headline": "OPINION | A bruising war has cut OPEC down to size, yet the global economy still needs it - Baird Maritime",
+  "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPRnpQaXlSRnVCMXhnMDJ6Tkp0aUFIUHk3bThnRGtfMjE0TEpsbWNLZXh5ZFFYR0pTZGZWY3QwWEV0cEVaeVRGWU9oLWVMcjBTWXhLTGZYV1FKdE9zVmpNd09hSEZjY0lEMFBVYWh1ekJxcmtDV3EzQ19lVkJHZmRrLTlNTi1GeUkzTWhqUUQ5TlNnMWVnZUI0cV8xaWo0MnVIOS1DOEJxNlo3RUpmbUdPLVNyOTMwM3ROUVVudzlOcFRVZ0l2QTBZT1R1NDJZM3Jrb3NqU0ZiZk1KZjY4Q0HSAesBQVVfeXFMUG5VQ25NUy1pRGRvYU50TS16WWhGRFFXd0tHa1hYSm9YTXY2ZmN0eWUyQ0stY3prWEpOamh1UjZBbDNibnVjVGU5ZHZwNG9lSGEwT2E4ek5LTXN1eDlWaUxzVlV4SV9seXdfMFM3Zjd5cUhGODVVYWN1S0ZKV2lHZGp5SUpTbHZMZUdPd2tfSHdLbDlWODkyYmJqVnI1OEQ0dUMyVGF2MzlDTWhnUFFKUG9jekRZcmpNRG1PcTlUUzY5NkhMWWhoRUlLUnhLVTBwR1ZVUjh2ejlKVEFLVno0ZzZjV3FBQW9ORkpnYw?oc=5",
+  "published": "Mon, 21 Dec 2026 17:39:24 GMT",
+  "rule_note": "",
+  "commodity": "crude-oil",
+  "country": "Saudi Arabia",
+  "severity": 0.08,
+  "rule_id": "opec-cut",
+  "source": "keyword-rule"
+ },
+ {
   "headline": "Top oil exporter Saudi Arabia cut output by more than 10% in November, an OPEC report on Monday showed, as intense attacks on tankers around the Strait of Hormuz continued for a second month.\n\nRead more:\nhttps://www.gmanetwork.com/news/money/economy/1012631/saudi-arabia-cuts-oil-production-sharply-in-november/story/ - Facebook",
   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQb1l3R3VjRmFKQVNtVFFtVC1MS1RuYjJ6VGpzS3lFRWdZbDdneXFLNmlhR3JESGNuRjdpN1hfSW9OSHNBYmM5czFmak5XcElLclZRb3dodmxnLXZqZzVvWm5kencwazJxNXVqanBHWVRJQlU5UVhGLU94VWkycXJ3UWNKWU1oRHloRFpaWmtDMmozVjNNTEFzTDNzVHg2WEg3VVZTOHBGdkhMbmRyRExtUDBLTEFTNmJ4R1lqODVyb0gtYU4yWExXQ1RFZjBIVUd5RHlJ?oc=5",
   "published": "Mon, 14 Dec 2026 22:55:18 GMT",
@@ -52,6 +63,28 @@
   "country": "Saudi Arabia",
   "severity": 0.2,
   "rule_id": "hormuz",
+  "source": "keyword-rule"
+ },
+ {
+  "headline": "PERSPECTIVE: The Strait of Hormuz Constriction Impacts More Than Crude Oil - Yogi Schulz - EnergyNow",
+  "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNWkFrSUVrdC1kaWpSMEtES0s4YWoxNnlwbVVVQU5OblRVVWlUWUl5T2dELTRjeThTV2cwTFNmeDkyTllJNnU0WHBsSjJDRWtCQVE4aEozdy10a3Rac1lvcThrWkFfX3daZUdpSVNNVHJWWGhYcGZqVWdCSm80Nmx3cnVZel9sUWVrWDVPZ1FTaGZmeEx5WlhlUGsySHBEYl9OUFJIXzJhU2RWNEExcnFyT2lQTXJ6Zw?oc=5",
+  "published": "Mon, 14 Dec 2026 19:54:15 GMT",
+  "rule_note": "transit proxy on Gulf supply",
+  "commodity": "crude-oil",
+  "country": "Saudi Arabia",
+  "severity": 0.2,
+  "rule_id": "hormuz",
+  "source": "keyword-rule"
+ },
+ {
+  "headline": "Congo\u2019s Cobalt Ban: The Limits of Export Leverage - orfonline.org",
+  "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNeDg3bmZqcjRCdGRhN3JKa0swanpwak51LUxRbk5lYWltanZVLWpEbzdUNExPZlNvNVVsTVI1bk5xWHZWOVFmTFg0a2VneGhlNkhmUFg0MzNCbF9Gb0t0dkJIbWNfdmFVRnFzQ0U3eUF0aHV5NkxBYkRPem9KOEV0OC1mdXhaMzdIb3FqX2VPY0Q?oc=5",
+  "published": "Thu, 24 Dec 2026 07:37:59 GMT",
+  "rule_note": "",
+  "commodity": "cobalt",
+  "country": "Congo (Kinshasa)",
+  "severity": 0.4,
+  "rule_id": "drc-cobalt-ban",
   "source": "keyword-rule"
  },
  {
