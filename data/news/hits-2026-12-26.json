@@ -2,18 +2,7 @@
  {
   "headline": "Goldman Lowers Oil Price Forecasts on Deal to Reopen Strait of Hormuz - EnergyNow.com",
   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQYjhVM2FKUElUMkRPM2ZESFZ6ZTFrMnYxSy1Qc3VyU2Y2VmcydXF2NDM4Vk11RjNJVnpqVGNDYzdJWVR0VjM0REQ2eWF3ZkJSZXpwMTcyOHN4VDdLMlJuUVdJbElRZXlFRmlWSEZDMjdmdmp1andOMFl2ekE3U2ZuUVFOM0JBbjhDRlB2b2dtMkhFMUVSVVNFdzFGSWY5c1YwdHc?oc=5",
-  "published": "Wed, 23 Dec 2026 21:26:57 GMT",
-  "rule_note": "transit proxy on Gulf supply",
-  "commodity": "crude-oil",
-  "country": "Saudi Arabia",
-  "severity": 0.2,
-  "rule_id": "hormuz",
-  "source": "keyword-rule"
- },
- {
-  "headline": "Saudi oil production sharply drops in November as Hormuz attacks continue - The Arab Weekly",
-  "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQWGhCQmhWWDBBdXktTVQxSzZ2Vm0zOWZReUk2ZFVZMmZzRXBiMXpEcE9ZcjdFNGF1VmRScUNwTS14Rk9qdmdQOTRJdndtSldFcTJOQ1ZaRzRwVlNhLVNTUjhtY0tFLVRqN0VDbi1RZmxjeWsxNXJmRHZQdjcxcDRTU1R5enZxUEVmelJTZWNfdm9rTnhPSjFzUA?oc=5",
-  "published": "Mon, 14 Dec 2026 16:18:23 GMT",
+  "published": "Fri, 25 Dec 2026 08:56:45 GMT",
   "rule_note": "transit proxy on Gulf supply",
   "commodity": "crude-oil",
   "country": "Saudi Arabia",
@@ -30,17 +19,6 @@
   "country": "Saudi Arabia",
   "severity": 0.08,
   "rule_id": "opec-cut",
-  "source": "keyword-rule"
- },
- {
-  "headline": "Top oil exporter Saudi Arabia cut output by more than 10% in November, an OPEC report on Monday showed, as intense attacks on tankers around the Strait of Hormuz continued for a second month.\n\nRead more:\nhttps://www.gmanetwork.com/news/money/economy/1012631/saudi-arabia-cuts-oil-production-sharply-in-november/story/ - Facebook",
-  "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQb1l3R3VjRmFKQVNtVFFtVC1MS1RuYjJ6VGpzS3lFRWdZbDdneXFLNmlhR3JESGNuRjdpN1hfSW9OSHNBYmM5czFmak5XcElLclZRb3dodmxnLXZqZzVvWm5kencwazJxNXVqanBHWVRJQlU5UVhGLU94VWkycXJ3UWNKWU1oRHloRFpaWmtDMmozVjNNTEFzTDNzVHg2WEg3VVZTOHBGdkhMbmRyRExtUDBLTEFTNmJ4R1lqODVyb0gtYU4yWExXQ1RFZjBIVUd5RHlJ?oc=5",
-  "published": "Mon, 14 Dec 2026 22:55:18 GMT",
-  "rule_note": "transit proxy on Gulf supply",
-  "commodity": "crude-oil",
-  "country": "Saudi Arabia",
-  "severity": 0.2,
-  "rule_id": "hormuz",
   "source": "keyword-rule"
  },
  {
@@ -77,6 +55,17 @@
   "source": "keyword-rule"
  },
  {
+  "headline": "Congo\u2019s Cobalt Ban: The Limits of Export Leverage - orfonline.org",
+  "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNeDg3bmZqcjRCdGRhN3JKa0swanpwak51LUxRbk5lYWltanZVLWpEbzdUNExPZlNvNVVsTVI1bk5xWHZWOVFmTFg0a2VneGhlNkhmUFg0MzNCbF9Gb0t0dkJIbWNfdmFVRnFzQ0U3eUF0aHV5NkxBYkRPem9KOEV0OC1mdXhaMzdIb3FqX2VPY0Q?oc=5",
+  "published": "Thu, 24 Dec 2026 07:37:59 GMT",
+  "rule_note": "",
+  "commodity": "cobalt",
+  "country": "Congo (Kinshasa)",
+  "severity": 0.4,
+  "rule_id": "drc-cobalt-ban",
+  "source": "keyword-rule"
+ },
+ {
   "headline": "Congo\u2019s Cobalt Problem After the Ban - The Geopolitics",
   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBkM1M2MDRnVm1ma2lubDVQTEwwVUcxdm1EWm9pX1RNdXB4SnZfaGxEeUVReGI0ZkMwd3R4OHVJbWNtVm1YMFBIR3JhQVlua1hMbjg0Q0tPR3dPUnJMd0FDUzMwWnk0dUZpLWp5VWJVMmE?oc=5",
   "published": "Fri, 25 Dec 2026 18:28:04 GMT",
@@ -88,14 +77,14 @@
   "source": "keyword-rule"
  },
  {
-  "headline": "Congo\u2019s Cobalt Ban: The Limits of Export Leverage - orfonline.org",
-  "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNeDg3bmZqcjRCdGRhN3JKa0swanpwak51LUxRbk5lYWltanZVLWpEbzdUNExPZlNvNVVsTVI1bk5xWHZWOVFmTFg0a2VneGhlNkhmUFg0MzNCbF9Gb0t0dkJIbWNfdmFVRnFzQ0U3eUF0aHV5NkxBYkRPem9KOEV0OC1mdXhaMzdIb3FqX2VPY0Q?oc=5",
-  "published": "Thu, 24 Dec 2026 07:37:59 GMT",
+  "headline": "SovEcon slashes Ukraine\u2019s grain export forecast by 8.2 million tonnes - Miller Magazine",
+  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQcmdBN0dKWEItXzA1S2VtRy10NHlNdHpSa1lzZjJhN3NuQmtudDdPVkQyUHVwTHZWMG80ZG5fUmh1TmZVVDNXU0ZRUFowQlJGSzhXRFlQaXVwdG1BaktINUVycjBfR3NqYnhKajAzQWctNGwycGdTLW16SDE4bEprdDdKVVI0d3Y2OF9HMHNjaDczUUEtQ1N4dThWVU5zbS1KX3ZYUi1Cbw?oc=5",
+  "published": "Tue, 22 Dec 2026 07:02:18 GMT",
   "rule_note": "",
-  "commodity": "cobalt",
-  "country": "Congo (Kinshasa)",
-  "severity": 0.4,
-  "rule_id": "drc-cobalt-ban",
+  "commodity": "wheat",
+  "country": "Russia",
+  "severity": 0.15,
+  "rule_id": "blacksea-wheat",
   "source": "keyword-rule"
  }
 ]
