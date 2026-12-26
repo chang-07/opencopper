@@ -11,25 +11,14 @@
   "source": "keyword-rule"
  },
  {
-  "headline": "Saudi oil production sharply drops in November as Hormuz attacks continue - The Arab Weekly",
-  "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQWGhCQmhWWDBBdXktTVQxSzZ2Vm0zOWZReUk2ZFVZMmZzRXBiMXpEcE9ZcjdFNGF1VmRScUNwTS14Rk9qdmdQOTRJdndtSldFcTJOQ1ZaRzRwVlNhLVNTUjhtY0tFLVRqN0VDbi1RZmxjeWsxNXJmRHZQdjcxcDRTU1R5enZxUEVmelJTZWNfdm9rTnhPSjFzUA?oc=5",
-  "published": "Mon, 14 Dec 2026 16:18:23 GMT",
+  "headline": "Securing Kuwait\u2019s oil exports: Overseas storage or alternatives beyond Hormuz? - Kuwait Times",
+  "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNRHp3dTZBVHdCcUNCQ1V6V2dmMnlrWDZQeDdyMm5hNk9rRGFxSnZTcDR4NjFEOHp1dnVNVHk4ekR6RnNwS05vX1ljcjV6aE9Fd0t6UVZycDJKbHhYemwtT1NoTF91RTgtZHJlOS12TzlPN013d3VIUTlWYUEzbmRrOEpOT0JWc0YtNUQ2VzZ0RXQya2ZkODI4N3c4V3dac28weTdwdmMza1RXYnROaTRXVHpLOWg5N2thMUdhSzVoQWXSAcQBQVVfeXFMTnpldnRYY2x5dDRWeXhuY3VjNzFrdXRiLVgxcl8xai1hdmZXLWppLWpET3BKTTdpU0FWQmdLaDVqLUVWWlZRTU9XRTNrcVAweG5jaFVLWHRKX3NOR0VYQmd6ek9oX00tNmtjLXNvaXRwdmI4bWtIOHVuVm55NkVRaFVub0tvNUxWWHQtUFIySklmSk82dE1uM2NVUG5WS3Qwc0xfYmNQV1huS0dIQXRPdVJmQlBUNkV1RjA1LUFPVUFHbEswQg?oc=5",
+  "published": "Sat, 26 Dec 2026 19:57:18 GMT",
   "rule_note": "transit proxy on Gulf supply",
   "commodity": "crude-oil",
   "country": "Saudi Arabia",
   "severity": 0.2,
   "rule_id": "hormuz",
-  "source": "keyword-rule"
- },
- {
-  "headline": "OPINION | A bruising war has cut OPEC down to size, yet the global economy still needs it - Baird Maritime",
-  "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPRnpQaXlSRnVCMXhnMDJ6Tkp0aUFIUHk3bThnRGtfMjE0TEpsbWNLZXh5ZFFYR0pTZGZWY3QwWEV0cEVaeVRGWU9oLWVMcjBTWXhLTGZYV1FKdE9zVmpNd09hSEZjY0lEMFBVYWh1ekJxcmtDV3EzQ19lVkJHZmRrLTlNTi1GeUkzTWhqUUQ5TlNnMWVnZUI0cV8xaWo0MnVIOS1DOEJxNlo3RUpmbUdPLVNyOTMwM3ROUVVudzlOcFRVZ0l2QTBZT1R1NDJZM3Jrb3NqU0ZiZk1KZjY4Q0HSAesBQVVfeXFMUG5VQ25NUy1pRGRvYU50TS16WWhGRFFXd0tHa1hYSm9YTXY2ZmN0eWUyQ0stY3prWEpOamh1UjZBbDNibnVjVGU5ZHZwNG9lSGEwT2E4ek5LTXN1eDlWaUxzVlV4SV9seXdfMFM3Zjd5cUhGODVVYWN1S0ZKV2lHZGp5SUpTbHZMZUdPd2tfSHdLbDlWODkyYmJqVnI1OEQ0dUMyVGF2MzlDTWhnUFFKUG9jekRZcmpNRG1PcTlUUzY5NkhMWWhoRUlLUnhLVTBwR1ZVUjh2ejlKVEFLVno0ZzZjV3FBQW9ORkpnYw?oc=5",
-  "published": "Mon, 21 Dec 2026 17:39:24 GMT",
-  "rule_note": "",
-  "commodity": "crude-oil",
-  "country": "Saudi Arabia",
-  "severity": 0.08,
-  "rule_id": "opec-cut",
   "source": "keyword-rule"
  },
  {

@@ -22,25 +22,8 @@ band is wide, the elasticities are doing the work, not the event.
 ```
 
 _2 corroborating headline(s):_
-- [Saudi oil production sharply drops in November as Hormuz attacks continue - The Arab Weekly](https://news.google.com/rss/articles/CBMimAFBVV95cUxQWGhCQmhWWDBBdXktTVQxSzZ2Vm0zOWZReUk2ZFVZMmZzRXBiMXpEcE9ZcjdFNGF1VmRScUNwTS14Rk9qdmdQOTRJdndtSldFcTJOQ1ZaRzRwVlNhLVNTUjhtY0tFLVRqN0VDbi1RZmxjeWsxNXJmRHZQdjcxcDRTU1R5enZxUEVmelJTZWNfdm9rTnhPSjFzUA?oc=5)
+- [Securing Kuwait’s oil exports: Overseas storage or alternatives beyond Hormuz? - Kuwait Times](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNRHp3dTZBVHdCcUNCQ1V6V2dmMnlrWDZQeDdyMm5hNk9rRGFxSnZTcDR4NjFEOHp1dnVNVHk4ekR6RnNwS05vX1ljcjV6aE9Fd0t6UVZycDJKbHhYemwtT1NoTF91RTgtZHJlOS12TzlPN013d3VIUTlWYUEzbmRrOEpOT0JWc0YtNUQ2VzZ0RXQya2ZkODI4N3c4V3dac28weTdwdmMza1RXYnROaTRXVHpLOWg5N2thMUdhSzVoQWXSAcQBQVVfeXFMTnpldnRYY2x5dDRWeXhuY3VjNzFrdXRiLVgxcl8xai1hdmZXLWppLWpET3BKTTdpU0FWQmdLaDVqLUVWWlZRTU9XRTNrcVAweG5jaFVLWHRKX3NOR0VYQmd6ek9oX00tNmtjLXNvaXRwdmI4bWtIOHVuVm55NkVRaFVub0tvNUxWWHQtUFIySklmSk82dE1uM2NVUG5WS3Qwc0xfYmNQV1huS0dIQXRPdVJmQlBUNkV1RjA1LUFPVUFHbEswQg?oc=5)
 - [Goldman Lowers Oil Price Forecasts on Deal to Reopen Strait of Hormuz - EnergyNow.com](https://news.google.com/rss/articles/CBMiogFBVV95cUxQYjhVM2FKUElUMkRPM2ZESFZ6ZTFrMnYxSy1Qc3VyU2Y2VmcydXF2NDM4Vk11RjNJVnpqVGNDYzdJWVR0VjM0REQ2eWF3ZkJSZXpwMTcyOHN4VDdLMlJuUVdJbElRZXlFRmlWSEZDMjdmdmp1andOMFl2ekE3U2ZuUVFOM0JBbjhDRlB2b2dtMkhFMUVSVVNFdzFGSWY5c1YwdHc?oc=5)
-
-## OPINION | A bruising war has cut OPEC down to size, yet the global economy still needs it - Baird Maritime
-*Mon, 21 Dec 2026 17:39:24 GMT* — [source](https://news.google.com/rss/articles/CBMi3gFBVV95cUxPRnpQaXlSRnVCMXhnMDJ6Tkp0aUFIUHk3bThnRGtfMjE0TEpsbWNLZXh5ZFFYR0pTZGZWY3QwWEV0cEVaeVRGWU9oLWVMcjBTWXhLTGZYV1FKdE9zVmpNd09hSEZjY0lEMFBVYWh1ekJxcmtDV3EzQ19lVkJHZmRrLTlNTi1GeUkzTWhqUUQ5TlNnMWVnZUI0cV8xaWo0MnVIOS1DOEJxNlo3RUpmbUdPLVNyOTMwM3ROUVVudzlOcFRVZ0l2QTBZT1R1NDJZM3Jrb3NqU0ZiZk1KZjY4Q0HSAesBQVVfeXFMUG5VQ25NUy1pRGRvYU50TS16WWhGRFFXd0tHa1hYSm9YTXY2ZmN0eWUyQ0stY3prWEpOamh1UjZBbDNibnVjVGU5ZHZwNG9lSGEwT2E4ek5LTXN1eDlWaUxzVlV4SV9seXdfMFM3Zjd5cUhGODVVYWN1S0ZKV2lHZGp5SUpTbHZMZUdPd2tfSHdLbDlWODkyYmJqVnI1OEQ0dUMyVGF2MzlDTWhnUFFKUG9jekRZcmpNRG1PcTlUUzY5NkhMWWhoRUlLUnhLVTBwR1ZVUjh2ejlKVEFLVno0ZzZjV3FBQW9ORkpnYw?oc=5)
-Rule: crude-oil / Saudi Arabia / severity prior +8%
-
-```
-CROSS-COMMODITY RIPPLE — Saudi Arabia crude-oil -8% (prior)
-commodity    channel       via                          price Δ
-----------------------------------------------------------------
-crude-oil    direct        Saudi Arabia                     +4%  [+2..+53%]
-wheat        input_cost    crude-oil price +4%              +0%
-
-One first-order round through data/seed/linkages.yaml (byproduct /
-substitution / input-cost); couplings are disputable seed-estimates.
-[..] = the same shock across the seeded elasticity RANGES — when the
-band is wide, the elasticities are doing the work, not the event.
-```
 
 ## Congo’s Cobalt Ban: The Limits of Export Leverage - orfonline.org
 *Thu, 24 Dec 2026 07:37:59 GMT* — [source](https://news.google.com/rss/articles/CBMikAFBVV95cUxNeDg3bmZqcjRCdGRhN3JKa0swanpwak51LUxRbk5lYWltanZVLWpEbzdUNExPZlNvNVVsTVI1bk5xWHZWOVFmTFg0a2VneGhlNkhmUFg0MzNCbF9Gb0t0dkJIbWNfdmFVRnFzQ0U3eUF0aHV5NkxBYkRPem9KOEV0OC1mdXhaMzdIb3FqX2VPY0Q?oc=5)
