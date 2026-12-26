@@ -1,4 +1,4 @@
-# News-driven model brief — 2026-12-25
+# News-driven model brief — 2026-12-26
 
 Headlines matched by transparent keyword rules; severities are PRIORS,
 impacts are first-order model mechanics (incidence + linkages). The
@@ -47,21 +47,24 @@ substitution / input-cost); couplings are disputable seed-estimates.
 band is wide, the elasticities are doing the work, not the event.
 ```
 
-## SovEcon slashes Ukraine’s grain export forecast by 8.2 million tonnes - Miller Magazine
-*Tue, 22 Dec 2026 07:02:18 GMT* — [source](https://news.google.com/rss/articles/CBMipwFBVV95cUxQcmdBN0dKWEItXzA1S2VtRy10NHlNdHpSa1lzZjJhN3NuQmtudDdPVkQyUHVwTHZWMG80ZG5fUmh1TmZVVDNXU0ZRUFowQlJGSzhXRFlQaXVwdG1BaktINUVycjBfR3NqYnhKajAzQWctNGwycGdTLW16SDE4bEprdDdKVVI0d3Y2OF9HMHNjaDczUUEtQ1N4dThWVU5zbS1KX3ZYUi1Cbw?oc=5)
-Rule: wheat / Russia / severity prior +15%
+## Congo’s Cobalt Problem After the Ban - The Geopolitics
+*Fri, 25 Dec 2026 18:28:04 GMT* — [source](https://news.google.com/rss/articles/CBMicEFVX3lxTFBkM1M2MDRnVm1ma2lubDVQTEwwVUcxdm1EWm9pX1RNdXB4SnZfaGxEeUVReGI0ZkMwd3R4OHVJbWNtVm1YMFBIR3JhQVlua1hMbjg0Q0tPR3dPUnJMd0FDUzMwWnk0dUZpLWp5VWJVMmE?oc=5)
+Rule: cobalt / Congo (Kinshasa) / severity prior +40%
 
 ```
-CROSS-COMMODITY RIPPLE — Russia wheat -15% (prior)
+CROSS-COMMODITY RIPPLE — Congo (Kinshasa) cobalt -40% (prior)
 commodity    channel       via                          price Δ
 ----------------------------------------------------------------
-wheat        direct        Russia                           +6%  [+3..+13%]
+cobalt       direct        Congo (Kinshasa)          ≥     +300%  [+90..+300%]
 
 One first-order round through data/seed/linkages.yaml (byproduct /
 substitution / input-cost); couplings are disputable seed-estimates.
 [..] = the same shock across the seeded elasticity RANGES — when the
 band is wide, the elasticities are doing the work, not the event.
 ```
+
+_1 corroborating headline(s):_
+- [Congo’s Cobalt Ban: The Limits of Export Leverage - orfonline.org](https://news.google.com/rss/articles/CBMikAFBVV95cUxNeDg3bmZqcjRCdGRhN3JKa0swanpwak51LUxRbk5lYWltanZVLWpEbzdUNExPZlNvNVVsTVI1bk5xWHZWOVFmTFg0a2VneGhlNkhmUFg0MzNCbF9Gb0t0dkJIbWNfdmFVRnFzQ0U3eUF0aHV5NkxBYkRPem9KOEV0OC1mdXhaMzdIb3FqX2VPY0Q?oc=5)
 
 ---
 
