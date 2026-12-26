@@ -4,8 +4,8 @@ Headlines matched by transparent keyword rules; severities are PRIORS,
 impacts are first-order model mechanics (incidence + linkages). The
 human judges relevance. NOT investment advice.
 
-## Goldman Lowers Oil Price Forecasts on Deal to Reopen Strait of Hormuz - EnergyNow.com
-*Fri, 25 Dec 2026 08:56:45 GMT* — [source](https://news.google.com/rss/articles/CBMiogFBVV95cUxQYjhVM2FKUElUMkRPM2ZESFZ6ZTFrMnYxSy1Qc3VyU2Y2VmcydXF2NDM4Vk11RjNJVnpqVGNDYzdJWVR0VjM0REQ2eWF3ZkJSZXpwMTcyOHN4VDdLMlJuUVdJbElRZXlFRmlWSEZDMjdmdmp1andOMFl2ekE3U2ZuUVFOM0JBbjhDRlB2b2dtMkhFMUVSVVNFdzFGSWY5c1YwdHc?oc=5)
+## Bypass the Strait of Hormuz? Why That’s Not So Easy - EnergyNow.com
+*Fri, 25 Dec 2026 14:05:16 GMT* — [source](https://news.google.com/rss/articles/CBMihwFBVV95cUxPSHhsUHMtRFR6c2FKbExXT2dhTTdxbzlyeTF1dUVucjdtemlRdnk2V1JIbHpuallkdS1fa3pJUWxmWm95YVZ0ZGZaQmlvdndJMmJuWENOYTJPU3hmaTZpUHZON3FZNG80RlFwb1EzNVVXQzZZTWNKQzEyTHhZYTR1Sk13NGFUTFE?oc=5)
 Rule: crude-oil / Saudi Arabia / severity prior +20% — transit proxy on Gulf supply
 
 ```
@@ -21,10 +21,9 @@ substitution / input-cost); couplings are disputable seed-estimates.
 band is wide, the elasticities are doing the work, not the event.
 ```
 
-_3 corroborating headline(s):_
-- [Bypass the Strait of Hormuz? Why That’s Not So Easy - EnergyNow.com](https://news.google.com/rss/articles/CBMihwFBVV95cUxPSHhsUHMtRFR6c2FKbExXT2dhTTdxbzlyeTF1dUVucjdtemlRdnk2V1JIbHpuallkdS1fa3pJUWxmWm95YVZ0ZGZaQmlvdndJMmJuWENOYTJPU3hmaTZpUHZON3FZNG80RlFwb1EzNVVXQzZZTWNKQzEyTHhZYTR1Sk13NGFUTFE?oc=5)
-- [Inside Saudi Arabia's Plan to Make the Strait of Hormuz Obsolete - Crude Oil Prices Today | OilPrice.com](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNTjBDb3NqQTZlaThCWHdVd0lrSld6N080aU5TaU5ad3I1NUFyUFplN1QwZjdOYUE0SDBobXpOcU5uLTljTXpEa3h5QlpudmtXUzFZcGhaVWJ5dHhsT3R5X1poRDlYNE9aaC1qdFdQNTBTT1lMTjR0d3RJcmx2RGFOTVNWVk5iOGZ5bG5JcGtmZ3d6amp4eUNtVVdmY0h4WF9rbUROOFdlMFdRUdIBrwFBVV95cUxQQlVCd3hFZUEyMWhwWGdsc1k5N0NGM3RoSk8zS0pPckFWczhkc1VKZmtjczIybUt5aGxDRHBfY1J0S05zdTc3VjJfanViQzU0NGdyLUlTZllRNXJtSm9xSHVJTzRUemphOEN6V1dDejA0anZKZHFoWWFvczhvSFFUU2pCY013Nkx3S25ldEg4cUppZHBMSXpsdC1EOFpfZEJaT2FvN3VYTFJFVE5QSFAw?oc=5)
-- [PERSPECTIVE: The Strait of Hormuz Constriction Impacts More Than Crude Oil - Yogi Schulz - EnergyNow](https://news.google.com/rss/articles/CBMitgFBVV95cUxNWkFrSUVrdC1kaWpSMEtES0s4YWoxNnlwbVVVQU5OblRVVWlUWUl5T2dELTRjeThTV2cwTFNmeDkyTllJNnU0WHBsSjJDRWtCQVE4aEozdy10a3Rac1lvcThrWkFfX3daZUdpSVNNVHJWWGhYcGZqVWdCSm80Nmx3cnVZel9sUWVrWDVPZ1FTaGZmeEx5WlhlUGsySHBEYl9OUFJIXzJhU2RWNEExcnFyT2lQTXJ6Zw?oc=5)
+_2 corroborating headline(s):_
+- [Saudi oil production sharply drops in November as Hormuz attacks continue - The Arab Weekly](https://news.google.com/rss/articles/CBMimAFBVV95cUxQWGhCQmhWWDBBdXktTVQxSzZ2Vm0zOWZReUk2ZFVZMmZzRXBiMXpEcE9ZcjdFNGF1VmRScUNwTS14Rk9qdmdQOTRJdndtSldFcTJOQ1ZaRzRwVlNhLVNTUjhtY0tFLVRqN0VDbi1RZmxjeWsxNXJmRHZQdjcxcDRTU1R5enZxUEVmelJTZWNfdm9rTnhPSjFzUA?oc=5)
+- [Goldman Lowers Oil Price Forecasts on Deal to Reopen Strait of Hormuz - EnergyNow.com](https://news.google.com/rss/articles/CBMiogFBVV95cUxQYjhVM2FKUElUMkRPM2ZESFZ6ZTFrMnYxSy1Qc3VyU2Y2VmcydXF2NDM4Vk11RjNJVnpqVGNDYzdJWVR0VjM0REQ2eWF3ZkJSZXpwMTcyOHN4VDdLMlJuUVdJbElRZXlFRmlWSEZDMjdmdmp1andOMFl2ekE3U2ZuUVFOM0JBbjhDRlB2b2dtMkhFMUVSVVNFdzFGSWY5c1YwdHc?oc=5)
 
 ## OPINION | A bruising war has cut OPEC down to size, yet the global economy still needs it - Baird Maritime
 *Mon, 21 Dec 2026 17:39:24 GMT* — [source](https://news.google.com/rss/articles/CBMi3gFBVV95cUxPRnpQaXlSRnVCMXhnMDJ6Tkp0aUFIUHk3bThnRGtfMjE0TEpsbWNLZXh5ZFFYR0pTZGZWY3QwWEV0cEVaeVRGWU9oLWVMcjBTWXhLTGZYV1FKdE9zVmpNd09hSEZjY0lEMFBVYWh1ekJxcmtDV3EzQ19lVkJHZmRrLTlNTi1GeUkzTWhqUUQ5TlNnMWVnZUI0cV8xaWo0MnVIOS1DOEJxNlo3RUpmbUdPLVNyOTMwM3ROUVVudzlOcFRVZ0l2QTBZT1R1NDJZM3Jrb3NqU0ZiZk1KZjY4Q0HSAesBQVVfeXFMUG5VQ25NUy1pRGRvYU50TS16WWhGRFFXd0tHa1hYSm9YTXY2ZmN0eWUyQ0stY3prWEpOamh1UjZBbDNibnVjVGU5ZHZwNG9lSGEwT2E4ek5LTXN1eDlWaUxzVlV4SV9seXdfMFM3Zjd5cUhGODVVYWN1S0ZKV2lHZGp5SUpTbHZMZUdPd2tfSHdLbDlWODkyYmJqVnI1OEQ0dUMyVGF2MzlDTWhnUFFKUG9jekRZcmpNRG1PcTlUUzY5NkhMWWhoRUlLUnhLVTBwR1ZVUjh2ejlKVEFLVno0ZzZjV3FBQW9ORkpnYw?oc=5)
