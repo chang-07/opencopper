@@ -24,7 +24,7 @@ band is wide, the elasticities are doing the work, not the event.
 _4 corroborating headline(s):_
 - [Securing Kuwait’s oil exports: Overseas storage or alternatives beyond Hormuz? - Kuwait Times](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNRHp3dTZBVHdCcUNCQ1V6V2dmMnlrWDZQeDdyMm5hNk9rRGFxSnZTcDR4NjFEOHp1dnVNVHk4ekR6RnNwS05vX1ljcjV6aE9Fd0t6UVZycDJKbHhYemwtT1NoTF91RTgtZHJlOS12TzlPN013d3VIUTlWYUEzbmRrOEpOT0JWc0YtNUQ2VzZ0RXQya2ZkODI4N3c4V3dac28weTdwdmMza1RXYnROaTRXVHpLOWg5N2thMUdhSzVoQWXSAcQBQVVfeXFMTnpldnRYY2x5dDRWeXhuY3VjNzFrdXRiLVgxcl8xai1hdmZXLWppLWpET3BKTTdpU0FWQmdLaDVqLUVWWlZRTU9XRTNrcVAweG5jaFVLWHRKX3NOR0VYQmd6ek9oX00tNmtjLXNvaXRwdmI4bWtIOHVuVm55NkVRaFVub0tvNUxWWHQtUFIySklmSk82dE1uM2NVUG5WS3Qwc0xfYmNQV1huS0dIQXRPdVJmQlBUNkV1RjA1LUFPVUFHbEswQg?oc=5)
 - [Goldman Lowers Oil Price Forecasts on Deal to Reopen Strait of Hormuz - EnergyNow.com](https://news.google.com/rss/articles/CBMiogFBVV95cUxQYjhVM2FKUElUMkRPM2ZESFZ6ZTFrMnYxSy1Qc3VyU2Y2VmcydXF2NDM4Vk11RjNJVnpqVGNDYzdJWVR0VjM0REQ2eWF3ZkJSZXpwMTcyOHN4VDdLMlJuUVdJbElRZXlFRmlWSEZDMjdmdmp1andOMFl2ekE3U2ZuUVFOM0JBbjhDRlB2b2dtMkhFMUVSVVNFdzFGSWY5c1YwdHc?oc=5)
-- [PERSPECTIVE: The Strait of Hormuz Constriction Impacts More Than Crude Oil - Yogi Schulz - EnergyNow](https://news.google.com/rss/articles/CBMitgFBVV95cUxNWkFrSUVrdC1kaWpSMEtES0s4YWoxNnlwbVVVQU5OblRVVWlUWUl5T2dELTRjeThTV2cwTFNmeDkyTllJNnU0WHBsSjJDRWtCQVE4aEozdy10a3Rac1lvcThrWkFfX3daZUdpSVNNVHJWWGhYcGZqVWdCSm80Nmx3cnVZel9sUWVrWDVPZ1FTaGZmeEx5WlhlUGsySHBEYl9OUFJIXzJhU2RWNEExcnFyT2lQTXJ6Zw?oc=5)
+- [Inside Saudi Arabia's Plan to Make the Strait of Hormuz Obsolete - Crude Oil Prices Today | OilPrice.com](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNTjBDb3NqQTZlaThCWHdVd0lrSld6N080aU5TaU5ad3I1NUFyUFplN1QwZjdOYUE0SDBobXpOcU5uLTljTXpEa3h5QlpudmtXUzFZcGhaVWJ5dHhsT3R5X1poRDlYNE9aaC1qdFdQNTBTT1lMTjR0d3RJcmx2RGFOTVNWVk5iOGZ5bG5JcGtmZ3d6amp4eUNtVVdmY0h4WF9rbUROOFdlMFdRUdIBrwFBVV95cUxQQlVCd3hFZUEyMWhwWGdsc1k5N0NGM3RoSk8zS0pPckFWczhkc1VKZmtjczIybUt5aGxDRHBfY1J0S05zdTc3VjJfanViQzU0NGdyLUlTZllRNXJtSm9xSHVJTzRUemphOEN6V1dDejA0anZKZHFoWWFvczhvSFFUU2pCY013Nkx3S25ldEg4cUppZHBMSXpsdC1EOFpfZEJaT2FvN3VYTFJFVE5QSFAw?oc=5)
 - …and 1 more
 
 ## Congo’s Cobalt Ban: The Limits of Export Leverage - orfonline.org
@@ -42,9 +42,6 @@ substitution / input-cost); couplings are disputable seed-estimates.
 [..] = the same shock across the seeded elasticity RANGES — when the
 band is wide, the elasticities are doing the work, not the event.
 ```
-
-_1 corroborating headline(s):_
-- [Congo’s Cobalt Problem After the Ban - The Geopolitics](https://news.google.com/rss/articles/CBMicEFVX3lxTFBkM1M2MDRnVm1ma2lubDVQTEwwVUcxdm1EWm9pX1RNdXB4SnZfaGxEeUVReGI0ZkMwd3R4OHVJbWNtVm1YMFBIR3JhQVlua1hMbjg0Q0tPR3dPUnJMd0FDUzMwWnk0dUZpLWp5VWJVMmE?oc=5)
 
 ## SovEcon slashes Ukraine’s grain export forecast by 8.2 million tonnes - Miller Magazine
 *Tue, 22 Dec 2026 07:02:18 GMT* — [source](https://news.google.com/rss/articles/CBMipwFBVV95cUxQcmdBN0dKWEItXzA1S2VtRy10NHlNdHpSa1lzZjJhN3NuQmtudDdPVkQyUHVwTHZWMG80ZG5fUmh1TmZVVDNXU0ZRUFowQlJGSzhXRFlQaXVwdG1BaktINUVycjBfR3NqYnhKajAzQWctNGwycGdTLW16SDE4bEprdDdKVVI0d3Y2OF9HMHNjaDczUUEtQ1N4dThWVU5zbS1KX3ZYUi1Cbw?oc=5)

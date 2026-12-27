@@ -33,17 +33,6 @@
   "source": "keyword-rule"
  },
  {
-  "headline": "PERSPECTIVE: The Strait of Hormuz Constriction Impacts More Than Crude Oil - Yogi Schulz - EnergyNow",
-  "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNWkFrSUVrdC1kaWpSMEtES0s4YWoxNnlwbVVVQU5OblRVVWlUWUl5T2dELTRjeThTV2cwTFNmeDkyTllJNnU0WHBsSjJDRWtCQVE4aEozdy10a3Rac1lvcThrWkFfX3daZUdpSVNNVHJWWGhYcGZqVWdCSm80Nmx3cnVZel9sUWVrWDVPZ1FTaGZmeEx5WlhlUGsySHBEYl9OUFJIXzJhU2RWNEExcnFyT2lQTXJ6Zw?oc=5",
-  "published": "Mon, 14 Dec 2026 19:54:15 GMT",
-  "rule_note": "transit proxy on Gulf supply",
-  "commodity": "crude-oil",
-  "country": "Saudi Arabia",
-  "severity": 0.2,
-  "rule_id": "hormuz",
-  "source": "keyword-rule"
- },
- {
   "headline": "Inside Saudi Arabia's Plan to Make the Strait of Hormuz Obsolete - Crude Oil Prices Today | OilPrice.com",
   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNTjBDb3NqQTZlaThCWHdVd0lrSld6N080aU5TaU5ad3I1NUFyUFplN1QwZjdOYUE0SDBobXpOcU5uLTljTXpEa3h5QlpudmtXUzFZcGhaVWJ5dHhsT3R5X1poRDlYNE9aaC1qdFdQNTBTT1lMTjR0d3RJcmx2RGFOTVNWVk5iOGZ5bG5JcGtmZ3d6amp4eUNtVVdmY0h4WF9rbUROOFdlMFdRUdIBrwFBVV95cUxQQlVCd3hFZUEyMWhwWGdsc1k5N0NGM3RoSk8zS0pPckFWczhkc1VKZmtjczIybUt5aGxDRHBfY1J0S05zdTc3VjJfanViQzU0NGdyLUlTZllRNXJtSm9xSHVJTzRUemphOEN6V1dDejA0anZKZHFoWWFvczhvSFFUU2pCY013Nkx3S25ldEg4cUppZHBMSXpsdC1EOFpfZEJaT2FvN3VYTFJFVE5QSFAw?oc=5",
   "published": "Tue, 15 Dec 2026 08:00:00 GMT",
@@ -55,20 +44,20 @@
   "source": "keyword-rule"
  },
  {
-  "headline": "Congo\u2019s Cobalt Ban: The Limits of Export Leverage - orfonline.org",
-  "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNeDg3bmZqcjRCdGRhN3JKa0swanpwak51LUxRbk5lYWltanZVLWpEbzdUNExPZlNvNVVsTVI1bk5xWHZWOVFmTFg0a2VneGhlNkhmUFg0MzNCbF9Gb0t0dkJIbWNfdmFVRnFzQ0U3eUF0aHV5NkxBYkRPem9KOEV0OC1mdXhaMzdIb3FqX2VPY0Q?oc=5",
-  "published": "Thu, 24 Dec 2026 07:37:59 GMT",
-  "rule_note": "",
-  "commodity": "cobalt",
-  "country": "Congo (Kinshasa)",
-  "severity": 0.4,
-  "rule_id": "drc-cobalt-ban",
+  "headline": "PERSPECTIVE: The Strait of Hormuz Constriction Impacts More Than Crude Oil - Yogi Schulz - EnergyNow",
+  "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNWkFrSUVrdC1kaWpSMEtES0s4YWoxNnlwbVVVQU5OblRVVWlUWUl5T2dELTRjeThTV2cwTFNmeDkyTllJNnU0WHBsSjJDRWtCQVE4aEozdy10a3Rac1lvcThrWkFfX3daZUdpSVNNVHJWWGhYcGZqVWdCSm80Nmx3cnVZel9sUWVrWDVPZ1FTaGZmeEx5WlhlUGsySHBEYl9OUFJIXzJhU2RWNEExcnFyT2lQTXJ6Zw?oc=5",
+  "published": "Mon, 14 Dec 2026 19:54:15 GMT",
+  "rule_note": "transit proxy on Gulf supply",
+  "commodity": "crude-oil",
+  "country": "Saudi Arabia",
+  "severity": 0.2,
+  "rule_id": "hormuz",
   "source": "keyword-rule"
  },
  {
-  "headline": "Congo\u2019s Cobalt Problem After the Ban - The Geopolitics",
-  "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBkM1M2MDRnVm1ma2lubDVQTEwwVUcxdm1EWm9pX1RNdXB4SnZfaGxEeUVReGI0ZkMwd3R4OHVJbWNtVm1YMFBIR3JhQVlua1hMbjg0Q0tPR3dPUnJMd0FDUzMwWnk0dUZpLWp5VWJVMmE?oc=5",
-  "published": "Fri, 25 Dec 2026 18:28:04 GMT",
+  "headline": "Congo\u2019s Cobalt Ban: The Limits of Export Leverage - orfonline.org",
+  "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNeDg3bmZqcjRCdGRhN3JKa0swanpwak51LUxRbk5lYWltanZVLWpEbzdUNExPZlNvNVVsTVI1bk5xWHZWOVFmTFg0a2VneGhlNkhmUFg0MzNCbF9Gb0t0dkJIbWNfdmFVRnFzQ0U3eUF0aHV5NkxBYkRPem9KOEV0OC1mdXhaMzdIb3FqX2VPY0Q?oc=5",
+  "published": "Thu, 24 Dec 2026 07:37:59 GMT",
   "rule_note": "",
   "commodity": "cobalt",
   "country": "Congo (Kinshasa)",
