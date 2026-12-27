@@ -4,8 +4,8 @@ Headlines matched by transparent keyword rules; severities are PRIORS,
 impacts are first-order model mechanics (incidence + linkages). The
 human judges relevance. NOT investment advice.
 
-## Bypass the Strait of Hormuz? Why That’s Not So Easy - EnergyNow.com
-*Fri, 25 Dec 2026 14:05:16 GMT* — [source](https://news.google.com/rss/articles/CBMihwFBVV95cUxPSHhsUHMtRFR6c2FKbExXT2dhTTdxbzlyeTF1dUVucjdtemlRdnk2V1JIbHpuallkdS1fa3pJUWxmWm95YVZ0ZGZaQmlvdndJMmJuWENOYTJPU3hmaTZpUHZON3FZNG80RlFwb1EzNVVXQzZZTWNKQzEyTHhZYTR1Sk13NGFUTFE?oc=5)
+## Iraq Adopts New Oil Marketing Policy Amid Hormuz Closure - Kurdistan24
+*Sun, 27 Dec 2026 11:06:46 GMT* — [source](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5KbHk1MlZkMUhESVBocGZfQnNwdnY3WHdfOTJkWTFITnVjajJIMnRzdG9tY3FUSnpSSkxOZV9kWFZheHV2SmdZOEJtOGZpSVU2OUw3aWx3?oc=5)
 Rule: crude-oil / Saudi Arabia / severity prior +20% — transit proxy on Gulf supply
 
 ```
@@ -22,7 +22,7 @@ band is wide, the elasticities are doing the work, not the event.
 ```
 
 _4 corroborating headline(s):_
-- [Securing Kuwait’s oil exports: Overseas storage or alternatives beyond Hormuz? - Kuwait Times](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNRHp3dTZBVHdCcUNCQ1V6V2dmMnlrWDZQeDdyMm5hNk9rRGFxSnZTcDR4NjFEOHp1dnVNVHk4ekR6RnNwS05vX1ljcjV6aE9Fd0t6UVZycDJKbHhYemwtT1NoTF91RTgtZHJlOS12TzlPN013d3VIUTlWYUEzbmRrOEpOT0JWc0YtNUQ2VzZ0RXQya2ZkODI4N3c4V3dac28weTdwdmMza1RXYnROaTRXVHpLOWg5N2thMUdhSzVoQWXSAcQBQVVfeXFMTnpldnRYY2x5dDRWeXhuY3VjNzFrdXRiLVgxcl8xai1hdmZXLWppLWpET3BKTTdpU0FWQmdLaDVqLUVWWlZRTU9XRTNrcVAweG5jaFVLWHRKX3NOR0VYQmd6ek9oX00tNmtjLXNvaXRwdmI4bWtIOHVuVm55NkVRaFVub0tvNUxWWHQtUFIySklmSk82dE1uM2NVUG5WS3Qwc0xfYmNQV1huS0dIQXRPdVJmQlBUNkV1RjA1LUFPVUFHbEswQg?oc=5)
+- [Bypass the Strait of Hormuz? Why That’s Not So Easy - EnergyNow.com](https://news.google.com/rss/articles/CBMihwFBVV95cUxPSHhsUHMtRFR6c2FKbExXT2dhTTdxbzlyeTF1dUVucjdtemlRdnk2V1JIbHpuallkdS1fa3pJUWxmWm95YVZ0ZGZaQmlvdndJMmJuWENOYTJPU3hmaTZpUHZON3FZNG80RlFwb1EzNVVXQzZZTWNKQzEyTHhZYTR1Sk13NGFUTFE?oc=5)
 - [Goldman Lowers Oil Price Forecasts on Deal to Reopen Strait of Hormuz - EnergyNow.com](https://news.google.com/rss/articles/CBMiogFBVV95cUxQYjhVM2FKUElUMkRPM2ZESFZ6ZTFrMnYxSy1Qc3VyU2Y2VmcydXF2NDM4Vk11RjNJVnpqVGNDYzdJWVR0VjM0REQ2eWF3ZkJSZXpwMTcyOHN4VDdLMlJuUVdJbElRZXlFRmlWSEZDMjdmdmp1andOMFl2ekE3U2ZuUVFOM0JBbjhDRlB2b2dtMkhFMUVSVVNFdzFGSWY5c1YwdHc?oc=5)
 - [Inside Saudi Arabia's Plan to Make the Strait of Hormuz Obsolete - Crude Oil Prices Today | OilPrice.com](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNTjBDb3NqQTZlaThCWHdVd0lrSld6N080aU5TaU5ad3I1NUFyUFplN1QwZjdOYUE0SDBobXpOcU5uLTljTXpEa3h5QlpudmtXUzFZcGhaVWJ5dHhsT3R5X1poRDlYNE9aaC1qdFdQNTBTT1lMTjR0d3RJcmx2RGFOTVNWVk5iOGZ5bG5JcGtmZ3d6amp4eUNtVVdmY0h4WF9rbUROOFdlMFdRUdIBrwFBVV95cUxQQlVCd3hFZUEyMWhwWGdsc1k5N0NGM3RoSk8zS0pPckFWczhkc1VKZmtjczIybUt5aGxDRHBfY1J0S05zdTc3VjJfanViQzU0NGdyLUlTZllRNXJtSm9xSHVJTzRUemphOEN6V1dDejA0anZKZHFoWWFvczhvSFFUU2pCY013Nkx3S25ldEg4cUppZHBMSXpsdC1EOFpfZEJaT2FvN3VYTFJFVE5QSFAw?oc=5)
 - …and 1 more
