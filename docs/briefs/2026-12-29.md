@@ -22,9 +22,9 @@ band is wide, the elasticities are doing the work, not the event.
 ```
 
 _4 corroborating headline(s):_
+- [Oil Holds Steady as US-Iran Talks Stall, Strait of Hormuz Tensions Persist - bloomingbit](https://news.google.com/rss/articles/CBMiVEFVX3lxTE9qSERfcFYybHRpX3YyYm9QZ29YdFdhQlpPTHRaM0dHMGlvdnd4ZnRWVVhVNEZQMjdnNlVCN09HTzZqWUFlTzJKQmNxM25fejk0aDNiOQ?oc=5)
 - [Iraq Adopts New Oil Marketing Policy Amid Hormuz Closure - Kurdistan24](https://news.google.com/rss/articles/CBMiogFBVV95cUxOTTJvNlZuZE1obFNnWVoyUElBaVFtWS15ajEwQ2dQb29ZQVNsczZXSkQ5Q0Vld3ZDdXg1WlQtMHdqeTNkalNNaWladGlsV2xkZXV4V0tnbE13MlFaZWtvOG5mWXNXd215YzNUUlVzX1lyZVhyc0VuTmdHSEktc0k4alJSZlBuWDBPdHlOYzdtZmVVNnA0MFVnWDdaR2VUVFNqQ1E?oc=5)
 - [Goldman Lowers Oil Price Forecasts on Deal to Reopen Strait of Hormuz - EnergyNow.com](https://news.google.com/rss/articles/CBMiogFBVV95cUxQYjhVM2FKUElUMkRPM2ZESFZ6ZTFrMnYxSy1Qc3VyU2Y2VmcydXF2NDM4Vk11RjNJVnpqVGNDYzdJWVR0VjM0REQ2eWF3ZkJSZXpwMTcyOHN4VDdLMlJuUVdJbElRZXlFRmlWSEZDMjdmdmp1andOMFl2ekE3U2ZuUVFOM0JBbjhDRlB2b2dtMkhFMUVSVVNFdzFGSWY5c1YwdHc?oc=5)
-- [Strait of Hormuz strikes and stalled US-Iran talks lift WTI to around $80.50 - www.tmgm.com](https://news.google.com/rss/articles/CBMi2gFBVV95cUxPNktkNDlJR2tfdEk4Smt2d2ZrSTdJSjAzODh6aHhVcU1EQlk3NVZCUDk2WTA0aGR0SHdjbmVYZmlhd0pQVXhTNnVjMDUwdFpyeTBUN2hJVExyQ2M0TXB4V3dzZ2dldzNyX3U5TmdUNFpkNzVmLWJxekhTNzhLVUlVQTNKc1l3NnVyajhjU1NCUHlCbWI1RVR0RG9NcXJtRjhBc1lmWXJEeGVIckd0MlFqVTRQLUZjZTRJLXczVjhrZlU1VnowSlBBeVRveGJyZnZqLUFlaEtWeFV4QQ?oc=5)
 - …and 1 more
 
 ## Congo’s Cobalt Ban: The Limits of Export Leverage - orfonline.org
