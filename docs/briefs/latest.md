@@ -21,11 +21,11 @@ substitution / input-cost); couplings are disputable seed-estimates.
 band is wide, the elasticities are doing the work, not the event.
 ```
 
-_6 corroborating headline(s):_
+_7 corroborating headline(s):_
 - [UAE Expands Oil Flow Amidst Hormuz Crisis - Investing News Network](https://news.google.com/rss/articles/CBMiXEFVX3lxTE1IZzNUOUZ3eUNhTm5rSmFBMWZuWHhBSlpyaWRMUDNYVTJXMUVmQ0RicVJHdWlEUmlDbzAwT2RBRjRVRTM1RjZiRVZkT05JZ3ZiOXB4Zlp1UGRwZ2h5?oc=5)
+- [Hormuz, Ukraine and India's demand put $100 oil back on the table - AzerNews](https://news.google.com/rss/articles/CBMiV0FVX3lxTFBQdGJ0dHBIRFJZN2h6aE5DbGtUMlhlRUZDZkF4YS1pZzVvclRlV19qY2ZQa0V4TmVCUWhtRVBtYjZ2WmpmRTBUT25YVWtCUTc5Wkt1Wk85RQ?oc=5)
 - [Goldman Lowers Oil Price Forecasts on Deal to Reopen Strait of Hormuz - EnergyNow.com](https://news.google.com/rss/articles/CBMiogFBVV95cUxQYjhVM2FKUElUMkRPM2ZESFZ6ZTFrMnYxSy1Qc3VyU2Y2VmcydXF2NDM4Vk11RjNJVnpqVGNDYzdJWVR0VjM0REQ2eWF3ZkJSZXpwMTcyOHN4VDdLMlJuUVdJbElRZXlFRmlWSEZDMjdmdmp1andOMFl2ekE3U2ZuUVFOM0JBbjhDRlB2b2dtMkhFMUVSVVNFdzFGSWY5c1YwdHc?oc=5)
-- [Iraq Adopts New Oil Marketing Policy Amid Hormuz Closure - Kurdistan24](https://news.google.com/rss/articles/CBMiogFBVV95cUxOTTJvNlZuZE1obFNnWVoyUElBaVFtWS15ajEwQ2dQb29ZQVNsczZXSkQ5Q0Vld3ZDdXg1WlQtMHdqeTNkalNNaWladGlsV2xkZXV4V0tnbE13MlFaZWtvOG5mWXNXd215YzNUUlVzX1lyZVhyc0VuTmdHSEktc0k4alJSZlBuWDBPdHlOYzdtZmVVNnA0MFVnWDdaR2VUVFNqQ1E?oc=5)
-- …and 3 more
+- …and 4 more
 
 ## Congo’s Cobalt Ban: The Limits of Export Leverage - orfonline.org
 *Thu, 24 Dec 2026 07:37:59 GMT* — [source](https://news.google.com/rss/articles/CBMikAFBVV95cUxNeDg3bmZqcjRCdGRhN3JKa0swanpwak51LUxRbk5lYWltanZVLWpEbzdUNExPZlNvNVVsTVI1bk5xWHZWOVFmTFg0a2VneGhlNkhmUFg0MzNCbF9Gb0t0dkJIbWNfdmFVRnFzQ0U3eUF0aHV5NkxBYkRPem9KOEV0OC1mdXhaMzdIb3FqX2VPY0Q?oc=5)
