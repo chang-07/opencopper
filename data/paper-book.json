@@ -100,6 +100,18 @@
     "coal": 0.125
    },
    "realized_ret": null
+  },
+  {
+   "month": "2027-01-01",
+   "weights": {
+    "natural-gas": 0.1667,
+    "corn": 0.1667,
+    "nickel": 0.1667,
+    "iron-ore": 0.1667,
+    "lead": 0.1667,
+    "uranium": 0.1667
+   },
+   "realized_ret": null
   }
  ]
 }
